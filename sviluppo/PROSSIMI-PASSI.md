@@ -1,7 +1,8 @@
 # Prossimi passi
 
 > **Lo stato vivo del progetto.** *Il Viaggiatore* è concluso come storia (definitiva dalla 1.12.0) e il lavoro riprende solo
-> su richiesta di Simone. Ultima versione rilasciata: **1.43.1**, 25 novembre 2026 (la correzione del trailer; la 1.43.0, dello stesso giorno, aveva portato la revisione del codice e la veste pittorica). Questo file tiene il conto di che cosa è aperto, di
+> su richiesta di Simone. Ultima versione rilasciata: **1.44.0**, 1° dicembre 2026 (i rumori veri di ElevenLabs, il menu d'avvio
+> con l'ambiente e la musica, le rifiniture del trailer). Questo file tiene il conto di che cosa è aperto, di
 > che cosa si è chiuso e di che cosa, di proposito, non si fa; **si aggiorna a ogni sessione** (vedi [`CLAUDE.md`](../CLAUDE.md)).
 > (Com'era prima, fermo alla 1.7.0: nella storia di git.)
 
@@ -9,29 +10,24 @@
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 
-- **Il trailer: le cinque rifiniture di Simone, fatte, approvate e non rilasciate** (25 novembre 2026, sera, diario «Cinque rifiniture al
-  trailer»). Simone aveva guardato la 1.43.1 («Nell'insieme va benissimo come è») e chiesto cinque correzioni: il lampo all'attacco,
-  la lettera bianca, lo zoom della mappa, il brano che ripartiva sul menu, il sottotitolo come nelle locandine. Stanno in «Non
-  rilasciato» del CHANGELOG. **Il 1° dicembre 2026 le ha guardate nel gioco desktop e le ha approvate** (diario «I passi della Secca
-  rifatti»): niente lampo, lettera, mappa, firma italiana e inglese a posto; restava da fargli vedere i titoli di coda (Extra → Titoli
-  di coda). Il rilascio lo decide Simone. Restano da decidere con lui: i video in `video/` (M03), che sono del trailer di prima;
-  volendo, le otto schermate di `pagine/schermate/` da rifotografare con `strumenti/schermate.cjs`. (Le scelte mie della 1.43.1, cioè
-  i pali del telegrafo tolti, l'uomo lontano sul titolo e la rotta sulle strade vere, sono passate: Simone ha giudicato l'insieme e
-  non le ha toccate.)
+> **In pausa dal 1° dicembre 2026.** Simone, rilasciata la 1.44.0: «ok ci fermiamo qui». Il lavoro riprende quando lo dice lui.
+>
+> **Il programma per la prossima volta**, nell'ordine in cui se n'è parlato (i dettagli sono più sotto):
+>
+> 1. **I suoni d'ambiente in partita**: un letto per zona, sotto la musica e sotto la voce. Il primo, quello del menu d'avvio, c'è già
+>    (`ambiente-alba`, `trailer/audio.ts`); in partita si parte da un piccolo censimento dei luoghi, poi una zona di prova, poi le altre;
+>    insieme si decide il cursore «ambiente» nelle opzioni.
+> 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
+> 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
+>    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
+> 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
+>    commerciale»): la decide lui, leggendo i termini. Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
+>    crediti, e per gli effetti se ne sono spesi circa 915 (555 il 25 novembre, 360 il 1° dicembre). I crediti si guardano sul sito.
+> 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
+> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 93 MP3 degli effetti (M18, una sola copia).
+>
+> Non provati: il pacchetto 1.44.0 scaricato e l'aggiornamento automatico da una 1.43.1 installata.
 
-- **I suoni con ElevenLabs: generati, nel gioco e approvati, non rilasciati** (25 novembre 2026, diari «Il censimento dei
-  suoni» e «Gli effetti sonori generati con ElevenLabs», [`pre-produzione/12-suoni.md`](../pre-produzione/12-suoni.md),
-  [`effetti/LEGGIMI.md`](../effetti/LEGGIMI.md)). Nel gioco nessun suono è un file: 43 suoni sintetizzati fra loghi, trailer, mappa e
-  trofei. Generati i rumori (87 prese per 28 suoni, circa 555 crediti; master in `effetti/master/`, fuori da git, M18) e **messi
-  nel gioco** la sera stessa: Simone ha lasciato scegliere le prese a Claude; 27 effetti in `app/public/effetti/`, ciascuno con
-  l'energia del sintetico che sostituisce (`strumenti/effetti-livelli.cjs`), controllati da `collaudo/effetti.py`. Le parti intonate e
-  il trofeo restano sintetici. **Ascoltati da Simone il 1° dicembre 2026 e approvati**, tranne i passi della Secca («zoccoli di cavallo su
-  sampietrino»), rifatti lo stesso giorno con tre prese nuove (T05e) scelte da lui e approvate nel trailer («Bene, porta su main»). Non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
-  dollari al mese; 116.031 crediti il 25 novembre 2026, circa 555 spesi). Il connettore genera, ma non legge il conto: i crediti si guardano sul sito. I passi del titolo che continuavano sul menu sono corretti.
-- **Il menu d'avvio con l'ambiente e la musica: fatto, approvato, non rilasciato** (1° dicembre 2026, diario «Il menu d'avvio non è
-  più muto»): finito il trailer, l'alba sulla provinciale (A01_3, scelta da Simone) e dopo 20 s «Dove finiscono i binari». L'ambiente, che
-  Simone ha voluto «almeno» a metà volume, sta 10 dB sotto la prima prova; ascoltato e approvato nel gioco desktop. **Non si rilascia ancora** (Simone, 1° dicembre 2026): prima «almeno altri
-  miglioramenti», poi ci si ferma per un po'.
 - **I suoni d'ambiente, per una prossima sessione** (il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
   prossima sessione io farei anche i suoni ambientali, atmosferici. Che non devono sostituire le musiche, anzi, devono stargli
   sotto»). In partita oggi non c'è nessun suono d'ambiente (censimento, §5). Punti di partenza, tutti da decidere con lui:
@@ -95,6 +91,14 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 
 ## Chiuso
 
+- **Il rilascio 1.44.0** (1° dicembre 2026, diari «I passi della Secca rifatti», «Il menu d'avvio non è più muto» e «Il rilascio 1.44.0 e
+  la pausa»). Simone ha ascoltato e guardato nel gioco desktop tutto ciò che era fermo dal 25 novembre e lo ha approvato: le **cinque
+  rifiniture del trailer** (niente lampo all'attacco, la lettera scritta, la mappa ferma, il menu che arriva in silenzio, la firma
+  «un gioco in FAVELLA1 di Simone Pizzi» e «a FAVELLA1 game by Simone Pizzi»), i **27 rumori ElevenLabs** di loghi, trailer e mappa (le
+  prese le aveva scelte Claude), i **passi della Secca** rifatti (le prese T05b sembravano «zoccoli di cavallo su sampietrino»; tre
+  prese nuove T05e, 60 crediti) e il **menu d'avvio con l'ambiente e la musica** (l'alba sulla provinciale, A01_3, 10 dB sotto la prima
+  prova su sua richiesta, e dopo 20 s «Dove finiscono i binari»; 300 crediti). Rilasciati su suo ordine («Rilascia la nuova versione»):
+  commit `6483fb8`, workflow «Rilascio» run `46676370397`, tag `v1.44.0`.
 - **Il trailer rimesso in piedi e le immagini promozionali — rilasciati come 1.43.1** (25 novembre 2026, diari «Il trailer rimesso in
   piedi: il buio a 69 secondi, l'omino che pattinava, la carta vera del gioco» e «Il rilascio 1.43.1»; commit `6581bb2`, `8bcf75e`,
   `1917ace`; run `45651615117`; tag `v1.43.1` con sette file; la pagina su GitHub Pages alla 1.43.1). Nella 1.43.0 il trailer si
