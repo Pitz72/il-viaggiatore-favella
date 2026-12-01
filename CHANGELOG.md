@@ -8,6 +8,8 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+## [1.44.0] - 2026-12-01
+
 ### Aggiunto
 - **Il menu d'avvio non è più muto.** Finito il trailer entra piano l'alba sulla provinciale, un ambiente di vento, grilli lontani
   e un filo che vibra (`ambiente-alba`), e dopo venti secondi gli sale sopra «Dove finiscono i binari», il brano della prima zona,
