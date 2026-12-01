@@ -2,13 +2,13 @@
 
 Gli effetti sonori del censimento ([`pre-produzione/12-suoni.md`](../pre-produzione/12-suoni.md)) generati il 25 novembre 2026
 con ElevenLabs Sound Effects v3, dal connettore, su richiesta di Simone. **Sono nel gioco dalla stessa sera**: 27 effetti, 81 file
-Opus in [`app/public/effetti/`](../app/public/effetti/) (306 KB), suonati dai loghi, dal trailer e dalla mappa al posto dei rumori
+Opus in [`app/public/effetti/`](../app/public/effetti/) (306 KB), suonati dai loghi, dal trailer e dalla mappa; dal 1° dicembre 2026 anche l'ambiente del menu d'avvio, in stereo (`ambiente-alba`, 316 KB), al posto dei rumori
 sintetici (`app/src/lib/effetti.ts`). Le parti intonate (bip, campane, arpa, accordi), i suoni che il trailer fa solo senza il brano
 e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetici di prima.
 
-- **I master** (`effetti/master/`, 90 MP3 a 44,1 kHz stereo, 4,6 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
+- **I master** (`effetti/master/`, 93 MP3 a 44,1 kHz stereo, 6,1 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
   che copie hanno lo dice [`sviluppo/REGISTRO.md`](../sviluppo/REGISTRO.md) (M18). Nella stessa cartella c'è `ascolta.html`, una
-  pagina per ascoltarli tutti, divisi per suono, e `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca.
+  pagina per ascoltarli tutti, divisi per suono, `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca, e `ascolta-menu.html`, le tre prese dell'ambiente del menu.
 - **Come si rifanno**: `python strumenti/effetti.py` (dai master scelti agli Opus e all'indice: taglio, colpi singoli dalle
   sequenze, livello) e, col server di sviluppo acceso, `desktop\node_modules\.bin\electron strumenti\effetti-livelli.cjs` (i
   livelli nel gioco: ogni effetto con la stessa energia del sintetico che sostituisce, misurata offline). Li controlla
@@ -16,7 +16,7 @@ e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetic
 - **Sul conto ElevenLabs** stanno nel flusso «Il Viaggiatore — effetti sonori» (`sOtfNDpviUp3irKuSxHr`).
 - **La licenza** non è ancora decisa: finché non si legge nei termini di ElevenLabs che cosa permette il piano di Simone, valgono come
   le voci ElevenLabs, escluse dalla licenza libera (`LICENSE-CONTENUTI.md`).
-- **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, e 3 il 1° dicembre (T05e, 60 crediti) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
+- **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, e 6 il 1° dicembre (T05e, 60 crediti; A01, 300) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
   secondi), sommati dai costi che il connettore dà per ogni generazione. Il preventivo del connettore ne diceva 2.354: era molto
   più alto del vero.
 
@@ -40,6 +40,7 @@ codice.
 | `tasto` | 8 | colpi singoli da T02_2, T02_3, T02_1 |
 | `passo-asfalto`, `passo-crosta`, `passo-sale`, `passo-sassi` | 8 ciascuno | colpi singoli dalle tre prese di T05a, T05e, T05c, T05d (la crosta dal 1° dicembre 2026: le prese T05b sembravano a Simone «zoccoli di cavallo su sampietrino») |
 | `carta-apre`, `carta-chiude` | 1, 1 | M01_3; M02_2 |
+| `ambiente-alba` | 1 (stereo, in tondo) | A01_3, scelta da Simone il 1° dicembre 2026 (sotto il menu d'avvio) |
 
 Il trofeo (G01) **non** è entrato: è una nota precisa (un Mi), e le tre prese sono soffi «da flauto» senza un'altezza sicura.
 
@@ -77,6 +78,7 @@ Il nome è il numero del censimento e la presa: `T05a_2.mp3` è la seconda presa
 | T05d · i passi sui sassi (da tagliare) | 3 | 6,0 | Slow footsteps of one man walking on loose dry river pebbles, stones clicking, steady pace, close |
 | M01 · la carta che si spiega | 3 | 1,0 | Unfolding a large old paper map, crisp crackling folds, soft settle on a table |
 | M02 · la carta che si ripiega | 3 | 0,5 | Quickly folding a paper map, short crisp rustle |
+| A01 · l'alba sulla provinciale, sotto il menu (in giro continuo; 1° dicembre 2026) | 3 | 30,0 | Quiet dawn ambience on an empty country road across a parched dry plain: soft steady breeze over warm asphalt and dry grass, a few distant crickets, a faint wire humming in the wind, very still and wide, no traffic, no voices, no music |
 | G01 · il trofeo (prova) | 3 | 2,0 | Single soft breathy flute note, gentle, warm, short |
 
 Tutti con `prompt_influence` 0,5; L02 col giro continuo (`loop`). Le parti intonate del censimento (bip, campane, arpa, accordi) e i

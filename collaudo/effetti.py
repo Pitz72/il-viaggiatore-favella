@@ -64,7 +64,7 @@ def chiavi_nel_codice():
     for rel in SORGENTI:
         testo = open(os.path.join(RADICE, rel), encoding="utf-8").read()
         for riga in testo.splitlines():
-            if "registrato(" in riga or "suonaEffetto(" in riga or "varianti(" in riga:
+            if "registrato(" in riga or "suonaEffetto(" in riga or "giroEffetto(" in riga or "varianti(" in riga:
                 usate |= set(re.findall(r'"([a-z][a-z-]*[a-z])"', riga))
     scaletta = open(os.path.join(RADICE, "app/src/trailer/scaletta.ts"), encoding="utf-8").read()
     terreni = re.search(r"export type Terreno = ([^;]+);", scaletta)

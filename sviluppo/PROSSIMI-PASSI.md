@@ -28,7 +28,11 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
   il trofeo restano sintetici. **Ascoltati da Simone il 1° dicembre 2026 e approvati**, tranne i passi della Secca («zoccoli di cavallo su
   sampietrino»), rifatti lo stesso giorno con tre prese nuove (T05e) scelte da lui e approvate nel trailer («Bene, porta su main»). Non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
   dollari al mese; 116.031 crediti il 25 novembre 2026, circa 555 spesi). Il connettore genera, ma non legge il conto: i crediti si guardano sul sito. I passi del titolo che continuavano sul menu sono corretti.
-- **I suoni d'ambiente, per una prossima sessione** (Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
+- **Il menu d'avvio con l'ambiente e la musica: fatto, approvato, non rilasciato** (1° dicembre 2026, diario «Il menu d'avvio non è
+  più muto»): finito il trailer, l'alba sulla provinciale (A01_3, scelta da Simone) e dopo 20 s «Dove finiscono i binari». L'ambiente, che
+  Simone ha voluto «almeno» a metà volume, sta 10 dB sotto la prima prova; ascoltato e approvato nel gioco desktop. **Non si rilascia ancora** (Simone, 1° dicembre 2026): prima «almeno altri
+  miglioramenti», poi ci si ferma per un po'.
+- **I suoni d'ambiente, per una prossima sessione** (il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
   prossima sessione io farei anche i suoni ambientali, atmosferici. Che non devono sostituire le musiche, anzi, devono stargli
   sotto»). In partita oggi non c'è nessun suono d'ambiente (censimento, §5). Punti di partenza, tutti da decidere con lui:
   - un letto d'ambiente per zona, sotto la musica della zona (`gioco/musica.ts` sa già fare i giri senza cuciture, le dissolvenze fra

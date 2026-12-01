@@ -12,6 +12,7 @@
 - **Nessun suono del gioco è un file.** A parte le musiche e le voci, ogni suono è sintetizzato nel codice (Web Audio):
   oscillatori e rumore filtrato, scritti su tempi precisi. I punti sono cinque: i loghi d'apertura, il trailer, la mappa, i trofei
   e, per esclusione, la sequenza finale, che di suoni suoi non ne ha.
+- **Il menu d'avvio** ha dal 1° dicembre 2026 un ambiente (l'alba sulla provinciale) e il brano della prima zona, dopo il trailer.
 - **In partita non c'è un suono d'ambiente**: si sentono la musica della zona, la voce, la mappa che si apre e si chiude, il trofeo.
   Passi, porte, acqua, vento, fuoco non suonano.
 - In tutto sono **circa 45 suoni diversi** (contando una volta sola quelli che si ripetono), per **più di 300 colpi** in una visione

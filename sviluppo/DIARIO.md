@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-01 | sessione | 1.43.1 | [Il menu d'avvio non è più muto](diario/2026-12-01-il-menu-d-avvio-non-e-piu-muto.md) — Finito il trailer, sotto il menu d'avvio entra l'alba sulla provinciale, un ambiente generato con ElevenLabs in giro continuo, e |
 | 2026-12-01 | sessione | 1.43.1 | [I passi della Secca rifatti](diario/2026-12-01-i-passi-della-secca-rifatti.md) — Simone ha ascoltato nel gioco desktop il lavoro non rilasciato del 25 novembre e lo ha approvato tutto, tranne i passi della |
 | 2026-11-25 | sessione | 1.43.1 | [I rumori veri nel gioco: scelta delle prese, taglio, livelli](diario/2026-11-25-i-rumori-veri-nel-gioco-scelta-delle-prese-taglio-livelli.md) — Simone ha ascoltato le prese generate con ElevenLabs e ha lasciato la scelta a me («scegli tu, alcuni sono proprio impercettibili e |
 | 2026-11-25 | sessione | 1.43.1 | [Gli effetti sonori generati con ElevenLabs](diario/2026-11-25-gli-effetti-sonori-generati-con-elevenlabs.md) — Su richiesta di Simone («inizia a generare sti suoni») ho generato con il connettore ElevenLabs i rumori del |

@@ -80,6 +80,41 @@ export interface OpzEffetto {
   giro?: { fino: number; entra: number; esce: number };
 }
 
+/** Un effetto che gira in tondo finché non lo si ferma (gli ambienti). */
+export interface Giro { ferma: (secondi: number) => void }
+
+/**
+ * Fa girare in tondo l'effetto `chiave` (un ambiente: il file è già cucito per il giro) su `ac`, verso `uscita`, al livello `g`
+ * (moltiplicato per il suo `livelli`); entra in `entra` secondi. Null se l'effetto non c'è.
+ */
+export function giroEffetto(ac: BaseAudioContext, uscita: AudioNode, chiave: string, g: number, entra: number): Giro | null {
+  const buf = buffer.get(chiave)?.[0];
+  if (!buf) return null;
+  const s = ac.createBufferSource();
+  s.buffer = buf;
+  s.loop = true;
+  const gn = ac.createGain();
+  const livello = Math.max(0.0002, g * (livelli[chiave] ?? 1));
+  const t = ac.currentTime;
+  gn.gain.setValueAtTime(0.0001, t);
+  gn.gain.exponentialRampToValueAtTime(livello, t + Math.max(0.05, entra));
+  s.connect(gn).connect(uscita);
+  s.start(t);
+  let fermato = false;
+  return {
+    ferma(secondi: number) {
+      if (fermato) return;
+      fermato = true;
+      const ora = ac.currentTime;
+      gn.gain.cancelScheduledValues(ora);
+      gn.gain.setValueAtTime(Math.max(gn.gain.value, 0.0001), ora);
+      gn.gain.exponentialRampToValueAtTime(0.0001, ora + Math.max(0.05, secondi));
+      s.stop(ora + Math.max(0.05, secondi) + 0.05);
+      s.onended = () => { s.disconnect(); gn.disconnect(); };
+    },
+  };
+}
+
 /**
  * Suona l'effetto `chiave` su `ac` all'istante `t`, verso `uscita`. Falso se l'effetto non c'è: chi chiama suona allora il suo
  * ripiego sintetico.

@@ -9,6 +9,10 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 ## [Non rilasciato]
 
 ### Aggiunto
+- **Il menu d'avvio non è più muto.** Finito il trailer entra piano l'alba sulla provinciale, un ambiente di vento, grilli lontani
+  e un filo che vibra (`ambiente-alba`), e dopo venti secondi gli sale sopra «Dove finiscono i binari», il brano della prima zona,
+  in tondo. Rivedendo il trailer sfumano; lasciando il menu sfuma tutto, anche il brano del trailer, che prima si troncava
+  (`trailer/audio.ts`, `lib/effetti.ts`).
 - **Rumori veri al posto dei sintetici**: la carta, i tasti, il timbro, i soffi e i passi del trailer (asfalto, crosta, sale,
   sassi), il televisore, il ronzio del tubo, il libro, le pagine e la penna dei loghi, la carta della mappa sono ora effetti
   registrati, generati con ElevenLabs Sound Effects e tagliati in 81 file (`app/public/effetti/`, 306 KB; `lib/effetti.ts`). Ogni

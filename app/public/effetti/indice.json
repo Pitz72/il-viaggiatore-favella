@@ -380,6 +380,12 @@
     "file": "passo-sassi-8.opus",
     "durata": 0.38
    }
+  ],
+  "ambiente-alba": [
+   {
+    "file": "ambiente-alba-1.opus",
+    "durata": 30.0
+   }
   ]
  },
  "livelli": {
@@ -409,6 +415,7 @@
   "passo-sale": 0.176,
   "passo-sassi": 0.19,
   "carta-apre": 1.126,
-  "carta-chiude": 0.426
+  "carta-chiude": 0.426,
+  "ambiente-alba": 1
  }
 }

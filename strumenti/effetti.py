@@ -95,6 +95,18 @@ for k, fonti in singoli.items():
     scrivi(k, [rifila(leggi(f + ".mp3")) for f in fonti])
 # il ronzio del tubo gira in tondo: niente tagli né sfumature, solo il livello
 scrivi("ronzio", [leggi("L02_1.mp3")])
+# gli ambienti girano in tondo anche loro, e restano in stereo (la larghezza è metà del suono): niente tagli, solo il picco
+ambienti = {"ambiente-alba": "A01_3"}     # l'alba sulla provinciale, sotto il menu d'avvio (1° dicembre 2026, scelta di Simone)
+for chiave, fonte in ambienti.items():
+    b = subprocess.run(["ffmpeg","-v","error","-i",os.path.join(M,fonte+".mp3"),"-ac","2","-ar",str(SR),"-f","f32le","-"],capture_output=True).stdout
+    y = np.frombuffer(b, dtype=np.float32).copy()
+    y = (y / max(np.abs(y).max(),1e-9) * PICCO).astype(np.float32)
+    nome = f"{chiave}-1.opus"
+    grezzo = os.path.join(PROVA, nome.replace(".opus",".f32")); y.tofile(grezzo)
+    subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","2","-i",grezzo,"-c:a","libopus","-b:a","96k","-application","audio",os.path.join(USCITA,nome)],check=True)
+    os.remove(grezzo)
+    indice[chiave] = [{"file": nome, "durata": round(len(y)/2/SR,3)}]
+    print(f"{chiave:18s} 1 file  {len(y)/2/SR:.2f}s (stereo)")
 sequenze = {
     "tic":          (["L07_1", "L07_2"], 0.05, 0.05, 6),
     "tasto-motto":  (["L25_1", "L25_3", "L25_2"], 0.07, 0.12, 8),

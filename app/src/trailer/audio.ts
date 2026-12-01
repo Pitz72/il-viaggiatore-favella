@@ -21,12 +21,17 @@
 //  «voce». Su un contesto offline (gli strumenti che esportano) i nodi dei canali
 //  restano a guadagno 1 e la resa è quella di sempre.
 //  Parte spenta: i browser lo permettono solo dopo un gesto (il tasto audio).
+//  Il MENU d'avvio (Simone, 1° dicembre 2026: «il menu si aggancia perfettamente alla fine della musica del trailer ma poi
+//  resta muto»): finito il brano, da sé o dopo la coda del titolo, entra piano l'alba sulla provinciale (l'effetto
+//  «ambiente-alba», in giro continuo) e dopo una ventina di secondi gli sale sopra il brano della prima zona, «Dove finiscono
+//  i binari», in tondo come in partita (public/musica/). Rivedendo il trailer o lasciando il menu sfumano. Solo dal vivo e
+//  solo col brano: senza, il vento e il bordone sintetici restano sotto il titolo come prima.
 // ====================================================================
 import { EVENTI, type Evento, type TipoSuono } from "./scaletta";
 import { rng } from "./tempo";
 import { canale, offline, uscita } from "../lib/suono";
 import { conVoce, opzioni } from "../lib/opzioni";
-import { suonaEffetto } from "../lib/effetti";
+import { giroEffetto, suonaEffetto, type Giro } from "../lib/effetti";
 
 const INTONATI: TipoSuono[] = ["rintocco", "tonfo"];
 const LIV_RUMORI_CON_BRANO = 0.55;
@@ -37,6 +42,15 @@ const VOCE_SOTTO = 0.4;   // -8 dB
 const ANTICIPO = 0.15, RILASCIO = 0.35;
 const SCENDE = 0.08, SALE = 0.3;   // costanti di tempo (s) di setTargetAtTime
 const SCARTO_VOCE = 0.06;          // oltre questo scarto dall'orologio la voce si riposiziona
+// il menu d'avvio: l'ambiente (il file è a -22 LUFS) sta a circa -40, appena un fondo (Simone, 1° dicembre 2026: a -30 era
+// troppo, «va ridotto almeno del cinquanta percento»: -10 dB, metà del volume all'orecchio); il brano della zona (a -23,5 nel
+// file) sale a circa -20, sei decibel sotto il brano del trailer (-14): una musica d'attesa, non un secondo trailer
+const MENU_AMBIENTE = 0.13, MENU_AMBIENTE_ENTRA = 4;
+const MENU_ZONA = "z1", MENU_MUSICA = 1.5, MENU_MUSICA_DOPO = 20, MENU_MUSICA_ENTRA = 10;
+const MENU_ESCE = 1.5;             // rivedendo il trailer
+const CHIUDE = 0.5;                // lasciando il menu (la partita, i titoli di coda): tutto sfuma, niente si tronca
+
+interface SuoniMenu { ambiente: Giro | null; timer: ReturnType<typeof setTimeout> | null; musica: { src: AudioBufferSourceNode; g: GainNode } | null }
 
 /** Dove trovare la voce del trailer. `volume` serve solo agli strumenti offline: dal vivo lo decide il bus sonoro. */
 export interface VoceDelTrailer { traccia: string; scaletta: string; volume?: number }
@@ -64,6 +78,9 @@ export class ColonnaSonora {
   private sorgVoce: AudioBufferSourceNode | null = null;
   private voceDa = 0;          // istante del contesto in cui la sorgente è partita
   private voceOffset = 0;      // e da che punto della traccia
+  private canEffetti: AudioNode | null = null;
+  private canMusica: AudioNode | null = null;
+  private menu: SuoniMenu | null = null;
   /** si risolve quando la voce è pronta (o non c'è): serve agli strumenti che rendono il suono offline */
   voceCaricata: Promise<void> = Promise.resolve();
   attivo = false;
@@ -107,6 +124,7 @@ export class ColonnaSonora {
       voce: this.voce ? { durata: this.voce.duration, frasi: this.frasi.length, suona: !!this.sorgVoce,
         posizione: this.sorgVoce && ac ? this.voceOffset + (ac.currentTime - this.voceDa) : null,
         musica: this.gBrano?.gain.value ?? null } : null,
+      menu: this.menu ? { ambiente: !!this.menu.ambiente, brano: this.menu.musica ? +this.menu.musica.g.gain.value.toFixed(2) : null } : null,
     };
   }
 
@@ -126,9 +144,71 @@ export class ColonnaSonora {
   }
 
   chiudi() {
-    this.brano?.pause();
+    const ac = this.ac, brano = this.brano;
+    this.fermaMenu(CHIUDE);
     this.fermaVoce();
-    this.ac?.close(); this.ac = null; this.attivo = false;
+    this.ac = null; this.attivo = false;
+    if (ac && !offline(ac) && this.master) {
+      // il master scende in mezzo secondo (il brano, la coda, il menu), poi il contesto si chiude
+      this.master.gain.setTargetAtTime(0, ac.currentTime, CHIUDE / 4);
+      setTimeout(() => { brano?.pause(); (ac as AudioContext).close().catch(() => {}); }, CHIUDE * 1000 + 100);
+      return;
+    }
+    brano?.pause();
+    (ac as AudioContext | null)?.close();
+  }
+
+  /** Il menu d'avvio: l'alba sulla provinciale, e dopo MENU_MUSICA_DOPO secondi il brano della prima zona. Una volta sola. */
+  private avviaMenu() {
+    const ac = this.ac;
+    if (!ac || this.menu || offline(ac) || !this.canEffetti) return;
+    const m: SuoniMenu = { ambiente: null, timer: null, musica: null };
+    this.menu = m;
+    m.ambiente = giroEffetto(ac, this.canEffetti, "ambiente-alba", MENU_AMBIENTE, MENU_AMBIENTE_ENTRA);
+    m.timer = setTimeout(() => { m.timer = null; void this.musicaMenu(m); }, MENU_MUSICA_DOPO * 1000);
+  }
+
+  private async musicaMenu(m: SuoniMenu) {
+    const ac = this.ac;
+    if (!ac || this.menu !== m || !this.canMusica) return;
+    try {
+      const base = `${import.meta.env.BASE_URL}musica/`;
+      const ix = (await fetch(`${base}indice.json`).then((r) => r.json())) as { zone: Record<string, { file: string; inizio: number; fine: number }> };
+      const v = ix.zone[MENU_ZONA];
+      const r = await fetch(`${base}${v.file}`);
+      if (!r.ok) return;
+      const buf = await ac.decodeAudioData(await r.arrayBuffer());
+      if (this.ac !== ac || this.menu !== m || !this.canMusica) return;
+      // come in partita (gioco/musica.ts): la prima volta dall'inizio, poi in tondo sul tratto [inizio, fine]
+      const src = ac.createBufferSource();
+      src.buffer = buf; src.loop = true;
+      src.loopStart = v.inizio; src.loopEnd = Math.min(v.fine, buf.duration);
+      const g = ac.createGain();
+      const ora = ac.currentTime;
+      g.gain.setValueAtTime(0, ora);
+      g.gain.linearRampToValueAtTime(MENU_MUSICA, ora + MENU_MUSICA_ENTRA);
+      src.connect(g).connect(this.canMusica);
+      src.start(ora);
+      m.musica = { src, g };
+    } catch {
+      /* niente brano: resta l'ambiente */
+    }
+  }
+
+  private fermaMenu(secondi: number) {
+    const m = this.menu, ac = this.ac;
+    if (!m) return;
+    this.menu = null;
+    if (m.timer) clearTimeout(m.timer);
+    m.ambiente?.ferma(secondi);
+    if (m.musica && ac) {
+      const { src, g } = m.musica, ora = ac.currentTime;
+      g.gain.cancelScheduledValues(ora);
+      g.gain.setValueAtTime(g.gain.value, ora);
+      g.gain.linearRampToValueAtTime(0, ora + secondi);
+      src.stop(ora + secondi + 0.05);
+      src.onended = () => { src.disconnect(); g.disconnect(); };
+    }
   }
 
   /** Aggiorna i file della voce se chi gioca cambia lingua della voce nel menu prima di «Rivedi il trailer». */
@@ -222,6 +302,7 @@ export class ColonnaSonora {
     // i canali del bus sonoro, tutti dentro il master (il tasto audio spegne tutto insieme)
     const effetti = canale(ac, "effetti", this.master);
     const musica = canale(ac, "musica", this.master);
+    this.canEffetti = effetti; this.canMusica = musica;
 
     // i rumori sintetici passano da una «stanza» brevissima (0,22 s di coda che decade, solo un filo di mandata)
     this.rumori = ac.createGain();
@@ -287,6 +368,7 @@ export class ColonnaSonora {
     g.gain.setTargetAtTime(liv, ac.currentTime, liv < g.gain.value ? SCENDE : SALE);
     if (t < fine) {
       this.coda = false;
+      this.fermaMenu(MENU_ESCE);   // si rivede il trailer
       const lat = this.latenza();
       let salto = false;
       if (Math.abs(b.currentTime - (t + lat)) > 0.3) { b.currentTime = t + lat; salto = true; }   // salti: rivedi, capitoli
@@ -302,14 +384,15 @@ export class ColonnaSonora {
     if (!this.coda) {
       this.coda = true;
       const daSe = tPrec >= fine - 0.35 && tPrec < fine;
-      if (daSe) return;
+      if (daSe) { this.avviaMenu(); return; }
       if (tPrec < 0 || tPrec >= fine || b.currentTime >= fine - 0.1 || b.currentTime < CODA - 0.5) {
         b.currentTime = Math.min(CODA, Math.max(0, fine - 1));
       }
       b.play().catch(() => {});
       return;
     }
-    if (b.paused && !b.ended) b.play().catch(() => {}); // ripresa dopo una pausa
+    if (b.ended) { this.avviaMenu(); return; }          // la coda del titolo è finita: il menu
+    if (b.paused) b.play().catch(() => {}); // ripresa dopo una pausa
   }
 
   /** Chiamata a ogni fotogramma col tempo del trailer. */
