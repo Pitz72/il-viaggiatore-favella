@@ -27,6 +27,8 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
   difetto della 1.43.0).
 
 ### Cambiato
+- **I passi della Secca, nel trailer, sono più sordi**: suole morbide su terra polverosa al posto dei colpi secchi che
+  sembravano zoccoli sul selciato (tre prese nuove, `app/public/effetti/passo-crosta-*.opus`).
 - **La lettera sotto il biglietto è scritta**: un corsivo fitto che non si legge, con la data, il saluto, i capoversi e la firma,
   steso sul foglio dipinto della tavola, in prospettiva (`trailer/scene/lettere.ts`).
 - **La mappa del trailer sta sempre alla stessa distanza** e non esce mai dal foglio: segue la penna, si ferma al bordo della

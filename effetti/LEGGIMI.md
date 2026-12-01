@@ -6,9 +6,9 @@ Opus in [`app/public/effetti/`](../app/public/effetti/) (306 KB), suonati dai lo
 sintetici (`app/src/lib/effetti.ts`). Le parti intonate (bip, campane, arpa, accordi), i suoni che il trailer fa solo senza il brano
 e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetici di prima.
 
-- **I master** (`effetti/master/`, 87 MP3 a 44,1 kHz stereo, 4,3 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
+- **I master** (`effetti/master/`, 90 MP3 a 44,1 kHz stereo, 4,6 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
   che copie hanno lo dice [`sviluppo/REGISTRO.md`](../sviluppo/REGISTRO.md) (M18). Nella stessa cartella c'è `ascolta.html`, una
-  pagina per ascoltarli tutti, divisi per suono.
+  pagina per ascoltarli tutti, divisi per suono, e `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca.
 - **Come si rifanno**: `python strumenti/effetti.py` (dai master scelti agli Opus e all'indice: taglio, colpi singoli dalle
   sequenze, livello) e, col server di sviluppo acceso, `desktop\node_modules\.bin\electron strumenti\effetti-livelli.cjs` (i
   livelli nel gioco: ogni effetto con la stessa energia del sintetico che sostituisce, misurata offline). Li controlla
@@ -16,7 +16,7 @@ e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetic
 - **Sul conto ElevenLabs** stanno nel flusso «Il Viaggiatore — effetti sonori» (`sOtfNDpviUp3irKuSxHr`).
 - **La licenza** non è ancora decisa: finché non si legge nei termini di ElevenLabs che cosa permette il piano di Simone, valgono come
   le voci ElevenLabs, escluse dalla licenza libera (`LICENSE-CONTENUTI.md`).
-- **Il costo**: 87 generazioni, **circa 555 crediti** (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
+- **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, e 3 il 1° dicembre (T05e, 60 crediti) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
   secondi), sommati dai costi che il connettore dà per ogni generazione. Il preventivo del connettore ne diceva 2.354: era molto
   più alto del vero.
 
@@ -38,7 +38,7 @@ codice.
 | `tic`, `tasto-motto` | 6, 8 | colpi singoli da L07_1 e L07_2; da L25_1, L25_3, L25_2 |
 | `busta`, `biglietto`, `timbro`, `soffio` | 3, 1, 1, 2 | T01a_1–3; T01b_3; T03_3; T04_3 e T04_1 |
 | `tasto` | 8 | colpi singoli da T02_2, T02_3, T02_1 |
-| `passo-asfalto`, `passo-crosta`, `passo-sale`, `passo-sassi` | 8 ciascuno | colpi singoli dalle tre prese di T05a, T05b, T05c, T05d |
+| `passo-asfalto`, `passo-crosta`, `passo-sale`, `passo-sassi` | 8 ciascuno | colpi singoli dalle tre prese di T05a, T05e, T05c, T05d (la crosta dal 1° dicembre 2026: le prese T05b sembravano a Simone «zoccoli di cavallo su sampietrino») |
 | `carta-apre`, `carta-chiude` | 1, 1 | M01_3; M02_2 |
 
 Il trofeo (G01) **non** è entrato: è una nota precisa (un Mi), e le tre prese sono soffi «da flauto» senza un'altezza sicura.
@@ -72,6 +72,7 @@ Il nome è il numero del censimento e la presa: `T05a_2.mp3` è la seconda presa
 | T04 · il soffio di passaggio | 3 | 0,8 | Soft whoosh transition, airy, rising |
 | T05a · i passi sull'asfalto (da tagliare) | 3 | 6,0 | Slow footsteps of one man walking on dry cracked asphalt, leather boots, steady pace, close |
 | T05b · i passi sulla crosta (da tagliare) | 3 | 6,0 | Slow footsteps of one man walking on dry cracked mud crust, crunchy snaps, steady pace, close |
+| T05e · i passi sulla terra secca, più sordi (da tagliare; 1° dicembre 2026, al posto di T05b) | 3 | 6,0 | Slow footsteps of one man in soft worn rubber-soled shoes walking on dry dusty earth, dull muffled thuds, crumbling dry soil and fine grit under the sole, soft scuff, steady pace, outdoors, close |
 | T05c · i passi sul sale (da tagliare) | 3 | 6,0 | Slow footsteps of one man crunching across a dry salt flat, soft granular crush, steady pace, close |
 | T05d · i passi sui sassi (da tagliare) | 3 | 6,0 | Slow footsteps of one man walking on loose dry river pebbles, stones clicking, steady pace, close |
 | M01 · la carta che si spiega | 3 | 1,0 | Unfolding a large old paper map, crisp crackling folds, soft settle on a table |

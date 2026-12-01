@@ -9,23 +9,24 @@
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 
-- **Il trailer: le cinque rifiniture di Simone, fatte e non rilasciate** (25 novembre 2026, sera, diario «Cinque rifiniture al
-  trailer»). Simone ha guardato la 1.43.1 («Nell'insieme va benissimo come è») e ha chiesto cinque correzioni: il lampo all'attacco,
-  la lettera bianca, lo zoom della mappa, il brano che ripartiva sul menu, il sottotitolo come nelle locandine. Sono fatte e stanno in
-  «Non rilasciato» del CHANGELOG. **Da confermare** guardandole nel gioco desktop: la distanza fissa della mappa (1,55), il contatore
-  delle tappe passato in basso a destra, la firma nuova anche nei titoli di coda, l'inglese «a FAVELLA1 game by Simone Pizzi». Il
-  rilascio lo decide Simone. Restano da decidere con lui: i video in `video/` (M03), che sono del trailer di prima; volendo, le otto
-  schermate di `pagine/schermate/` da rifotografare con `strumenti/schermate.cjs`. (Le scelte mie della 1.43.1, cioè i pali del
-  telegrafo tolti, l'uomo lontano sul titolo e la rotta sulle strade vere, sono passate: Simone ha giudicato l'insieme e non le ha
-  toccate.)
+- **Il trailer: le cinque rifiniture di Simone, fatte, approvate e non rilasciate** (25 novembre 2026, sera, diario «Cinque rifiniture al
+  trailer»). Simone aveva guardato la 1.43.1 («Nell'insieme va benissimo come è») e chiesto cinque correzioni: il lampo all'attacco,
+  la lettera bianca, lo zoom della mappa, il brano che ripartiva sul menu, il sottotitolo come nelle locandine. Stanno in «Non
+  rilasciato» del CHANGELOG. **Il 1° dicembre 2026 le ha guardate nel gioco desktop e le ha approvate** (diario «I passi della Secca
+  rifatti»): niente lampo, lettera, mappa, firma italiana e inglese a posto; restava da fargli vedere i titoli di coda (Extra → Titoli
+  di coda). Il rilascio lo decide Simone. Restano da decidere con lui: i video in `video/` (M03), che sono del trailer di prima;
+  volendo, le otto schermate di `pagine/schermate/` da rifotografare con `strumenti/schermate.cjs`. (Le scelte mie della 1.43.1, cioè
+  i pali del telegrafo tolti, l'uomo lontano sul titolo e la rotta sulle strade vere, sono passate: Simone ha giudicato l'insieme e
+  non le ha toccate.)
 
-- **I suoni con ElevenLabs: generati e nel gioco, da ascoltare, non rilasciati** (25 novembre 2026, diari «Il censimento dei
+- **I suoni con ElevenLabs: generati, nel gioco e approvati, non rilasciati** (25 novembre 2026, diari «Il censimento dei
   suoni» e «Gli effetti sonori generati con ElevenLabs», [`pre-produzione/12-suoni.md`](../pre-produzione/12-suoni.md),
   [`effetti/LEGGIMI.md`](../effetti/LEGGIMI.md)). Nel gioco nessun suono è un file: 43 suoni sintetizzati fra loghi, trailer, mappa e
   trofei. Generati i rumori (87 prese per 28 suoni, circa 555 crediti; master in `effetti/master/`, fuori da git, M18) e **messi
   nel gioco** la sera stessa: Simone ha lasciato scegliere le prese a Claude; 27 effetti in `app/public/effetti/`, ciascuno con
   l'energia del sintetico che sostituisce (`strumenti/effetti-livelli.cjs`), controllati da `collaudo/effetti.py`. Le parti intonate e
-  il trofeo restano sintetici. **Da fare**: Simone li ascolta nel gioco desktop e dice che cosa cambiare; non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
+  il trofeo restano sintetici. **Ascoltati da Simone il 1° dicembre 2026 e approvati**, tranne i passi della Secca («zoccoli di cavallo su
+  sampietrino»), rifatti lo stesso giorno con tre prese nuove (T05e) scelte da lui; resta che li senta nel trailer. Non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
   dollari al mese; 116.031 crediti il 25 novembre 2026, circa 555 spesi). Il connettore genera, ma non legge il conto: i crediti si guardano sul sito. I passi del titolo che continuavano sul menu sono corretti.
 - **I suoni d'ambiente, per una prossima sessione** (Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
   prossima sessione io farei anche i suoni ambientali, atmosferici. Che non devono sostituire le musiche, anzi, devono stargli

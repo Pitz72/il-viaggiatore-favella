@@ -282,27 +282,27 @@
   "passo-crosta": [
    {
     "file": "passo-crosta-1.opus",
-    "durata": 0.37
+    "durata": 0.215
    },
    {
     "file": "passo-crosta-2.opus",
-    "durata": 0.356
+    "durata": 0.294
    },
    {
     "file": "passo-crosta-3.opus",
-    "durata": 0.38
+    "durata": 0.075
    },
    {
     "file": "passo-crosta-4.opus",
-    "durata": 0.38
+    "durata": 0.25
    },
    {
     "file": "passo-crosta-5.opus",
-    "durata": 0.369
+    "durata": 0.38
    },
    {
     "file": "passo-crosta-6.opus",
-    "durata": 0.378
+    "durata": 0.38
    },
    {
     "file": "passo-crosta-7.opus",
@@ -310,7 +310,7 @@
    },
    {
     "file": "passo-crosta-8.opus",
-    "durata": 0.38
+    "durata": 0.281
    }
   ],
   "passo-sale": [
@@ -405,7 +405,7 @@
   "timbro": 1.389,
   "soffio": 0.031,
   "passo-asfalto": 0.386,
-  "passo-crosta": 0.806,
+  "passo-crosta": 0.486,
   "passo-sale": 0.176,
   "passo-sassi": 0.19,
   "carta-apre": 1.126,
