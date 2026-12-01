@@ -26,7 +26,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
   nel gioco** la sera stessa: Simone ha lasciato scegliere le prese a Claude; 27 effetti in `app/public/effetti/`, ciascuno con
   l'energia del sintetico che sostituisce (`strumenti/effetti-livelli.cjs`), controllati da `collaudo/effetti.py`. Le parti intonate e
   il trofeo restano sintetici. **Ascoltati da Simone il 1° dicembre 2026 e approvati**, tranne i passi della Secca («zoccoli di cavallo su
-  sampietrino»), rifatti lo stesso giorno con tre prese nuove (T05e) scelte da lui; resta che li senta nel trailer. Non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
+  sampietrino»), rifatti lo stesso giorno con tre prese nuove (T05e) scelte da lui e approvate nel trailer («Bene, porta su main»). Non è rilasciato. Da decidere con Simone: la licenza degli effetti col suo piano (22
   dollari al mese; 116.031 crediti il 25 novembre 2026, circa 555 spesi). Il connettore genera, ma non legge il conto: i crediti si guardano sul sito. I passi del titolo che continuavano sul menu sono corretti.
 - **I suoni d'ambiente, per una prossima sessione** (Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
   prossima sessione io farei anche i suoni ambientali, atmosferici. Che non devono sostituire le musiche, anzi, devono stargli

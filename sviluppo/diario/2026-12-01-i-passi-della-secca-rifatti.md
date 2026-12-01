@@ -44,5 +44,5 @@ Poi ha chiesto di vedere i titoli di coda: ci sono già, in Extra → Titoli di 
 - `collaudo/effetti.py`: TUTTO OK (301 KB, picchi fra −6 e −0,5 dBFS). `collaudo/doppiaggio.py`: TUTTO OK.
 
 ## Questioni aperte
-- Simone ascolta il trailer con i passi nuovi nel gioco desktop.
+- (chiuso: Simone ha sentito il trailer con i passi nuovi nel gioco desktop: «Bene, porta su main»; commit `e83ab30` su `main`.)
 - Il rilascio lo decide Simone.
