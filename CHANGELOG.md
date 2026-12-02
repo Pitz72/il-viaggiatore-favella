@@ -8,6 +8,8 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+## [1.45.0] - 2026-12-02
+
 ### Aggiunto
 - **Gli ambienti in partita**: sotto la musica di ogni zona gira l'aria del luogo, sette letti generati con ElevenLabs (il paese mezzo
   vuoto di Acquaviva, le cicale della piana, il quasi silenzio dell'invaso, il vento nei guardrail, le voci lontane del paese, il vento
