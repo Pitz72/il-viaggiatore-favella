@@ -1,8 +1,8 @@
 # Prossimi passi
 
 > **Lo stato vivo del progetto.** *Il Viaggiatore* è concluso come storia (definitiva dalla 1.12.0) e il lavoro riprende solo
-> su richiesta di Simone. Ultima versione rilasciata: **1.44.0**, 1° dicembre 2026 (i rumori veri di ElevenLabs, il menu d'avvio
-> con l'ambiente e la musica, le rifiniture del trailer). Questo file tiene il conto di che cosa è aperto, di
+> su richiesta di Simone. Ultima versione rilasciata: **1.45.0**, 2 dicembre 2026 (gli ambienti in partita, i rumori di oggetti e
+> azioni, il mix «voce 100, musica 50, ambiente 30»). Questo file tiene il conto di che cosa è aperto, di
 > che cosa si è chiuso e di che cosa, di proposito, non si fa; **si aggiorna a ogni sessione** (vedi [`CLAUDE.md`](../CLAUDE.md)).
 > (Com'era prima, fermo alla 1.7.0: nella storia di git.)
 
@@ -10,12 +10,13 @@
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 
-> **In pausa dal 1° dicembre 2026.** Simone, rilasciata la 1.44.0: «ok ci fermiamo qui». Il lavoro riprende quando lo dice lui.
+> **Rilasciata la 1.45.0 il 2 dicembre 2026**, su richiesta di Simone, dopo l'approvazione di ambienti e rumori («per ora è tutto
+> ok»; eventuali aggiustamenti dopo pareri esterni). Il lavoro riprende quando lo dice lui.
 >
 > **Il programma per la prossima volta**, nell'ordine in cui se n'è parlato (i dettagli sono più sotto):
 >
-> 1. **I suoni d'ambiente in partita: fatti e approvati da Simone il 2 dicembre 2026** («per ora è tutto approvato»), non ancora
->    rilasciati. Diciassette giri (sette letti, dieci accenti) in `app/public/ambienti/`, il canale e il cursore «ambiente», il mix
+> 1. **I suoni d'ambiente in partita: fatti e approvati da Simone il 2 dicembre 2026** («per ora è tutto approvato»), rilasciati
+>    nella 1.45.0. Diciassette giri (sette letti, dieci accenti) in `app/public/ambienti/`, il canale e il cursore «ambiente», il mix
 >    «voce 100, musica 50, ambiente 30», i livelli ritoccati con l'analisi (`strumenti/ambienti-analisi.py`) e luogo per luogo
 >    sull'ascolto di Simone. Resta aperto: decidere se anche il menu d'avvio segue la regola del mix. Dettagli in
 >    [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md).
@@ -25,7 +26,8 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    agganciati ai cambi di stato e non al testo. Decisioni di Simone (tutte le proposte): prima il rumore e poi la voce; oggetti presi,
 >    posati e dati; scontri veri ma asciutti; tre prese, sceglie Claude. **Fatto il 2 dicembre 2026**: 56 rumori generati (168 prese, 1.320 crediti), 59 nel gioco
    (`app/public/rumori/`, `app/src/gioco/rumori.ts`), provati con partite vere e registrati in frammenti (`video/rumori-*.mp4`) per
-   Simone. **Da fare**: il suo ascolto, e i ritocchi che chiede (`RITOCCHI` in `strumenti/rumori.py`, le prese in `PRESE`).
+   Simone. **Approvati** la stessa sera («per ora è tutto ok») e rilasciati nella 1.45.0. Eventuali ritocchi, dopo pareri esterni:
+   `RITOCCHI` e `PRESE` in `strumenti/rumori.py`.
 > 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
@@ -33,11 +35,12 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    commerciale»): la decide lui, leggendo i termini. Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
 >    crediti, e per gli effetti se ne sono spesi circa 4.135 (555 il 25 novembre, 360 il 1° dicembre, il 2 dicembre 1.900 per gli ambienti e 1.320 per i rumori di oggetti e azioni). I crediti si guardano sul sito.
 > 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
-> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 112 MP3 degli effetti e degli ambienti (M18, una sola copia).
+> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 280 MP3 degli effetti, degli ambienti e dei rumori (M18, una sola copia).
 >
-> Non provati: il pacchetto 1.44.0 scaricato e l'aggiornamento automatico da una 1.43.1 installata.
+> Non provati: il pacchetto 1.45.0 scaricato e l'aggiornamento automatico da una 1.44.0 installata.
 
-- **I suoni d'ambiente, per una prossima sessione** (il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
+- **I suoni d'ambiente** — **fatti e rilasciati nella 1.45.0** (2 dicembre 2026, `pre-produzione/13-ambienti.md`); restano qui
+  le note di partenza del 25 novembre, superate. (Il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una
   prossima sessione io farei anche i suoni ambientali, atmosferici. Che non devono sostituire le musiche, anzi, devono stargli
   sotto»). In partita oggi non c'è nessun suono d'ambiente (censimento, §5). Punti di partenza, tutti da decidere con lui:
   - un letto d'ambiente per zona, sotto la musica della zona (`gioco/musica.ts` sa già fare i giri senza cuciture, le dissolvenze fra

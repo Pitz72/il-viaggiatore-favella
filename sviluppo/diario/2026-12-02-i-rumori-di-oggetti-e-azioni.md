@@ -80,5 +80,7 @@ frammenti da ascoltare) stanno nella voce [Il censimento degli ambienti](2026-12
   registro in ordine. I collaudi della storia non si sono rilanciati: nessun `.fav` è cambiato.
 
 ## Questioni aperte
-- L'ascolto di Simone dei frammenti, e i ritocchi che chiederà (`RITOCCHI` e `PRESE` in `strumenti/rumori.py`).
-- Non rilasciato. Portato su `main` a fine sessione, come vuole `CLAUDE.md`, prima dell'ascolto: i ritocchi verranno dopo.
+- Simone ha ascoltato i frammenti e approvato: «Per il livello produttivo di questo gioco io credo che abbiamo fatto un capolavoro.
+  Poi magari faremo aggiustamenti sentendo pareri esterni ma per ora è tutto ok». Ha chiesto il rilascio: la 1.45.0 (voce
+  [Il rilascio 1.45.0](2026-12-02-il-rilascio-1-45-0.md)). Eventuali ritocchi dopo pareri esterni: `RITOCCHI` e `PRESE` in
+  `strumenti/rumori.py`.

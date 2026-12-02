@@ -183,4 +183,7 @@ meno della stima, perché molti durano meno di quanto si pensava), scelte le pre
 Opus di `app/public/rumori/` (`strumenti/rumori.py`) e messi in partita (`app/src/gioco/rumori.ts`, che sceglie dai cambi di stato;
 `ViaggiatorePlayer.tsx`, che fa aspettare la voce finché il rumore non è passato, al più un secondo, 2,2 per lo sparo e i due crolli).
 Provati con partite vere (`app/scripts/rumori-node.mjs` sulle scene di `collaudo/rumori-scene.py`) e registrati in frammenti di
-partita per l'ascolto di Simone (`video/rumori-*.mp4`, `strumenti/percorso-ascolto.py --rumori`). Si aspetta il suo giudizio.
+partita per l'ascolto di Simone (`video/rumori-*.mp4`, `strumenti/percorso-ascolto.py --rumori`).
+
+**Approvati** da Simone il 2 dicembre 2026, sera, dopo l'ascolto dei frammenti: «Per il livello produttivo di questo gioco io credo
+che abbiamo fatto un capolavoro. Poi magari faremo aggiustamenti sentendo pareri esterni ma per ora è tutto ok». Rilasciati nella 1.45.0.
