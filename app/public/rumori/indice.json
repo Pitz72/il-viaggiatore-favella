@@ -1,0 +1,544 @@
+{
+ "formato": 1,
+ "frequenza": 48000,
+ "bersagli": {
+  "oggetto": -30.0,
+  "azione": -28.0,
+  "colpo": -25.0,
+  "sparo": -21.0
+ },
+ "licenza": "Rumori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento dell'autore: esclusi dalla licenza CC BY-SA del gioco, solo uso non commerciale, finché i diritti dell'abbonamento non sono verificati; chi fa un'opera derivata o un uso commerciale li toglie (il gioco va avanti senza rumori) o li sostituisce (LICENSE-CONTENUTI.md).",
+ "rumori": {
+  "mappa": {
+   "file": "mappa.opus",
+   "codice": "OG01",
+   "presa": "OG01_2",
+   "durata": 1.331,
+   "picco_momentaneo": -22.5,
+   "ritocco": 0.0,
+   "livello": 0.422
+  },
+  "orologio": {
+   "file": "orologio.opus",
+   "codice": "OG02",
+   "presa": "OG02_1",
+   "durata": 1.035,
+   "picco_momentaneo": -23.7,
+   "ritocco": 0.0,
+   "livello": 0.484
+  },
+  "coltello": {
+   "file": "coltello.opus",
+   "codice": "OG03",
+   "presa": "OG03_1",
+   "durata": 1.348,
+   "picco_momentaneo": -18.7,
+   "ritocco": 0.0,
+   "livello": 0.272
+  },
+  "filtro": {
+   "file": "filtro.opus",
+   "codice": "OG04",
+   "presa": "OG04_3",
+   "durata": 1.331,
+   "picco_momentaneo": -13.3,
+   "ritocco": 0.0,
+   "livello": 0.146
+  },
+  "pastiglie": {
+   "file": "pastiglie.opus",
+   "codice": "OG05",
+   "presa": "OG05_2",
+   "durata": 1.058,
+   "picco_momentaneo": -22.4,
+   "ritocco": 0.0,
+   "livello": 0.417
+  },
+  "damigiana": {
+   "file": "damigiana.opus",
+   "codice": "OG06",
+   "presa": "OG06_1",
+   "durata": 1.968,
+   "picco_momentaneo": -14.6,
+   "ritocco": 0.0,
+   "livello": 0.17
+  },
+  "occhiali": {
+   "file": "occhiali.opus",
+   "codice": "OG07",
+   "presa": "OG07_3",
+   "durata": 1.264,
+   "picco_momentaneo": -24.0,
+   "ritocco": 0.0,
+   "livello": 0.501
+  },
+  "batteria": {
+   "file": "batteria.opus",
+   "codice": "OG08",
+   "presa": "OG08_1",
+   "durata": 1.706,
+   "picco_momentaneo": -20.5,
+   "ritocco": 0.0,
+   "livello": 0.335
+  },
+  "diario": {
+   "file": "diario.opus",
+   "codice": "OG09",
+   "presa": "OG09_3",
+   "durata": 1.399,
+   "picco_momentaneo": -26.6,
+   "ritocco": 0.0,
+   "livello": 0.676
+  },
+  "cristalli": {
+   "file": "cristalli.opus",
+   "codice": "OG10",
+   "presa": "OG10_3",
+   "durata": 1.298,
+   "picco_momentaneo": -17.9,
+   "ritocco": 0.0,
+   "livello": 0.248
+  },
+  "borsa": {
+   "file": "borsa.opus",
+   "codice": "OG11",
+   "presa": "OG11_2",
+   "durata": 1.252,
+   "picco_momentaneo": -22.5,
+   "ritocco": 0.0,
+   "livello": 0.422
+  },
+  "stecca": {
+   "file": "stecca.opus",
+   "codice": "OG12",
+   "presa": "OG12_2",
+   "durata": 1.36,
+   "picco_momentaneo": -15.4,
+   "ritocco": 0.0,
+   "livello": 0.186
+  },
+  "pistola": {
+   "file": "pistola.opus",
+   "codice": "OG13",
+   "presa": "OG13_3",
+   "durata": 1.245,
+   "picco_momentaneo": -19.0,
+   "ritocco": 0.0,
+   "livello": 0.282
+  },
+  "cartucce": {
+   "file": "cartucce.opus",
+   "codice": "OG14",
+   "presa": "OG14_3",
+   "durata": 0.705,
+   "picco_momentaneo": -23.4,
+   "ritocco": 0.0,
+   "livello": 0.468
+  },
+  "giubbotto": {
+   "file": "giubbotto.opus",
+   "codice": "OG15",
+   "presa": "OG15_1",
+   "durata": 1.396,
+   "picco_momentaneo": -14.7,
+   "ritocco": 0.0,
+   "livello": 0.172
+  },
+  "benzina": {
+   "file": "benzina.opus",
+   "codice": "OG16",
+   "presa": "OG16_1",
+   "durata": 1.93,
+   "picco_momentaneo": -14.3,
+   "ritocco": 0.0,
+   "livello": 0.164
+  },
+  "chiave-inglese": {
+   "file": "chiave-inglese.opus",
+   "codice": "OG17",
+   "presa": "OG17_3",
+   "durata": 1.122,
+   "picco_momentaneo": -15.9,
+   "ritocco": 0.0,
+   "livello": 0.197
+  },
+  "medicine": {
+   "file": "medicine.opus",
+   "codice": "OG18",
+   "presa": "OG18_3",
+   "durata": 1.264,
+   "picco_momentaneo": -19.3,
+   "ritocco": 0.0,
+   "livello": 0.292
+  },
+  "lasciapassare": {
+   "file": "lasciapassare.opus",
+   "codice": "OG19",
+   "presa": "OG19_1",
+   "durata": 1.416,
+   "picco_momentaneo": -21.8,
+   "ritocco": 0.0,
+   "livello": 0.389
+  },
+  "registro": {
+   "file": "registro.opus",
+   "codice": "OG20",
+   "presa": "effetti:libro-1.opus",
+   "durata": 0.56,
+   "picco_momentaneo": -21.5,
+   "ritocco": 0.0,
+   "livello": 0.376
+  },
+  "giocattolo": {
+   "file": "giocattolo.opus",
+   "codice": "OG21",
+   "presa": "OG21_2",
+   "durata": 1.305,
+   "picco_momentaneo": -23.9,
+   "ritocco": 0.0,
+   "livello": 0.495
+  },
+  "anello": {
+   "file": "anello.opus",
+   "codice": "OG22",
+   "presa": "OG22_2",
+   "durata": 1.308,
+   "picco_momentaneo": -22.4,
+   "ritocco": 0.0,
+   "livello": 0.417
+  },
+  "santino": {
+   "file": "santino.opus",
+   "codice": "OG23",
+   "presa": "OG23_2",
+   "durata": 1.203,
+   "picco_momentaneo": -28.0,
+   "ritocco": 0.0,
+   "livello": 0.794
+  },
+  "coperta": {
+   "file": "coperta.opus",
+   "codice": "OG24",
+   "presa": "OG24_3",
+   "durata": 1.323,
+   "picco_momentaneo": -16.5,
+   "ritocco": 0.0,
+   "livello": 0.211
+  },
+  "lettera": {
+   "file": "lettera.opus",
+   "codice": "OG25",
+   "presa": "effetti:busta-1.opus",
+   "durata": 0.246,
+   "picco_momentaneo": -19.7,
+   "ritocco": 0.0,
+   "livello": 0.305
+  },
+  "fucile": {
+   "file": "fucile.opus",
+   "codice": "OG26",
+   "presa": "OG26_2",
+   "durata": 1.308,
+   "picco_momentaneo": -23.7,
+   "ritocco": 0.0,
+   "livello": 0.484
+  },
+  "biglietto": {
+   "file": "biglietto.opus",
+   "codice": "OG27",
+   "presa": "effetti:biglietto-1.opus",
+   "durata": 0.434,
+   "picco_momentaneo": -22.6,
+   "ritocco": 0.0,
+   "livello": 0.427
+  },
+  "bevi-1": {
+   "file": "bevi-1.opus",
+   "codice": "AZ01a",
+   "presa": "AZ01a_2",
+   "durata": 1.839,
+   "picco_momentaneo": -20.7,
+   "ritocco": 0.0,
+   "livello": 0.432
+  },
+  "bevi-2": {
+   "file": "bevi-2.opus",
+   "codice": "AZ01b",
+   "presa": "AZ01b_2",
+   "durata": 3.127,
+   "picco_momentaneo": -20.6,
+   "ritocco": 0.0,
+   "livello": 0.427
+  },
+  "bevi-3": {
+   "file": "bevi-3.opus",
+   "codice": "AZ01c",
+   "presa": "AZ01c_3",
+   "durata": 4.883,
+   "picco_momentaneo": -20.2,
+   "ritocco": 0.0,
+   "livello": 0.407
+  },
+  "tanica-vuota": {
+   "file": "tanica-vuota.opus",
+   "codice": "AZ02",
+   "presa": "AZ02_3",
+   "durata": 1.049,
+   "picco_momentaneo": -19.8,
+   "ritocco": 0.0,
+   "livello": 0.389
+  },
+  "mangia": {
+   "file": "mangia.opus",
+   "codice": "AZ03",
+   "presa": "AZ03_1",
+   "durata": 2.795,
+   "picco_momentaneo": -18.4,
+   "ritocco": 0.0,
+   "livello": 0.331
+  },
+  "pozzo": {
+   "file": "pozzo.opus",
+   "codice": "AZ04",
+   "presa": "AZ04_1",
+   "durata": 5.303,
+   "picco_momentaneo": -13.7,
+   "ritocco": 0.0,
+   "livello": 0.193
+  },
+  "pompa": {
+   "file": "pompa.opus",
+   "codice": "AZ05",
+   "presa": "AZ05_1",
+   "durata": 5.987,
+   "picco_momentaneo": -14.0,
+   "ritocco": 0.0,
+   "livello": 0.2
+  },
+  "sorgente": {
+   "file": "sorgente.opus",
+   "codice": "AZ06",
+   "presa": "AZ06_1",
+   "durata": 5.896,
+   "picco_momentaneo": -16.2,
+   "ritocco": 0.0,
+   "livello": 0.257
+  },
+  "versa": {
+   "file": "versa.opus",
+   "codice": "AZ07",
+   "presa": "AZ07_1",
+   "durata": 2.4,
+   "picco_momentaneo": -14.5,
+   "ritocco": 0.0,
+   "livello": 0.211
+  },
+  "conserve": {
+   "file": "conserve.opus",
+   "codice": "AZ08",
+   "presa": "AZ08_2",
+   "durata": 2.328,
+   "picco_momentaneo": -18.9,
+   "ritocco": 0.0,
+   "livello": 0.351
+  },
+  "banco": {
+   "file": "banco.opus",
+   "codice": "AZ09",
+   "presa": "AZ09_1",
+   "durata": 1.18,
+   "picco_momentaneo": -22.8,
+   "ritocco": 0.0,
+   "livello": 0.55
+  },
+  "foto": {
+   "file": "foto.opus",
+   "codice": "AZ10",
+   "presa": "AZ10_3",
+   "durata": 1.592,
+   "picco_momentaneo": -24.2,
+   "ritocco": 0.0,
+   "livello": 0.646
+  },
+  "grata": {
+   "file": "grata.opus",
+   "codice": "AZ11",
+   "presa": "AZ11_1",
+   "durata": 4.325,
+   "picco_momentaneo": -11.4,
+   "ritocco": 0.0,
+   "livello": 0.148
+  },
+  "medicine-apre": {
+   "file": "medicine-apre.opus",
+   "codice": "AZ12",
+   "presa": "AZ12_2",
+   "durata": 2.098,
+   "picco_momentaneo": -25.3,
+   "ritocco": 0.0,
+   "livello": 0.733
+  },
+  "formaggio": {
+   "file": "formaggio.opus",
+   "codice": "AZ13",
+   "presa": "AZ13_2",
+   "durata": 1.916,
+   "picco_momentaneo": -27.0,
+   "ritocco": 0.0,
+   "livello": 0.891
+  },
+  "ringhio": {
+   "file": "ringhio.opus",
+   "codice": "AZ14",
+   "presa": "AZ14_1",
+   "durata": 2.902,
+   "picco_momentaneo": -14.6,
+   "ritocco": 0.0,
+   "livello": 0.302
+  },
+  "morso": {
+   "file": "morso.opus",
+   "codice": "AZ15",
+   "presa": "AZ15_1",
+   "durata": 1.247,
+   "picco_momentaneo": -21.3,
+   "ritocco": 0.0,
+   "livello": 0.653
+  },
+  "cane-pugno": {
+   "file": "cane-pugno.opus",
+   "codice": "AZ16",
+   "presa": "AZ16_1",
+   "durata": 1.307,
+   "picco_momentaneo": -18.1,
+   "ritocco": 0.0,
+   "livello": 0.452
+  },
+  "cane-coltello": {
+   "file": "cane-coltello.opus",
+   "codice": "AZ17",
+   "presa": "AZ17_3",
+   "durata": 0.497,
+   "picco_momentaneo": -17.9,
+   "ritocco": 0.0,
+   "livello": 0.442
+  },
+  "cane-crolla": {
+   "file": "cane-crolla.opus",
+   "codice": "AZ18",
+   "presa": "AZ18_3",
+   "durata": 2.28,
+   "picco_momentaneo": -20.8,
+   "ritocco": 0.0,
+   "livello": 0.617
+  },
+  "cane-scappa": {
+   "file": "cane-scappa.opus",
+   "codice": "AZ19",
+   "presa": "AZ19_3",
+   "durata": 2.798,
+   "picco_momentaneo": -21.3,
+   "ritocco": 0.0,
+   "livello": 0.462
+  },
+  "pugno": {
+   "file": "pugno.opus",
+   "codice": "AZ20",
+   "presa": "AZ20_3",
+   "durata": 0.725,
+   "picco_momentaneo": -23.2,
+   "ritocco": 0.0,
+   "livello": 0.813
+  },
+  "vito-chiave": {
+   "file": "vito-chiave.opus",
+   "codice": "AZ21",
+   "presa": "AZ21_2",
+   "durata": 1.341,
+   "picco_momentaneo": -19.3,
+   "ritocco": 0.0,
+   "livello": 0.519
+  },
+  "vito-coltello": {
+   "file": "vito-coltello.opus",
+   "codice": "AZ22",
+   "presa": "AZ22_1",
+   "durata": 0.557,
+   "picco_momentaneo": -16.4,
+   "ritocco": 0.0,
+   "livello": 0.372
+  },
+  "tubo": {
+   "file": "tubo.opus",
+   "codice": "AZ23",
+   "presa": "AZ23_1",
+   "durata": 1.079,
+   "picco_momentaneo": -16.4,
+   "ritocco": 0.0,
+   "livello": 0.372
+  },
+  "vito-crolla": {
+   "file": "vito-crolla.opus",
+   "codice": "AZ24",
+   "presa": "AZ24_3",
+   "durata": 2.937,
+   "picco_momentaneo": -14.4,
+   "ritocco": 0.0,
+   "livello": 0.295
+  },
+  "pistola-fuori": {
+   "file": "pistola-fuori.opus",
+   "codice": "AZ25",
+   "presa": "AZ25_1",
+   "durata": 1.367,
+   "picco_momentaneo": -22.1,
+   "ritocco": 0.0,
+   "livello": 0.507
+  },
+  "sbarra": {
+   "file": "sbarra.opus",
+   "codice": "AZ26",
+   "presa": "AZ26_2",
+   "durata": 3.0,
+   "picco_momentaneo": -16.6,
+   "ritocco": 0.0,
+   "livello": 0.269
+  },
+  "sparo": {
+   "file": "sparo.opus",
+   "codice": "AZ27",
+   "presa": "AZ27_3",
+   "durata": 5.5,
+   "picco_momentaneo": -20.5,
+   "ritocco": 0.0,
+   "livello": 0.944
+  },
+  "clic": {
+   "file": "clic.opus",
+   "codice": "AZ28",
+   "presa": "AZ28_1",
+   "durata": 0.735,
+   "picco_momentaneo": -24.1,
+   "ritocco": 0.0,
+   "livello": 0.638
+  },
+  "cosimo-mani": {
+   "file": "cosimo-mani.opus",
+   "codice": "AZ29",
+   "presa": "AZ29_1",
+   "durata": 2.893,
+   "picco_momentaneo": -15.2,
+   "ritocco": 0.0,
+   "livello": 0.324
+  },
+  "fucile-aperto": {
+   "file": "fucile-aperto.opus",
+   "codice": "AZ30",
+   "presa": "AZ30_2",
+   "durata": 3.959,
+   "picco_momentaneo": -21.4,
+   "ritocco": 0.0,
+   "livello": 0.468
+  }
+ }
+}

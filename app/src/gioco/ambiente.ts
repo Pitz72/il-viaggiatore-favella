@@ -17,6 +17,8 @@
 //    (gioco/musica.ts, DENTRO), più basso e senza gli acuti.
 //  · Luogo per luogo, l'orecchio di Simone (LUOGHI): dove il letto si sente
 //    troppo, scende.
+//  · Dopo lo sparo al guado («Il colpo parte e copre il rumore del greto. Poi
+//    solo il vento»), il greto tace e al guado resta il vento delle colline.
 //  · Quando il narratore parla l'ambiente scende un poco, come la musica.
 //  · Sul canale «ambiente» del bus sonoro (lib/suono.ts): il cursore Ambiente
 //    delle opzioni, il generale, il mono, il silenzio in secondo piano.
@@ -66,6 +68,8 @@ const SCENDE = 0.15, SALE = 0.9, ASPETTA_A_SALIRE = 0.8;
 const DISSOLVENZA = 3.5;
 const ACCENTO_ENTRA = 2.5;
 const SPEGNI = 2.5;
+/** Dopo lo sparo il greto si spegne di colpo e sale il vento. */
+const DOPO_LO_SPARO = 0.6;
 
 interface Voce { file: string; durata: number; livello: number }
 interface Indice { formato: number; ambienti: Record<string, Voce> }
@@ -168,19 +172,21 @@ class Ambiente {
   }
 
   /** L'ambiente di adesso: la zona (niente alla soglia), il luogo, e il tipo d'interno (Panorama.tsx) se si è al chiuso. */
-  async vai(zona: string | null, luogo: string | null, interno?: string) {
+  async vai(zona: string | null, luogo: string | null, interno?: string, dopoLoSparo = false) {
     const ctx = this.contesto();
     const d = (interno && DENTRO[interno]) || APERTO;
     this.filtro!.frequency.setTargetAtTime(d.taglio, ctx.currentTime, 0.35);
     this.dentro!.gain.setTargetAtTime(d.livello * ((luogo && LUOGHI[luogo]) || 1), ctx.currentTime, 0.35);
     const turno = ++this.turno;
-    this.voluti = { letto: zona ? LETTI[zona] : undefined, accento: zona && luogo ? ACCENTI[luogo] : undefined };
+    const sparo = dopoLoSparo && luogo === "guado";
+    this.voluti = sparo ? { letto: LETTI.z6, accento: undefined }
+      : { letto: zona ? LETTI[zona] : undefined, accento: zona && luogo ? ACCENTI[luogo] : undefined };
     const indice = await this.leggiIndice();
     if (!indice || turno !== this.turno) return;
     this.sgombra(indice);
     await Promise.all([
-      this.cambia(ctx, indice, "letto", this.voluti.letto, 1, DISSOLVENZA, turno),
-      this.cambia(ctx, indice, "accento", this.voluti.accento, ACCENTO, ACCENTO_ENTRA, turno),
+      this.cambia(ctx, indice, "letto", this.voluti.letto, 1, sparo ? DOPO_LO_SPARO : DISSOLVENZA, turno),
+      this.cambia(ctx, indice, "accento", this.voluti.accento, ACCENTO, sparo ? DOPO_LO_SPARO : ACCENTO_ENTRA, turno),
     ]);
   }
 

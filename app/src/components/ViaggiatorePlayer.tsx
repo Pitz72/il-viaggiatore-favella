@@ -48,6 +48,7 @@ import { ROOM_ZONE, VIAGGIATORE_GAME, ZONE_THEME, type ZoneKey, zoneOf } from ".
 import Panorama, { tipoInterno, type Clima } from "../gioco/Panorama";
 import { musica } from "../gioco/musica";
 import { ambiente } from "../gioco/ambiente";
+import { rumori } from "../gioco/rumori";
 import ComeSiGioca from "../gioco/ComeSiGioca";
 import Taccuino from "../gioco/Taccuino";
 import Conferma from "../gioco/Conferma";
@@ -256,7 +257,10 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   };
   const viaDallaScelta = () => { window.clearTimeout(sosta.current); detta.current = null; };
   /** Un turno nuovo (o una partita ripresa): le risposte sotto il mouse sono altre. */
-  const nuovoTurno = () => { turnoDa.current = performance.now(); viaDallaScelta(); };
+  /** la voce che aspetta un rumore (prima il rumore, poi la voce: gioco/rumori.ts); un comando nuovo la annulla */
+  const voceDopo = useRef<number | null>(null);
+  const annullaVoceDopo = () => { if (voceDopo.current !== null) { window.clearTimeout(voceDopo.current); voceDopo.current = null; } };
+  const nuovoTurno = () => { turnoDa.current = performance.now(); annullaVoceDopo(); viaDallaScelta(); };
 
   useEffect(() => {
     let vivo = true;
@@ -273,24 +277,27 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
       // né ai tasti di modifica né a Tab: passare da un pulsante all'altro non è parlarle sopra
       if (["Shift", "Control", "Alt", "AltGraph", "Meta", "CapsLock", "Tab"].includes(e.key)) return;
       zittita.current = e.key === "Escape" && voce.parla;
+      annullaVoceDopo();
       voce.ferma();
     };
     window.addEventListener("keydown", tasto, true);
-    return () => { vivo = false; window.removeEventListener("keydown", tasto, true); voce.ferma(); };
+    return () => { vivo = false; window.removeEventListener("keydown", tasto, true); annullaVoceDopo(); voce.ferma(); };
   }, []);
   // il volume lo segue il bus sonoro (lib/suono.ts); passando al lettore di schermo la voce tace subito
   useEffect(() => { if (!recitata) voce.ferma(); }, [recitata]);
 
   // ── la musica delle zone e gli ambienti ────────────────────────────
   // seguono il luogo (zona e interno); a viaggio finito si spengono (mai sopra il finale); lasciando la partita si chiudono
+  const sparato = mondo.stati?.["stato di cosimo"] === "abbattuto";   // dopo lo sparo, al guado solo il vento
   useEffect(() => {
     if (fase !== "gioca") return;
     if (finita) { musica.ferma(); ambiente.ferma(); return; }
     const z = zoneOf(mondo.roomId);
     const zona = z === "z0" ? null : z, interno = tipoInterno(mondo.roomId);
     musica.vai(zona, interno);
-    ambiente.vai(zona, mondo.roomId, interno);
-  }, [fase, finita, mondo.roomId]);
+    ambiente.vai(zona, mondo.roomId, interno, sparato);
+    rumori.prepara();
+  }, [fase, finita, mondo.roomId, sparato]);
   useEffect(() => () => { musica.chiudi(); ambiente.chiudi(); }, []);
 
   // ── avvio del motore ────────────────────────────────────────────────
@@ -344,7 +351,7 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   }, [voci, finita, trofeiViaggio.length, opz.testo]);   // anche col testo che cambia: il fondo resta in vista
 
   // ── un turno ───────────────────────────────────────────────────────
-  const applica = (etichetta: string, e: TurnoEsito) => {
+  const applica = (etichetta: string, e: TurnoEsito, comando = etichetta) => {
     nuovoTurno();
     if (e.ricominciata) {
       // RICOMINCIA confermato: il mondo è quello dell'inizio, e per i trofei e il taccuino è un viaggio nuovo (le sfide
@@ -357,7 +364,10 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
     const blocchi = analizza(e.text);
     const statiDopo = statiDelleImmagini(sessione.current?.stato().stati);
     setVoci((v) => [...v, { id: contatore.current++, cmd: etichetta, blocchi, stati: statiDopo, nuova: true }]);
-    daiVoce(blocchi);
+    // prima il rumore di quello che è successo, poi la voce che lo racconta (gioco/rumori.ts)
+    const attesa = sessione.current && !e.ricominciata ? rumori.turno(comando, mondo, sessione.current.stato()) : 0;
+    if (attesa > 0) voceDopo.current = window.setTimeout(() => { voceDopo.current = null; daiVoce(blocchi); }, attesa);
+    else daiVoce(blocchi);
     const nuovi = blocchi.flatMap((b) => (b.tipo === "battuta" ? [b.chi] : []));
     if (nuovi.length) setIncontrati((p) => Array.from(new Set([...p, ...nuovi])));
     const fin = blocchi.find((b) => b.tipo === "finale");
@@ -451,7 +461,7 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
     setNonSalvati((n) => n + 1);
     storia.current = [...storia.current.filter((x) => x !== cmd), cmd].slice(-60);
     iStoria.current = -1;
-    applica(etichettaDi(cmd, etichetta), sessione.current.step(cmd));
+    applica(etichettaDi(cmd, etichetta), sessione.current.step(cmd), cmd);
   };
 
   /** Prima di una scelta che costa il motore dice cosa farebbe (senza farlo): se si
@@ -721,7 +731,7 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   useEffect(() => {
     if (!import.meta.env.DEV) return;
     const w = window as unknown as { __gioco?: object };
-    w.__gioco = { manda, sessione: () => sessione.current, mondo: () => mondo, richiesta: () => richiesta, conferma: confermaSi, musica: () => musica.diagnosi(), ambiente: () => ambiente.diagnosi(), parla: () => voce.parla };
+    w.__gioco = { manda, sessione: () => sessione.current, mondo: () => mondo, richiesta: () => richiesta, conferma: confermaSi, musica: () => musica.diagnosi(), ambiente: () => ambiente.diagnosi(), rumori: () => rumori.diagnosi(), parla: () => voce.parla };
     return () => { delete w.__gioco; };
   });
 

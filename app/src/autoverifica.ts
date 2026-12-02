@@ -21,6 +21,7 @@ import { cacheTrailer, disegnaScena, preparaTutto } from "./trailer/paesaggi";
 import { caricaTavoleTrailer, tavoleTrailer } from "./trailer/tavole";
 import { stampaMappaPronta } from "./trailer/scene/mappa";
 import { caricaEffetti, varianti } from "./lib/effetti";
+import { rumori } from "./gioco/rumori";
 
 /** Il trailer, fotogramma per fotogramma: ogni scena si disegna su una tela piccola a passi di 1/120 di secondo, dall'inizio
  *  al menu, e nessun fotogramma deve fallire; le tavole dipinte devono esserci tutte. Nella 1.43.0 un fotogramma solo falliva
@@ -142,6 +143,17 @@ async function provaLaVoce(testoAvvio: string, nota: (r: string) => void): Promi
     const vuote = chiavi.filter((k) => !varianti(k));
     if (!caricati || vuote.length) { ok = false; nota(`KO effetti: ${caricati ? "mancano " + vuote.join(", ") : "non si caricano"}`); }
     else nota(`ok effetti: caricati e decodificati (${chiavi.map((k) => `${k} ${varianti(k)}`).join(", ")})`);
+  }
+  // i rumori di oggetti e azioni (gioco/rumori.ts): tutti quelli dell'indice decodificati dentro il pacchetto
+  try {
+    const ri = await fetch(`${import.meta.env.BASE_URL}rumori/indice.json`);
+    const attesi = ri.ok ? Object.keys(((await ri.json()) as { rumori?: object }).rumori ?? {}).length : 0;
+    await rumori.prepara();
+    const { caricati } = rumori.diagnosi();
+    if (!attesi || caricati !== attesi) { ok = false; nota(`KO rumori: ${attesi ? `${caricati} decodificati su ${attesi}` : "l'indice non si legge"}`); }
+    else nota(`ok rumori: ${caricati} su ${attesi} decodificati`);
+  } catch (e) {
+    ok = false; nota(`KO rumori: ${e instanceof Error ? e.message : e}`);
   }
   // la voce inglese (il narratore, Kira e tutti i personaggi): l'indice con le corrispondenze, una parte decodificata davvero
   // per cartella (la principale e quelle a parte), la traccia del trailer inglese

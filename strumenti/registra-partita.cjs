@@ -14,6 +14,10 @@
 //  da git). Se il gioco finisce in un luogo diverso dal percorso, si ferma.
 //  Nato il 2 dicembre 2026 per far sentire a Simone il mix di voce, musica e
 //  ambienti senza che dovesse giocare (pre-produzione/13-ambienti.md).
+//  Per i rumori di oggetti e azioni (pre-produzione/14-oggetti-e-azioni.md) il percorso porta i suoi frammenti:
+//      python strumenti/percorso-ascolto.py --rumori <scena> <scena.json>
+//      desktop\node_modules\.bin\electron strumenti\registra-partita.cjs <scena.json>
+//  e i video sono video/rumori-<scena>-<frammento>.mp4.
 // ====================================================================
 const { app, BrowserWindow, session } = require("electron");
 const { spawnSync } = require("node:child_process");
@@ -24,11 +28,13 @@ const os = require("node:os");
 const RADICE = path.resolve(__dirname, "..");
 const URL_DEV = "http://localhost:5200/";
 const L = 1280, A = 720;
-const percorso = JSON.parse(fs.readFileSync(process.argv.find((a) => a.endsWith(".json")), "utf-8"));
+// il percorso: un elenco di comandi, o {comandi, frammenti} quando porta i suoi tratti (strumenti/percorso-ascolto.py --rumori)
+const letto = JSON.parse(fs.readFileSync(process.argv.find((a) => a.endsWith(".json")), "utf-8"));
+const percorso = Array.isArray(letto) ? letto : letto.comandi;
 const scelte = process.argv.filter((a) => /^z\d$/.test(a));
 
 // i tratti registrati di ogni zona: intervalli di comandi del percorso (strumenti/percorso-ascolto.py), estremi compresi
-const FRAMMENTI = [
+const FRAMMENTI_AMBIENTI = [
   { zona: "z1", nome: "acquaviva", menu: true, tratti: [[0, 2], [6, 8]] },      // dal menu: la stazione, il biglietto, piazza, casa; il bar e Nunzio
   { zona: "z2", nome: "piana", tratti: [[14, 19]] },                           // il margine, la piana, la masseria, il pozzo e Saverio
   { zona: "z3", nome: "invaso", tratti: [[28, 30], [36, 40], [42, 43]] },      // la conca, il relitto; fondale e torre; la diga e Iole
@@ -36,7 +42,8 @@ const FRAMMENTI = [
   { zona: "z5", nome: "paese", tratti: [[68, 69], [87, 89]] },                 // la porta, la piazzetta; l'osteria e Rosaria
   { zona: "z6", nome: "colline", tratti: [[105, 107], [120, 123]] },           // la salita, il sentiero, la cappella; la sorgente, la grotta
   { zona: "z7", nome: "guado", tratti: [[140, 140], [143, 144], [155, 155]] }, // il valico, il guado e Cosimo; la strada di Acquamorta
-].filter((f) => !scelte.length || scelte.includes(f.zona));
+];
+const FRAMMENTI = (Array.isArray(letto) ? FRAMMENTI_AMBIENTI : letto.frammenti).filter((f) => !scelte.length || scelte.includes(f.zona));
 
 const dormi = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -146,7 +153,7 @@ app.whenReady().then(async () => {
     await dormi(1500);
   }
   for (const f of FRAMMENTI) {
-    const file = path.join(RADICE, "video", `ascolto-${f.zona}-${f.nome}.mp4`);
+    const file = path.join(RADICE, "video", `${Array.isArray(letto) ? "ascolto" : letto.prefisso}-${f.zona}-${f.nome}.mp4`);
     let registra = false;
     if (f.menu) {
       await avvia(); registra = true;

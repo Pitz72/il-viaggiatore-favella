@@ -15,6 +15,15 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
   fuoco dell'osteria, la sorgente, l'acqua del guado, la strada di Acquamorta, un cane lontano alla porta del paese. Negli interni si sentono da fuori, filtrati come la
   musica; sotto la voce del narratore scendono. Si caricano uno per volta (`app/public/ambienti/`, `gioco/ambiente.ts`); sono fuori
   dalla licenza libera, come gli effetti (`LICENSE-CONTENUTI.md`).
+- **I rumori di oggetti e azioni**: ogni oggetto suona quando si prende, quando si posa (più piano) e quando si dà; si sentono i
+  sorsi dalla tanica e la tanica vuota, il pozzo, la pompa, la sorgente, l'acqua versata e il cibo sul banco, le conserve, il formaggio
+  di Tore, la foto raddrizzata, la grata. Gli scontri sono veri ma asciutti, come li dice il testo: il ringhio del cane della serra, il
+  morso, i pugni e il coltello, il cane che crolla o scappa col boccone; Vito con la chiave inglese, il coltello o i cazzotti, il suo
+  tubo di ferro, la pistola tirata fuori nel bluff, la sbarra del casello; lo sparo al guado, Cosimo che apre il fucile o scarica la
+  pistola. Prima il rumore, poi la voce del narratore. Cinquantanove rumori (56 generati con ElevenLabs, tre presi dagli effetti del
+  trailer), agganciati ai cambi di stato della partita e non al testo, quindi uguali in italiano e in inglese (`app/public/rumori/`,
+  `gioco/rumori.ts`); fuori dalla licenza libera, come gli effetti e gli ambienti (`LICENSE-CONTENUTI.md`). Dopo lo sparo, al guado,
+  il greto tace e resta il vento, come dice il testo.
 - **Il cursore «Ambiente»** nelle opzioni audio, con un canale suo: regola l'ambiente del menu d'avvio e quelli della partita.
 
 ### Cambiato

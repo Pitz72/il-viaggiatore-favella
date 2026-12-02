@@ -12,7 +12,7 @@ e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetic
 invece si decodificano tutti all'avvio). Censimento e scelte in [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md);
 li controlla `collaudo/ambienti.py`. I livelli: misurati a −23 LUFS e poi ritoccati sull'analisi di `strumenti/ambienti-analisi.py`.
 
-- **I master** (`effetti/master/`, 112 MP3 a 44,1 kHz stereo, 15 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
+- **I master** (`effetti/master/`, 280 MP3 a 44,1 kHz stereo, 25 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
   che copie hanno lo dice [`sviluppo/REGISTRO.md`](../sviluppo/REGISTRO.md) (M18). Nella stessa cartella c'è `ascolta.html`, una
   pagina per ascoltarli tutti, divisi per suono, `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca, `ascolta-menu.html`, le tre prese dell'ambiente del menu, e `ascolta-acquaviva.html`, le tre del letto di Acquaviva.
 - **Come si rifanno**: `python strumenti/effetti.py` (dai master scelti agli Opus e all'indice: taglio, colpi singoli dalle
@@ -23,7 +23,7 @@ li controlla `collaudo/ambienti.py`. I livelli: misurati a −23 LUFS e poi rito
 - **La licenza** non è ancora decisa: finché non si legge nei termini di ElevenLabs che cosa permette il piano di Simone, valgono come
   le voci ElevenLabs, escluse dalla licenza libera (`LICENSE-CONTENUTI.md`).
 - **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, 6 il 1° dicembre (T05e, 60 crediti; A01, 300) e 18 il 2 dicembre (Z1, tre prese, 300; gli altri sei letti e i nove accenti, una
-presa ciascuno, 1.500; poi il cane lontano, AC10, 100) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
+presa ciascuno, 1.500; poi il cane lontano, AC10, 100; poi i 56 rumori di oggetti e azioni, tre prese ciascuno, 1.320) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
   secondi), sommati dai costi che il connettore dà per ogni generazione. Il preventivo del connettore ne diceva 2.354: era molto
   più alto del vero.
 
@@ -107,6 +107,76 @@ Il nome è il numero del censimento e la presa: `T05a_2.mp3` è la seconda presa
 
 Tutti con `prompt_influence` 0,5; L02, A01, Z1–Z7 e AC1–AC10 col giro continuo (`loop`). Le parti intonate del censimento (bip, campane, arpa, accordi) e i
 suoni che il trailer fa solo senza il brano (rintocchi, tonfi, vento, bordone) non sono stati generati, di proposito.
+
+## I rumori di oggetti e azioni (2 dicembre 2026)
+
+Censimento e decisioni di Simone in [`pre-produzione/14-oggetti-e-azioni.md`](../pre-produzione/14-oggetti-e-azioni.md); nel gioco
+`app/public/rumori/` (59 Opus mono e `indice.json`, 0,8 MB), suonati da `app/src/gioco/rumori.ts` sui cambi di stato della partita.
+Si rifanno con `python strumenti/rumori.py` (presa scelta, silenzio tolto, picco a −1,5 dBFS, livello dal picco momentaneo per
+famiglia: oggetti −30, azioni −28, colpi −25, sparo −21 LUFS); le prese si confrontano con `python strumenti/rumori-analisi.py`.
+Li controlla `collaudo/rumori.py`, le scelte turno per turno `app/scripts/rumori-node.mjs`, nella CI. Tre prese per ciascuno
+(`<codice>_{1,2,3}.mp3`, 168 file, 9,4 MB), con `prompt_influence` 0,5 e senza giro continuo; tre rumori non si sono generati
+perché ci sono già fra gli effetti del trailer: il registro (OG20, `libro-1.opus`), la lettera (OG25, `busta-1.opus`), il biglietto
+(OG27, `biglietto-1.opus`).
+
+| Codice · nel gioco | Presa scelta | Secondi | Prompt |
+|---|---|---|---|
+| OG01 · `mappa` | 2 | 1,5 | A folded paper map picked up from a wooden shelf, dry paper rustle, close |
+| OG02 · `orologio` | 1 | 1,5 | A gold wristwatch lifted out of a wooden drawer, small metal strap clink, close |
+| OG03 · `coltello` | 1 | 1,5 | A kitchen knife picked up from a steel sink, blade scraping on metal, close |
+| OG04 · `filtro` | 3 | 1,5 | A cloth sock filled with charcoal and sand picked up, soft gritty crunch, close |
+| OG05 · `pastiglie` | 2 | 1,5 | A small dented aluminium tube of tablets picked up, tablets rattling inside, close |
+| OG06 · `damigiana` | 1 | 2,0 | An empty glass demijohn in a straw casing lifted, hollow glass knock, straw creak, close |
+| OG07 · `occhiali` | 3 | 1,5 | A pair of sunglasses picked up and folded, light plastic click, close |
+| OG08 · `batteria` | 1 | 2,0 | A heavy car battery lifted from a metal floor, dull plastic thud, effort, close |
+| OG09 · `diario` | 3 | 1,5 | A small damp notebook picked up, soft limp pages flutter, close |
+| OG10 · `cristalli` | 3 | 1,5 | Coarse salt crystals scooped up by hand, crisp crunchy grains, close |
+| OG11 · `borsa` | 2 | 1,5 | A canvas military bag picked up, heavy fabric rustle, buckle jingle, close |
+| OG12 · `stecca` | 2 | 1,5 | A carton of cigarettes picked up, light cardboard rustle, close |
+| OG13 · `pistola` | 3 | 1,5 | A heavy pistol picked up from concrete, solid metal scrape, close |
+| OG14 · `cartucce` | 3 | 1,5 | A small box of cartridges picked up, metal rounds rattling, close |
+| OG15 · `giubbotto` | 1 | 1,5 | An old leather jacket picked up, leather creak, zipper jingle, close |
+| OG16 · `benzina` | 1 | 2,0 | A half-full metal jerrycan of petrol lifted, liquid sloshing inside, close |
+| OG17 · `chiave-inglese` | 3 | 1,5 | A heavy steel wrench picked up from concrete, metal clank, close |
+| OG18 · `medicine` | 3 | 1,5 | A cardboard first-aid box picked up, blister packs rattling inside, close |
+| OG19 · `lasciapassare` | 1 | 1,5 | A folded sheet of paper handed over and pocketed, short paper rustle, close |
+| OG21 · `giocattolo` | 2 | 1,5 | A small carved wooden toy horse picked up from a stone windowsill, light wooden knock, close |
+| OG22 · `anello` | 2 | 2,0 | A thin gold ring picked out of a clay pot of dry geraniums, dry leaves rustle, tiny metal tink, close |
+| OG23 · `santino` | 2 | 1,5 | A small paper holy card slid out of a crack in a stone wall, faint paper whisper, close |
+| OG24 · `coperta` | 3 | 1,5 | A rough wool blanket picked up from a wooden bench, soft heavy fabric, close |
+| OG26 · `fucile` | 2 | 2,0 | A double-barrelled hunting shotgun picked up, wood and steel, faint mechanism rattle, close |
+| AZ01a · `bevi-1` | 2 | 2,0 | Drinking water from a metal canister, one slow swallow, quiet, close |
+| AZ01b · `bevi-2` | 2 | 3,5 | Drinking water from a metal canister, two slow swallows, quiet, close |
+| AZ01c · `bevi-3` | 3 | 5,0 | Drinking water from a metal canister, several long swallows until the canister sounds hollow, quiet, close |
+| AZ02 · `tanica-vuota` | 3 | 1,5 | An empty metal canister tipped up, hollow dry metal, no water, close |
+| AZ03 · `mangia` | 1 | 3 | Quiet chewing of dry bread, close, no voice |
+| AZ04 · `pozzo` | 1 | 6 | A metal canister lowered on a rope into a deep stone well, splash far below, rope pulled back up, water dripping |
+| AZ05 · `pompa` | 1 | 6 | A rusty hand pump worked in long strokes, metal squeal, water gushing through cloth into a canister |
+| AZ06 · `sorgente` | 1 | 6 | A thin trickle of spring water filling a metal canister slowly, outdoors, close |
+| AZ07 · `versa` | 1 | 2,5 | Water poured from a canister into a clay jug, short, close |
+| AZ08 · `conserve` | 2 | 2,5 | Tin cans clinking as they are taken out of a wooden crate, close |
+| AZ09 · `banco` | 1 | 1,5 | A cloth bundle of food set down on a wooden market counter, close |
+| AZ10 · `foto` | 3 | 2 | A small picture frame straightened on a wall, frame scraping on plaster, nail creak, close |
+| AZ11 · `grata` | 1 | 5 | Rusty bolts forced with a wrench, screeching metal, an iron grate swinging open, echo of a concrete underpass |
+| AZ12 · `medicine-apre` | 2 | 2,5 | A cardboard medicine box opened, blister pack popping, close |
+| AZ13 · `formaggio` | 2 | 2,5 | A knife cutting a slice of hard cheese on a wooden board, outdoors, close |
+| AZ14 · `ringhio` | 1 | 3 | A thin starving dog growling low, teeth bared, inside a greenhouse, close |
+| AZ15 · `morso` | 1 | 1,5 | A dog lunging and biting, short snarl, cloth tearing, close |
+| AZ16 · `cane-pugno` | 1 | 1,5 | A fist hitting a dog, dull thump, the dog snarls back, close |
+| AZ17 · `cane-coltello` | 3 | 1,5 | A knife thrust at a lunging dog, quick swish, a short yelp, close |
+| AZ18 · `cane-crolla` | 3 | 3 | A dog's last whimper, a light body falling on dry dirt, then silence |
+| AZ19 · `cane-scappa` | 3 | 3 | A scrap of food tossed, a dog's paws scrambling away through dry plants, fading |
+| AZ20 · `pugno` | 3 | 1,5 | A bare fist punching a big man in the chest, heavy dull thud, a grunt, outdoors |
+| AZ21 · `vito-chiave` | 2 | 1,5 | A heavy steel wrench striking a man's shoulder, blunt hit, a growl, outdoors |
+| AZ22 · `vito-coltello` | 1 | 1,5 | A knife stab through thick clothes, short and dull, a man's grunt |
+| AZ23 · `tubo` | 1 | 1,5 | An iron pipe swung and hitting ribs, heavy blunt impact, a sharp breath |
+| AZ24 · `vito-crolla` | 3 | 3 | A heavy man sliding down against a metal barrier, cloth on metal, a long breath |
+| AZ25 · `pistola-fuori` | 1 | 1,5 | A heavy pistol drawn from a jacket, metal on cloth, close |
+| AZ26 · `sbarra` | 2 | 3 | An old metal toll barrier lifted by hand, creaking hinge, outdoors |
+| AZ27 · `sparo` | 3 | 6 | One shotgun blast in a wide dry riverbed, long echo off the stones, then only wind |
+| AZ28 · `clic` | 1 | 1,5 | An unloaded pistol trigger pulled, a single dry click, silence, outdoors |
+| AZ29 · `cosimo-mani` | 1 | 3 | Muffled blows on a man who does not fight back, heavy breathing, outdoors |
+| AZ30 · `fucile-aperto` | 2 | 4 | A double-barrelled shotgun broken open, two shells pulled out one at a time, close |
 
 ## Le misure all'arrivo
 

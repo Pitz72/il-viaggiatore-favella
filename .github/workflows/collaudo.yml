@@ -82,7 +82,7 @@ jobs:
       - name: Le partite da principiante (il metodo del bilanciamento, controllo rapido)
         working-directory: collaudo
         run: python verosimili.py --controlla
-      - name: Le scelte che chiedono conferma, il testo del motore, le opzioni, la sequenza finale
+      - name: Le scelte che chiedono conferma, il testo del motore, le opzioni, la sequenza finale, i rumori
         run: |
           python collaudo/conferme.py
           python collaudo/testo.py
@@ -90,6 +90,7 @@ jobs:
           node app/scripts/posti-node.mjs
           node app/scripts/trofei-prove.mjs
           node app/scripts/finale-node.mjs
+          node app/scripts/rumori-node.mjs
       - name: I finali, le morti e i gesti giocati solo con i pulsanti
         run: python collaudo/pulsanti.py
       - name: La mappa (le tappe, i luoghi visitati, i nomi che non si toccano)
@@ -104,6 +105,8 @@ jobs:
         run: python collaudo/effetti.py
       - name: Gli ambienti della partita (file, livelli, licenza, tabelle del codice)
         run: python collaudo/ambienti.py
+      - name: I rumori di oggetti e azioni (file, livelli, licenza, tabelle del codice)
+        run: python collaudo/rumori.py
       - name: La traduzione inglese (ogni testo stampato trova la sua traduzione)
         run: python collaudo/traduzione.py
       - name: L'esploratore (giro corto, non blocca)

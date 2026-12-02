@@ -76,7 +76,8 @@ avevano preso il posto.
 
 Lo stesso vale per gli **ambienti** (`app/public/ambienti/`: l'aria delle sette zone e i dieci accenti dei luoghi), generati il
 2 dicembre 2026 con ElevenLabs Sound Effects e l'abbonamento dell'autore: esclusi da questa licenza, solo uso non commerciale. Senza
-di loro il gioco va avanti senza ambienti.
+di loro il gioco va avanti senza ambienti. E così i **rumori** di oggetti e azioni (`app/public/rumori/`: gli oggetti presi e posati, i
+sorsi, l'acqua, i colpi, lo sparo), generati lo stesso giorno: senza, il gioco va avanti in silenzio.
 
 ## In breve
 
