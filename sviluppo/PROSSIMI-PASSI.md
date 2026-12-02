@@ -20,8 +20,10 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    sull'ascolto di Simone. Resta aperto: decidere se anche il menu d'avvio segue la regola del mix. Dettagli in
 >    [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md).
 > 1b. **I rumori degli oggetti e delle azioni: il censimento, chiesto da Simone il 2 dicembre 2026.** Gli oggetti quando si prendono o
->    si maneggiano, le azioni (spari, cazzotti, bastonate, il cane della serra…). Si censisce come per gli ambienti, poi le decisioni a
->    questionario.
+>    si maneggiano, le azioni (spari, cazzotti, bastonate, il cane della serra…). **Censimento scritto** in
+>    [`pre-produzione/14-oggetti-e-azioni.md`](../pre-produzione/14-oggetti-e-azioni.md): 27 oggetti, 30 azioni, circa 56 generazioni,
+>    agganciati ai cambi di stato e non al testo. Decisioni di Simone (tutte le proposte): prima il rumore e poi la voce; oggetti presi,
+>    posati e dati; scontri veri ma asciutti; tre prese, sceglie Claude. Da fare: generare, mettere in partita, registrare i frammenti.
 > 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).

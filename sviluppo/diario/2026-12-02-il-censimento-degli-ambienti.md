@@ -106,5 +106,7 @@ computer («oggi è una giornata complicata») e ha chiesto tre cose:
 
 ## Questioni aperte
 - Simone ha approvato i frammenti rifatti («per ora è tutto approvato. Quindi va integrato»): portato su `main`, non rilasciato.
-- Il prossimo lavoro, chiesto da Simone: il censimento dei rumori degli oggetti e delle azioni.
+- Il censimento dei rumori di oggetti e azioni, chiesto da Simone subito dopo: scritto in `pre-produzione/14-oggetti-e-azioni.md`
+  (27 oggetti, 30 azioni fra vita di tutti i giorni e i tre scontri). Al questionario Simone ha preso tutte le proposte: prima il
+  rumore e poi la voce; oggetti presi, posati e dati; scontri veri ma asciutti; tre prese, scelgo io.
 - Il menu d'avvio non segue la regola «100, 50, 30»: va deciso se allinearlo.
