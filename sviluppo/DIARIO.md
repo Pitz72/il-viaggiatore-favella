@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-02 | sessione | 1.44.0 | [I rumori di oggetti e azioni](diario/2026-12-02-i-rumori-di-oggetti-e-azioni.md) — Generati con ElevenLabs i 56 rumori del censimento, tre prese ciascuno, scelte con l'analisi, e messi in partita: 59 rumori di |
 | 2026-12-02 | sessione | 1.44.0 | [Il censimento degli ambienti](diario/2026-12-02-il-censimento-degli-ambienti.md) — Censiti i 39 luoghi per i suoni d'ambiente, generati e messi in partita tutti gli ambienti (sette letti di zona e nove accenti), fissato |
 | 2026-12-01 | sessione | 1.44.0 | [Il rilascio 1.44.0 e la pausa](diario/2026-12-01-il-rilascio-1-44-0-e-la-pausa.md) — Rilasciata la **1.44.0**, su ordine di Simone: i rumori veri di ElevenLabs, i passi nuovi della Secca, il menu d'avvio con l'ambiente e |
 | 2026-12-01 | sessione | 1.43.1 | [Il menu d'avvio non è più muto](diario/2026-12-01-il-menu-d-avvio-non-e-piu-muto.md) — Finito il trailer, sotto il menu d'avvio entra l'alba sulla provinciale, un ambiente generato con ElevenLabs in giro continuo, e |

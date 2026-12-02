@@ -23,13 +23,15 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    si maneggiano, le azioni (spari, cazzotti, bastonate, il cane della serra…). **Censimento scritto** in
 >    [`pre-produzione/14-oggetti-e-azioni.md`](../pre-produzione/14-oggetti-e-azioni.md): 27 oggetti, 30 azioni, circa 56 generazioni,
 >    agganciati ai cambi di stato e non al testo. Decisioni di Simone (tutte le proposte): prima il rumore e poi la voce; oggetti presi,
->    posati e dati; scontri veri ma asciutti; tre prese, sceglie Claude. Da fare: generare, mettere in partita, registrare i frammenti.
+>    posati e dati; scontri veri ma asciutti; tre prese, sceglie Claude. **Fatto il 2 dicembre 2026**: 56 rumori generati (168 prese, 1.320 crediti), 59 nel gioco
+   (`app/public/rumori/`, `app/src/gioco/rumori.ts`), provati con partite vere e registrati in frammenti (`video/rumori-*.mp4`) per
+   Simone. **Da fare**: il suo ascolto, e i ritocchi che chiede (`RITOCCHI` in `strumenti/rumori.py`, le prese in `PRESE`).
 > 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
 > 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
 >    commerciale»): la decide lui, leggendo i termini. Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
->    crediti, e per gli effetti se ne sono spesi circa 915 (555 il 25 novembre, 360 il 1° dicembre). I crediti si guardano sul sito.
+>    crediti, e per gli effetti se ne sono spesi circa 4.135 (555 il 25 novembre, 360 il 1° dicembre, il 2 dicembre 1.900 per gli ambienti e 1.320 per i rumori di oggetti e azioni). I crediti si guardano sul sito.
 > 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
 > 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 112 MP3 degli effetti e degli ambienti (M18, una sola copia).
 >

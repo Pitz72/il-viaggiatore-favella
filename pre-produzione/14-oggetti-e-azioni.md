@@ -177,4 +177,10 @@ finché non si lascia il guado.
 3. Gli scontri **veri ma asciutti**, come li dice il testo.
 4. **Tre prese per rumore, sceglie Claude** con l'analisi, poi frammenti di partita registrati per l'ascolto di Simone.
 
-**Dove siamo** (2 dicembre 2026, sera): censimento scritto e decisioni prese; si comincia a generare.
+**Dove siamo** (2 dicembre 2026, notte): generati i 56 rumori, tre prese ciascuno (168 MP3 in `effetti/master/`, 1.320 crediti:
+meno della stima, perché molti durano meno di quanto si pensava), scelte le prese con `strumenti/rumori-analisi.py` e gli spettrogrammi
+(a mano due: la chiave inglese su Vito senza la risonanza lunga, AZ21_2, e un clic solo della pistola scarica, AZ28_1), fatti i 59
+Opus di `app/public/rumori/` (`strumenti/rumori.py`) e messi in partita (`app/src/gioco/rumori.ts`, che sceglie dai cambi di stato;
+`ViaggiatorePlayer.tsx`, che fa aspettare la voce finché il rumore non è passato, al più un secondo, 2,2 per lo sparo e i due crolli).
+Provati con partite vere (`app/scripts/rumori-node.mjs` sulle scene di `collaudo/rumori-scene.py`) e registrati in frammenti di
+partita per l'ascolto di Simone (`video/rumori-*.mp4`, `strumenti/percorso-ascolto.py --rumori`). Si aspetta il suo giudizio.
