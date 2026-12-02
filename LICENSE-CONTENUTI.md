@@ -74,6 +74,10 @@ come parte di questo gioco e **solo per uso non commerciale**, finché i diritti
 derivata o un uso commerciale deve toglierli o sostituirli: il gioco funziona anche senza, e suona allora i suoni sintetici che
 avevano preso il posto.
 
+Lo stesso vale per gli **ambienti** (`app/public/ambienti/`: l'aria delle sette zone e i dieci accenti dei luoghi), generati il
+2 dicembre 2026 con ElevenLabs Sound Effects e l'abbonamento dell'autore: esclusi da questa licenza, solo uso non commerciale. Senza
+di loro il gioco va avanti senza ambienti.
+
 ## In breve
 
 Puoi copiare, distribuire, modificare e riusare questi contenuti, anche a fini

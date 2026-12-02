@@ -78,7 +78,7 @@ export class ColonnaSonora {
   private sorgVoce: AudioBufferSourceNode | null = null;
   private voceDa = 0;          // istante del contesto in cui la sorgente è partita
   private voceOffset = 0;      // e da che punto della traccia
-  private canEffetti: AudioNode | null = null;
+  private canAmbiente: AudioNode | null = null;
   private canMusica: AudioNode | null = null;
   private menu: SuoniMenu | null = null;
   /** si risolve quando la voce è pronta (o non c'è): serve agli strumenti che rendono il suono offline */
@@ -161,10 +161,10 @@ export class ColonnaSonora {
   /** Il menu d'avvio: l'alba sulla provinciale, e dopo MENU_MUSICA_DOPO secondi il brano della prima zona. Una volta sola. */
   private avviaMenu() {
     const ac = this.ac;
-    if (!ac || this.menu || offline(ac) || !this.canEffetti) return;
+    if (!ac || this.menu || offline(ac) || !this.canAmbiente) return;
     const m: SuoniMenu = { ambiente: null, timer: null, musica: null };
     this.menu = m;
-    m.ambiente = giroEffetto(ac, this.canEffetti, "ambiente-alba", MENU_AMBIENTE, MENU_AMBIENTE_ENTRA);
+    m.ambiente = giroEffetto(ac, this.canAmbiente, "ambiente-alba", MENU_AMBIENTE, MENU_AMBIENTE_ENTRA);
     m.timer = setTimeout(() => { m.timer = null; void this.musicaMenu(m); }, MENU_MUSICA_DOPO * 1000);
   }
 
@@ -302,7 +302,7 @@ export class ColonnaSonora {
     // i canali del bus sonoro, tutti dentro il master (il tasto audio spegne tutto insieme)
     const effetti = canale(ac, "effetti", this.master);
     const musica = canale(ac, "musica", this.master);
-    this.canEffetti = effetti; this.canMusica = musica;
+    this.canAmbiente = canale(ac, "ambiente", this.master); this.canMusica = musica;   // l'ambiente del menu ha il suo cursore
 
     // i rumori sintetici passano da una «stanza» brevissima (0,22 s di coda che decade, solo un filo di mandata)
     this.rumori = ac.createGain();

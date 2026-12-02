@@ -8,6 +8,22 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+### Aggiunto
+- **Gli ambienti in partita**: sotto la musica di ogni zona gira l'aria del luogo, sette letti generati con ElevenLabs (il paese mezzo
+  vuoto di Acquaviva, le cicale della piana, il quasi silenzio dell'invaso, il vento nei guardrail, le voci lontane del paese, il vento
+  sulle colline, il greto del guado), e in dieci luoghi un accento suo: il pozzo, la diga, il fondale, il sottopasso, la discesa, il
+  fuoco dell'osteria, la sorgente, l'acqua del guado, la strada di Acquamorta, un cane lontano alla porta del paese. Negli interni si sentono da fuori, filtrati come la
+  musica; sotto la voce del narratore scendono. Si caricano uno per volta (`app/public/ambienti/`, `gioco/ambiente.ts`); sono fuori
+  dalla licenza libera, come gli effetti (`LICENSE-CONTENUTI.md`).
+- **Il cursore «Ambiente»** nelle opzioni audio, con un canale suo: regola l'ambiente del menu d'avvio e quelli della partita.
+
+### Cambiato
+- **Il mix della partita**: se la voce è 100, la musica è 50 e l'ambiente 30. La musica sale di poco più di 1 dB (da 0,4 a 0,45).
+  Ogni ambiente è poi ritoccato su un'analisi di volume e di spettro: i più chiari, che coprivano la voce (il vento delle colline,
+  il greto del guado, la sorgente, l'acqua del guado), a metà; gli altri molto meno (`strumenti/ambienti-analisi.py`). Poi, sull'ascolto di Simone, il volume luogo per luogo:
+  più basso in piazza, in casa, al bar, al margine, nel tratto, nella conca, sul sentiero, al valico e al guado. Dal letto del paese
+  tolte due porte che sbattevano vicine e facevano sembrare la piazzetta un interno.
+
 ## [1.44.0] - 2026-12-01
 
 ### Aggiunto

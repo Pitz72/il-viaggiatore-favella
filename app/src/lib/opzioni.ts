@@ -50,6 +50,8 @@ export interface Opzioni {
   volumeVoce: number;
   /** i loghi sonori e i rumori del trailer */
   volumeEffetti: number;
+  /** gli ambienti: sotto il menu d'avvio e, in partita, sotto la musica di ogni zona (dal 2 dicembre 2026) */
+  volumeAmbiente: number;
   /** i due canali fusi in uno, per chi sente da un orecchio solo */
   mono: boolean;
   /** quando la finestra non è in primo piano (ridotta a icona, o un'altra davanti) */
@@ -90,6 +92,7 @@ export const OPZIONI_DI_BASE: Readonly<Opzioni> = {
   volumeMusica: 1,
   volumeVoce: 1,
   volumeEffetti: 1,
+  volumeAmbiente: 1,
   mono: false,
   secondoPiano: "continua",
   qualita: "automatica",
@@ -119,6 +122,7 @@ export function pulisci(grezzo: unknown): Opzioni {
     volumeMusica: livello(d.volumeMusica, b.volumeMusica),
     volumeVoce: livello(d.volumeVoce, b.volumeVoce),
     volumeEffetti: livello(d.volumeEffetti, b.volumeEffetti),
+    volumeAmbiente: livello(d.volumeAmbiente, b.volumeAmbiente),
     mono: typeof d.mono === "boolean" ? d.mono : b.mono,
     secondoPiano: d.secondoPiano === "continua" || d.secondoPiano === "silenzia" ? d.secondoPiano : b.secondoPiano,
     qualita: QUALITA.includes(d.qualita as Qualita) ? (d.qualita as Qualita) : b.qualita,

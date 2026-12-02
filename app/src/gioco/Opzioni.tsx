@@ -63,7 +63,7 @@ const SPIEGA_VOCE: Record<ModoVoce, Bilingue> = {
     en: "No game voice: if you use a screen reader, it reads you the journal, line by line." },
 };
 
-type Volume = "volume" | "volumeMusica" | "volumeVoce" | "volumeEffetti";
+type Volume = "volume" | "volumeMusica" | "volumeVoce" | "volumeEffetti" | "volumeAmbiente";
 
 interface Props {
   base: number;
@@ -344,6 +344,7 @@ export default function PannelloOpzioni({ base, accento = "#f0b77e", onRiascolta
               {cursore(tr("Musica", "Music"), "volumeMusica", tr("Il brano del trailer e del menu d'avvio, e in partita la musica di ogni zona.", "The trailer and main menu track, and in the game the music of each zone."))}
               {cursore(tr("Voce", "Voice"), "volumeVoce", tr("Il racconto doppiato e la voce del trailer.", "The voiced story and the trailer's voice."))}
               {cursore(tr("Effetti", "Effects"), "volumeEffetti", tr("I suoni dei loghi e i rumori del trailer.", "The sounds of the logos and the trailer's noises."))}
+              {cursore(tr("Ambiente", "Ambience"), "volumeAmbiente", tr("L'aria dei luoghi, sotto il menu d'avvio e sotto la musica di ogni zona.", "The air of each place, under the main menu and under the music of each zone."))}
               </section>
               <section aria-label={tr("Ascolto", "Listening")}>
               <h3 className="opz-sezione" style={stileSezione}>{tr("Ascolto", "Listening")}</h3>

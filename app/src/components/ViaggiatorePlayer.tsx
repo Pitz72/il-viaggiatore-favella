@@ -33,7 +33,8 @@
 //  quelli dell'ultimo turno si annunciano sul menu d'avvio. Le sfide della
 //  partita (scritto, toccato, tornato indietro) viaggiano nei salvataggi.
 //  La MUSICA delle zone (gioco/musica.ts) segue il luogo: un brano per zona, che
-//  negli interni si sente da dentro; alla fine del viaggio si spegne.
+//  negli interni si sente da dentro; alla fine del viaggio si spegne. Sotto, più
+//  basso, l'AMBIENTE (gioco/ambiente.ts): l'aria della zona e qualche accento.
 //  LA FINE (piano 11): il riquadro del finale tiene la frase, senza pulsanti;
 //  quando il narratore ha finito di leggere (o, senza voce, dopo il tempo di
 //  leggere) la partita passa la mano a chi l'ha aperta (onFine): la sequenza
@@ -46,6 +47,7 @@ import type { AzioniContesto, Carta, SessioneGioco, StatoMondo, TurnoEsito } fro
 import { ROOM_ZONE, VIAGGIATORE_GAME, ZONE_THEME, type ZoneKey, zoneOf } from "../data/viaggiatore";
 import Panorama, { tipoInterno, type Clima } from "../gioco/Panorama";
 import { musica } from "../gioco/musica";
+import { ambiente } from "../gioco/ambiente";
 import ComeSiGioca from "../gioco/ComeSiGioca";
 import Taccuino from "../gioco/Taccuino";
 import Conferma from "../gioco/Conferma";
@@ -279,15 +281,17 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   // il volume lo segue il bus sonoro (lib/suono.ts); passando al lettore di schermo la voce tace subito
   useEffect(() => { if (!recitata) voce.ferma(); }, [recitata]);
 
-  // ── la musica delle zone ───────────────────────────────────────────
-  // segue il luogo (zona e interno); a viaggio finito si spegne (mai sopra il finale); lasciando la partita si chiude
+  // ── la musica delle zone e gli ambienti ────────────────────────────
+  // seguono il luogo (zona e interno); a viaggio finito si spengono (mai sopra il finale); lasciando la partita si chiudono
   useEffect(() => {
     if (fase !== "gioca") return;
-    if (finita) { musica.ferma(); return; }
+    if (finita) { musica.ferma(); ambiente.ferma(); return; }
     const z = zoneOf(mondo.roomId);
-    musica.vai(z === "z0" ? null : z, tipoInterno(mondo.roomId));
+    const zona = z === "z0" ? null : z, interno = tipoInterno(mondo.roomId);
+    musica.vai(zona, interno);
+    ambiente.vai(zona, mondo.roomId, interno);
   }, [fase, finita, mondo.roomId]);
-  useEffect(() => () => musica.chiudi(), []);
+  useEffect(() => () => { musica.chiudi(); ambiente.chiudi(); }, []);
 
   // ── avvio del motore ────────────────────────────────────────────────
   useEffect(() => {
@@ -717,7 +721,7 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   useEffect(() => {
     if (!import.meta.env.DEV) return;
     const w = window as unknown as { __gioco?: object };
-    w.__gioco = { manda, sessione: () => sessione.current, mondo: () => mondo, richiesta: () => richiesta, musica: () => musica.diagnosi() };
+    w.__gioco = { manda, sessione: () => sessione.current, mondo: () => mondo, richiesta: () => richiesta, conferma: confermaSi, musica: () => musica.diagnosi(), ambiente: () => ambiente.diagnosi(), parla: () => voce.parla };
     return () => { delete w.__gioco; };
   });
 

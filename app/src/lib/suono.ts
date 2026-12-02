@@ -1,9 +1,10 @@
 // ====================================================================
 //  Il bus sonoro: i volumi delle opzioni applicati a tutto ciò che suona.
 // --------------------------------------------------------------------
-//  Tre canali — MUSICA (il brano del trailer e del menu), VOCE (il doppiaggio
-//  e Enzo nel trailer), EFFETTI (i loghi sonori, i rumori del trailer) — e
-//  sopra il volume generale. Chi crea un AudioContext dal vivo chiede qui un
+//  Quattro canali — MUSICA (il brano del trailer e del menu), VOCE (il doppiaggio
+//  e Enzo nel trailer), EFFETTI (i loghi sonori, i rumori del trailer), AMBIENTE
+//  (dal 2 dicembre 2026: l'ambiente del menu e quelli della partita) — e sopra
+//  il volume generale. Chi crea un AudioContext dal vivo chiede qui un
 //  nodo per canale (`canale`) e l'uscita del contesto (`uscita`): i guadagni
 //  seguono le opzioni (lib/opzioni.ts) e cambiano dal vivo, senza scatti.
 //  Sull'uscita di ogni contesto stanno il volume generale, il mono (i due
@@ -14,10 +15,10 @@
 // ====================================================================
 import { ascoltaOpzioni, opzioni, type Opzioni } from "./opzioni";
 
-export type Canale = "musica" | "voce" | "effetti";
+export type Canale = "musica" | "voce" | "effetti" | "ambiente";
 
 /** Il 100% di ogni canale. La voce resta al livello di sempre: 0,9, il volume di base della 1.20. */
-export const TARATURA: Readonly<Record<Canale, number>> = { musica: 1, voce: 0.9, effetti: 1 };
+export const TARATURA: Readonly<Record<Canale, number>> = { musica: 1, voce: 0.9, effetti: 1, ambiente: 1 };
 /** Costante di tempo dei cambi (s): il cursore si muove, il suono lo segue senza scatti. */
 const DOLCE = 0.04;
 
@@ -29,7 +30,7 @@ const canali: { ac: BaseAudioContext; canale: Canale; nodo: GainNode }[] = [];
 let fuori = typeof document !== "undefined" ? (document.hidden || !document.hasFocus()) : false;
 
 const livello = (o: Opzioni, c: Canale) =>
-  ({ musica: o.volumeMusica, voce: o.volumeVoce, effetti: o.volumeEffetti })[c] * TARATURA[c];
+  ({ musica: o.volumeMusica, voce: o.volumeVoce, effetti: o.volumeEffetti, ambiente: o.volumeAmbiente })[c] * TARATURA[c];
 const generale = (o: Opzioni) => (fuori && o.secondoPiano === "silenzia" ? 0 : o.volume);
 
 /** Dimentica i contesti già chiusi (il trailer ne apre uno a ogni giro): senza, restavano qui finché non cambiava un'opzione. */

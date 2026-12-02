@@ -21,23 +21,24 @@ import { canale } from "../lib/suono";
 import { voce } from "./voce";
 
 const BASE = `${import.meta.env.BASE_URL}musica/`;
-/** il livello della musica in partita, sotto la voce (entrambe sono a −23 LUFS nei file): −8 dB */
-const LIVELLO = 0.4;
+/** il livello della musica in partita (Simone, 2 dicembre 2026: se la voce è 100, la musica è 50 e l'ambiente 30). Voce e musica
+ *  sono a −23 LUFS nei file e la voce esce a 0,9 dal bus (lib/suono.ts, TARATURA): la musica a metà della voce, −6 dB */
+const LIVELLO = 0.5 * 0.9;
 /** quanto scende mentre il narratore parla, e quanto aspetta a risalire dopo */
 const SOTTO_LA_VOCE = 0.5;
 const SCENDE = 0.15, SALE = 0.9, ASPETTA_A_SALIRE = 0.8;
 /** la dissolvenza fra due zone, e quella che spegne la musica (fine del viaggio, uscita) */
 const DISSOLVENZA = 3.5;
 const SPEGNI = 2.5;
-/** gli interni: il taglio degli acuti e quanto scende, per tipo di luogo */
-const DENTRO: Record<string, { taglio: number; livello: number }> = {
+/** gli interni: il taglio degli acuti e quanto scende, per tipo di luogo (li usano anche gli ambienti, gioco/ambiente.ts) */
+export const DENTRO: Record<string, { taglio: number; livello: number }> = {
   stanza: { taglio: 1100, livello: 0.65 },
   grotta: { taglio: 900, livello: 0.6 },
   galleria: { taglio: 1000, livello: 0.6 },
   serra: { taglio: 3200, livello: 0.85 },
   torre: { taglio: 2400, livello: 0.8 },
 };
-const APERTO = { taglio: 20000, livello: 1 };
+export const APERTO = { taglio: 20000, livello: 1 };
 
 interface Brano { file: string; titolo: string; inizio: number; fine: number; durata: number }
 interface Indice { formato: number; zone: Record<string, Brano> }

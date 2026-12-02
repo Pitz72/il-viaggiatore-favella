@@ -6,9 +6,15 @@ Opus in [`app/public/effetti/`](../app/public/effetti/) (306 KB), suonati dai lo
 sintetici (`app/src/lib/effetti.ts`). Le parti intonate (bip, campane, arpa, accordi), i suoni che il trailer fa solo senza il brano
 e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetici di prima.
 
-- **I master** (`effetti/master/`, 93 MP3 a 44,1 kHz stereo, 6,1 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
+**Gli ambienti della partita** (2 dicembre 2026) vengono dalle stesse generazioni ma stanno in una cartella loro,
+[`app/public/ambienti/`](../app/public/ambienti/): sette letti di zona e dieci accenti di luogo, 17 giri stereo da 30 secondi
+(5,2 MB), scritti da `strumenti/ambienti.py` e suonati da `app/src/gioco/ambiente.ts`, uno per volta, quando servono (gli effetti
+invece si decodificano tutti all'avvio). Censimento e scelte in [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md);
+li controlla `collaudo/ambienti.py`. I livelli: misurati a −23 LUFS e poi ritoccati sull'analisi di `strumenti/ambienti-analisi.py`.
+
+- **I master** (`effetti/master/`, 112 MP3 a 44,1 kHz stereo, 15 MB) stanno **fuori da git**, come quelli del doppiaggio: dove sono e
   che copie hanno lo dice [`sviluppo/REGISTRO.md`](../sviluppo/REGISTRO.md) (M18). Nella stessa cartella c'è `ascolta.html`, una
-  pagina per ascoltarli tutti, divisi per suono, `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca, e `ascolta-menu.html`, le tre prese dell'ambiente del menu.
+  pagina per ascoltarli tutti, divisi per suono, `ascolta-secca.html`, le prese vecchie e nuove dei passi della Secca, `ascolta-menu.html`, le tre prese dell'ambiente del menu, e `ascolta-acquaviva.html`, le tre del letto di Acquaviva.
 - **Come si rifanno**: `python strumenti/effetti.py` (dai master scelti agli Opus e all'indice: taglio, colpi singoli dalle
   sequenze, livello) e, col server di sviluppo acceso, `desktop\node_modules\.bin\electron strumenti\effetti-livelli.cjs` (i
   livelli nel gioco: ogni effetto con la stessa energia del sintetico che sostituisce, misurata offline). Li controlla
@@ -16,7 +22,8 @@ e il trofeo restano sintetici. Se gli effetti mancano, il gioco suona i sintetic
 - **Sul conto ElevenLabs** stanno nel flusso «Il Viaggiatore — effetti sonori» (`sOtfNDpviUp3irKuSxHr`).
 - **La licenza** non è ancora decisa: finché non si legge nei termini di ElevenLabs che cosa permette il piano di Simone, valgono come
   le voci ElevenLabs, escluse dalla licenza libera (`LICENSE-CONTENUTI.md`).
-- **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, e 6 il 1° dicembre (T05e, 60 crediti; A01, 300) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
+- **Il costo**: 87 generazioni il 25 novembre 2026, **circa 555 crediti**, 6 il 1° dicembre (T05e, 60 crediti; A01, 300) e 18 il 2 dicembre (Z1, tre prese, 300; gli altri sei letti e i nove accenti, una
+presa ciascuno, 1.500; poi il cane lontano, AC10, 100) (3,33 crediti per secondo generato: da 1,7 per mezzo secondo a 20 per sei
   secondi), sommati dai costi che il connettore dà per ogni generazione. Il preventivo del connettore ne diceva 2.354: era molto
   più alto del vero.
 
@@ -79,9 +86,26 @@ Il nome è il numero del censimento e la presa: `T05a_2.mp3` è la seconda presa
 | M01 · la carta che si spiega | 3 | 1,0 | Unfolding a large old paper map, crisp crackling folds, soft settle on a table |
 | M02 · la carta che si ripiega | 3 | 0,5 | Quickly folding a paper map, short crisp rustle |
 | A01 · l'alba sulla provinciale, sotto il menu (in giro continuo; 1° dicembre 2026) | 3 | 30,0 | Quiet dawn ambience on an empty country road across a parched dry plain: soft steady breeze over warm asphalt and dry grass, a few distant crickets, a faint wire humming in the wind, very still and wide, no traffic, no voices, no music |
+| Z1 · il letto di Acquaviva (in giro continuo; 2 dicembre 2026; scelta Z1_1) | 3 | 30,0 | Quiet ambience of a half-empty small southern town in the dry morning: still warm air, a light breeze moving between shuttered houses, a loose metal shutter faintly rattling far away, a distant dry wind from the open plain beyond the houses, very sparse and calm, no voices, no traffic, no music |
+| Z2 · il letto della piana (in giro; 2 dicembre 2026, una presa) | 1 | 30,0 | Hot summer afternoon ambience on an arid open plain in southern Italy: distant shrill cicadas, shimmering heat, dry grass stalks rustling in a faint hot breeze, wide open empty space, no voices, no traffic, no music |
+| Z3 · il letto dell'invaso morto | 1 | 30,0 | Ambience of an immense empty dried salt lakebed: a very faint uniform wind, almost silence, vast open emptiness, occasional tiny crackles of drying cracked earth, no insects, no birds, no voices, no music |
+| Z4 · il letto della statale | 1 | 30,0 | Wind over an abandoned highway: air humming softly through metal guardrails, a loose sheet of metal faintly vibrating in the distance, wide empty asphalt, no engines, no traffic, no voices, no music |
+| Z5 · il letto del paese | 1 | 30,0 | Quiet small southern Italian village in the mid-morning: distant indistinct voices of a few people, a wooden door closing far away, occasional footsteps on stone, a faint tool tapping, calm and sparse, no birds, no dogs, no traffic, no music |
+| Z6 · il letto delle colline | 1 | 30,0 | Continuous wind over bare rocky hills: steady cool wind with soft gusts through broom shrubs, wide open cold space, no insects, no birds, no voices, no music |
+| Z7 · il letto del guado | 1 | 30,0 | A dry riverbed in the still afternoon: motionless air, a thin trickle of water far away among stones, an occasional small pebble shifting, very sparse and bare, no birds, no voices, no music |
+| AC1 · l'accento del pozzo | 1 | 30,0 | At the mouth of a deep dry stone well: deep hollow echo, an occasional single water drop falling far below in the dark, resonant silence, no voices, no music |
+| AC2 · l'accento della diga | 1 | 30,0 | Wind blowing against a huge tall concrete dam wall, deep hollow gusts, an occasional creak and clank of an old rusty iron pump, no voices, no music |
+| AC3 · l'accento del fondale | 1 | 30,0 | Still brackish pools on a dried salt lakebed: faint crackling and fizzing of salt crust, tiny occasional drips in shallow stagnant water, very quiet, no voices, no music |
+| AC4 · l'accento del sottopasso | 1 | 30,0 | Water drops falling into a puddle under a concrete underpass vault, irregular drips with a short concrete echo, damp and quiet, no traffic, no voices, no music |
+| AC5 · l'accento della discesa | 1 | 30,0 | A small village heard from far away on a hillside road: very faint distant voices, a far-off door, a faint murmur of life carried by the wind, mostly soft wind, no music |
+| AC6 · l'accento dell'osteria | 1 | 30,0 | Inside a small rustic tavern: a wood fire crackling in a hearth, an occasional glass set down on a wooden counter, a chair creaking, quiet room tone, no speech, no music |
+| AC7 · l'accento della sorgente | 1 | 30,0 | Clear spring water flowing out of a rock: a steady small stream of fresh water trickling and splashing onto stones, close and clean, no voices, no music |
+| AC8 · l'accento del guado | 1 | 30,0 | Shallow water flowing gently between stones at a river ford, low gentle babbling, close, no voices, no music |
+| AC9 · l'accento della strada di Acquamorta | 1 | 30,0 | Wind entering and leaving the empty windows of abandoned houses along a deserted village street, a loose wooden shutter banging irregularly, hollow and desolate, no voices, no music |
+| AC10 · il cane lontano alla porta del paese (chiesto da Simone dopo l'ascolto) | 1 | 30,0 | A single dog barking far away across a quiet southern Italian village at midday, heard from outdoors at the village gate: a few distant, faint barks with long pauses of near silence between them, open air, soft wind, no music, no voices, no nearby sounds |
 | G01 · il trofeo (prova) | 3 | 2,0 | Single soft breathy flute note, gentle, warm, short |
 
-Tutti con `prompt_influence` 0,5; L02 col giro continuo (`loop`). Le parti intonate del censimento (bip, campane, arpa, accordi) e i
+Tutti con `prompt_influence` 0,5; L02, A01, Z1–Z7 e AC1–AC10 col giro continuo (`loop`). Le parti intonate del censimento (bip, campane, arpa, accordi) e i
 suoni che il trailer fa solo senza il brano (rintocchi, tonfi, vento, bordone) non sono stati generati, di proposito.
 
 ## Le misure all'arrivo

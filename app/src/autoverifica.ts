@@ -73,11 +73,11 @@ async function provaIlSuono(nota: (r: string) => void): Promise<boolean> {
   const o = opzioni();
   const ac = new AudioContext();
   try {
-    const voluti: Record<Canale, number> = { musica: o.volumeMusica, voce: o.volumeVoce, effetti: o.volumeEffetti };
+    const voluti: Record<Canale, number> = { musica: o.volumeMusica, voce: o.volumeVoce, effetti: o.volumeEffetti, ambiente: o.volumeAmbiente };
     const storti = (Object.keys(voluti) as Canale[]).filter((c) => Math.abs(canale(ac, c).gain.value - voluti[c] * TARATURA[c]) > 1e-6);
     const u = uscita(ac) as GainNode;
     if (storti.length || Math.abs(u.gain.value - o.volume) > 1e-6) { nota(`KO bus sonoro: canali fuori misura ${JSON.stringify(storti)}, generale ${u.gain.value}`); return false; }
-    nota(`ok bus sonoro: musica, voce ed effetti ai volumi delle opzioni (generale ${Math.round(o.volume * 100)}%${o.mono ? ", mono" : ""})`);
+    nota(`ok bus sonoro: musica, voce, effetti e ambiente ai volumi delle opzioni (generale ${Math.round(o.volume * 100)}%${o.mono ? ", mono" : ""})`);
     return true;
   } finally {
     await ac.close().catch(() => {});
