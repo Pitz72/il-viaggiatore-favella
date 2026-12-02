@@ -14,9 +14,14 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >
 > **Il programma per la prossima volta**, nell'ordine in cui se n'è parlato (i dettagli sono più sotto):
 >
-> 1. **I suoni d'ambiente in partita**: un letto per zona, sotto la musica e sotto la voce. Il primo, quello del menu d'avvio, c'è già
->    (`ambiente-alba`, `trailer/audio.ts`); in partita si parte da un piccolo censimento dei luoghi, poi una zona di prova, poi le altre;
->    insieme si decide il cursore «ambiente» nelle opzioni.
+> 1. **I suoni d'ambiente in partita: fatti e approvati da Simone il 2 dicembre 2026** («per ora è tutto approvato»), non ancora
+>    rilasciati. Diciassette giri (sette letti, dieci accenti) in `app/public/ambienti/`, il canale e il cursore «ambiente», il mix
+>    «voce 100, musica 50, ambiente 30», i livelli ritoccati con l'analisi (`strumenti/ambienti-analisi.py`) e luogo per luogo
+>    sull'ascolto di Simone. Resta aperto: decidere se anche il menu d'avvio segue la regola del mix. Dettagli in
+>    [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md).
+> 1b. **I rumori degli oggetti e delle azioni: il censimento, chiesto da Simone il 2 dicembre 2026.** Gli oggetti quando si prendono o
+>    si maneggiano, le azioni (spari, cazzotti, bastonate, il cane della serra…). Si censisce come per gli ambienti, poi le decisioni a
+>    questionario.
 > 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
@@ -24,7 +29,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    commerciale»): la decide lui, leggendo i termini. Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
 >    crediti, e per gli effetti se ne sono spesi circa 915 (555 il 25 novembre, 360 il 1° dicembre). I crediti si guardano sul sito.
 > 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
-> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 93 MP3 degli effetti (M18, una sola copia).
+> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 112 MP3 degli effetti e degli ambienti (M18, una sola copia).
 >
 > Non provati: il pacchetto 1.44.0 scaricato e l'aggiornamento automatico da una 1.43.1 installata.
 
