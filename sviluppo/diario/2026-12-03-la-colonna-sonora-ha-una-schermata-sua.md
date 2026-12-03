@@ -62,7 +62,7 @@ nuova con le grafiche aggiornate».
 - **192 kbit/s per l'ottavo brano**, non 128 come gli altri, perché Simone ha chiesto di non perdere qualità: è omologato nella
   frequenza (48 kHz) e nel trattamento, non nella velocità.
 - **Il testo accanto all'elenco**, non sotto: sotto restava schiacciato in poche righe.
-- **Scelte mie per la copertina** (da confermare con Simone): il verso della canzone al posto della frase del biglietto, e «THE
+- **Scelte mie per la copertina** (confermate da Simone, «Vanno bene»): il verso della canzone al posto della frase del biglietto, e «THE
   RUNTIMERS» al posto dei marchi di Runtime e di FAVELLA 1 (un disco porta il nome di chi suona).
 - I titoli dei brani restano in italiano anche nel gioco in inglese, come nei file; si traducono i luoghi.
 
@@ -76,4 +76,4 @@ nuova con le grafiche aggiornate».
 
 ## Questioni aperte
 - Due versi del testo da riascoltare: «di calce e persiane» e «ti ha custodito» (whisper sente «ti ho»).
-- Simone guarda copertina e schermata.
+- ~~Simone guarda copertina e schermata~~: «Vanno bene» (3 dicembre 2026), comprese le scelte della copertina.
