@@ -114,7 +114,8 @@ e del 1° novembre; qui ciò che riguarda il gioco:
 - **I quattordici personaggi in inglese** (1° novembre 2026): 193 parti (69 dei primi quattro, 41 dei tre successivi, 59 di Ciro, Peppe e Cosimo e 24 di Nunzio, Saverio, Rocco e Pasquale: gli ultimi sette generati da Claude con il connettore ElevenLabs, gli ultimi quattro con voci disegnate da Simone), le voci italiane di ElevenLabs (Victoria, Valeria, Criss, Luigi) che parlano
   inglese; blocchi in `doppiaggio/en/blocchi/imma.txt` … `vito.txt` (Eleven v4: `[Italian accent][tono]` davanti a ogni battuta, stessi toni dell'italiano;
   la documentazione è in `doppiaggio/en/eleven-v4.md`). Nel banco e nell'indice inglese vanno in `voce/en/elevenlabs/`; `voce.ts` legge le cartelle a parte
-  anche dell'indice inglese. Stessa licenza delle italiane: fuori dalla licenza libera, solo uso non commerciale.
+  anche dell'indice inglese. Stessa licenza delle italiane: fuori dalla licenza libera, solo uso non commerciale (dal 3 dicembre 2026: fuori dalla licenza
+  libera e solo col gioco, che resta gratuito, senza la clausola sull'uso commerciale; `LICENSE-CONTENUTI.md`).
 - **Il trailer ha la sua traccia inglese** (`voce/en/trailer.opus` e `trailer.json`, `strumenti/doppiaggio-trailer.py --lingua en`), con le stesse finestre e le
   stesse ancore dell'italiano; la sceglie il modo della voce al momento di mostrare il trailer.
 - **Il collaudo** (`collaudo/doppiaggio.py`, sezione 9) controlla la voce inglese come l'italiana: ogni parte ha il suo audio e nessuno è scaduto, ogni parte

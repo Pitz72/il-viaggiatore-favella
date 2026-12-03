@@ -8,6 +8,8 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+## [1.46.0] - 2026-12-03
+
 ### Aggiunto
 - **La colonna sonora ha una schermata sua** (Extra → La colonna sonora ufficiale): la copertina del disco, gli otto brani da
   ascoltare toccandoli, con la barra per spostarsi, il testo della canzone dei titoli di coda (nel gioco in inglese la traduzione,
@@ -23,9 +25,9 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 - **I titoli di coda**: una riga nuova per rumori e ambienti (ElevenLabs Sound Effects); FAVELLA 1 è detto per quel che è, un
   linguaggio di programmazione in italiano naturale di Simone Pizzi, open source, col suo indirizzo su GitHub; via «(Pitz72)» dal nome
   dell'autore e «solo uso non commerciale» dalle voci dei personaggi.
-- **La licenza dei suoni e delle voci ElevenLabs** (`LICENSE-CONTENUTI.md`): fatti con l'abbonamento a pagamento dell'autore, si
-  possono usare anche a fini commerciali; restano fuori dalla licenza libera e si ridistribuiscono solo col gioco. Restano «solo uso
-  non commerciale» le battute fatte sul piano gratuito (le italiane di Imma, Rosaria, Tore e Vito).
+- **La licenza dei suoni e delle voci ElevenLabs** (`LICENSE-CONTENUTI.md`) è una sola per tutti: fuori dalla licenza libera, si
+  ridistribuiscono solo col gioco, che è e resta gratuito; non c'è più la clausola «solo uso non commerciale, finché i diritti
+  dell'abbonamento non sono verificati».
 
 ### Corretto
 - **I respiri del narratore** non sono più tagliati a metà: ogni battuta comincia dove comincia davvero il fiato e finisce dove la

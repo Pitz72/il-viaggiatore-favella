@@ -22,10 +22,9 @@ EFFETTI = os.path.join(RADICE, "app", "public", "effetti")
 USCITA = os.path.join(RADICE, "app", "public", "rumori")
 SR = 48000
 PICCO = 10 ** (-1.5 / 20)
-LICENZA = ("Rumori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento a pagamento dell'autore, che ne "
-           "permette l'uso commerciale: esclusi dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come parte del gioco e "
-           "non come file audio a sé; chi fa un'opera derivata li toglie (il gioco va avanti senza rumori) o li sostituisce "
-           "(LICENSE-CONTENUTI.md).")
+LICENZA = ("Rumori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento dell'autore: esclusi dalla licenza CC "
+           "BY-SA del gioco, si ridistribuiscono solo come parte del gioco, che è gratuito, e non come file audio a sé; chi fa "
+           "un'opera derivata li toglie (il gioco va avanti senza rumori) o li sostituisce (LICENSE-CONTENUTI.md).")
 
 # dove cade il picco momentaneo di ogni famiglia (LUFS; la voce sta intorno a -20)
 BERSAGLI = {"oggetto": -30.0, "azione": -28.0, "colpo": -25.0, "sparo": -21.0}

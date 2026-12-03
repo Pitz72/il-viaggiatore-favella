@@ -24,10 +24,9 @@ SR = 48000
 PICCO = 10 ** (-1.5 / 20)
 BERSAGLIO = -23.0           # LUFS: la stessa misura della voce e della musica
 ALZA_AL_MASSIMO = 2.0       # +6 dB: oltre, una presa quasi silenziosa diventerebbe solo fruscio
-LICENZA = ("Ambienti generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento a pagamento dell'autore, che ne "
-           "permette l'uso commerciale: esclusi dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come parte del gioco e "
-           "non come file audio a sé; chi fa un'opera derivata li toglie (il gioco va avanti senza ambienti) o li sostituisce "
-           "(LICENSE-CONTENUTI.md).")
+LICENZA = ("Ambienti generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento dell'autore: esclusi dalla licenza CC "
+           "BY-SA del gioco, si ridistribuiscono solo come parte del gioco, che è gratuito, e non come file audio a sé; chi fa "
+           "un'opera derivata li toglie (il gioco va avanti senza ambienti) o li sostituisce (LICENSE-CONTENUTI.md).")
 
 # chiave → presa (effetti/master/<presa>.mp3). Letti di zona e accenti di luogo: pre-produzione/13-ambienti.md.
 PRESE = {

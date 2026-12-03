@@ -147,9 +147,8 @@ passi, tubo catodico) sotto una musica che resta precisa. Il trofeo (G01) è a m
   finché i diritti dell'abbonamento non sono verificati (`LICENSE-CONTENUTI.md`). Gli effetti generati andrebbero trattati allo
   stesso modo, finché nei termini di ElevenLabs non si legge che cosa permette il piano di Simone (non è una consulenza legale).
   Se il piano permette l'uso commerciale, la stessa lettura vale anche per le voci rifatte a pagamento.
-  **Chiuso il 3 dicembre 2026**: i termini di ElevenLabs permettono l'uso commerciale a chi ha un piano a pagamento (Simone: «io ho
-  l'abbonamento»); effetti, ambienti, rumori e voci fatte con l'abbonamento restano fuori dalla licenza libera ma senza il «solo uso non
-  commerciale». Lo conservano le battute fatte sul piano gratuito (`LICENSE-CONTENUTI.md`).
+  **Chiuso il 3 dicembre 2026** (Simone: «io ho l'abbonamento», e «il gioco non sarà mai a pagamento»): effetti, ambienti, rumori e
+  voci restano fuori dalla licenza libera e si ridistribuiscono solo col gioco, tutti con la stessa licenza (`LICENSE-CONTENUTI.md`).
 
 ## Che cosa cambierebbe nel codice
 

@@ -61,12 +61,8 @@ anche senza: quelle battute restano scritte). Le voci della libreria di ElevenLa
 Luigi, Elettra, Nonno Ben, Pierpaolo, Vittorio, Corrado Noventa; Nunzio, Saverio, Rocco, Pasquale e Concetta
 sono voci disegnate dall'autore con il Voice Design di ElevenLabs) sono dei loro titolari.
 
-Dal 1° novembre 2026 l'autore ha un abbonamento a pagamento a ElevenLabs, e i termini di ElevenLabs permettono
-a chi paga di usare il servizio anche a fini commerciali. Le voci fatte con l'abbonamento (le italiane rifatte il
-1° novembre e quasi tutte le inglesi) valgono quindi anche per un uso commerciale del gioco. Non quelle fatte prima,
-sul piano gratuito, che lo concede solo per uso non commerciale: di sicuro le battute italiane di Imma, Rosaria,
-Tore e Vito (ottobre 2026), forse alcune inglesi del 31 ottobre e della mattina del 1° novembre. Un uso
-commerciale del gioco deve rifarle con l'abbonamento, toglierle o sostituirle. (Non è una consulenza legale.)
+Il gioco è e resta gratuito. Le voci sono state generate in parte sul piano gratuito di ElevenLabs e, dal 1° novembre 2026,
+con l'abbonamento a pagamento dell'autore; valgono tutte allo stesso modo.
 
 ## Cosa NON copre: gli effetti sonori, gli ambienti e i rumori di ElevenLabs
 
@@ -74,8 +70,7 @@ Gli **effetti sonori registrati** (`app/public/effetti/`: la carta, i passi, i t
 libro dei loghi, la mappa, l'alba del menu d'avvio), generati il 25 novembre e il 1° dicembre 2026; gli **ambienti**
 (`app/public/ambienti/`: l'aria delle sette zone e i dieci accenti dei luoghi) e i **rumori** di oggetti e azioni
 (`app/public/rumori/`: gli oggetti presi e posati, i sorsi, l'acqua, i colpi, lo sparo), generati il 2 dicembre 2026.
-Sono fatti tutti con ElevenLabs Sound Effects (elevenlabs.io) e l'abbonamento a pagamento dell'autore, che ne permette
-l'uso commerciale. **Non** sono coperti da questa licenza: i termini di ElevenLabs non permettono di distribuirli come
+Sono fatti tutti con ElevenLabs Sound Effects (elevenlabs.io) e l'abbonamento a pagamento dell'autore. **Non** sono coperti da questa licenza: i termini di ElevenLabs non permettono di distribuirli come
 file audio a sé, e si ridistribuiscono solo come parte di questo gioco. Un'opera derivata deve toglierli o sostituirli: il
 gioco funziona anche senza (senza effetti suona i suoni sintetici che avevano preso il posto, senza ambienti e rumori
 va avanti in silenzio).

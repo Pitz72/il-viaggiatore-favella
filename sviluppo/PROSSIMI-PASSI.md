@@ -37,19 +37,20 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 > 2b. **La schermata della colonna sonora** (Simone, 3 dicembre 2026): fatta lo stesso giorno, su main e non rilasciata. Copertina
 >    nuova con la grafica pittorica, gli otto brani da ascoltare, il testo della canzone (in inglese la traduzione), l'ottavo brano a
 >    48 kHz, il README in inglese. **Approvate da Simone** copertina e schermata, con le scelte
->    della copertina (il verso della canzone, «THE RUNTIMERS» al posto dei marchi): «Vanno bene» (3 dicembre 2026). Resta, se vuole,
->    riascoltare due versi del testo trascritto («di calce e persiane», «ti ha custodito»). Diario «La colonna sonora ha una schermata sua».
-> 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
->    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
-> 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone: **decisa il 3 dicembre 2026** («io ho
->    l'abbonamento»). I termini di ElevenLabs (letti nella versione fuori dall'UE; per l'Italia vale quella UE, non letta) permettono a
->    chi paga l'uso commerciale: suoni e voci fatti con l'abbonamento restano fuori dalla licenza libera ma senza «solo uso non
->    commerciale», che resta alle battute del piano gratuito (le italiane di Imma, Rosaria, Tore e Vito, forse qualche inglese del
->    31 ottobre – 1° novembre). Se un giorno il gioco chiede soldi (prezzo o donazioni su itch.io), quelle battute si rifanno con
->    l'abbonamento. Titoli di coda corretti lo stesso giorno (diario «I titoli di coda aggiornati e la licenza di ElevenLabs»). Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
->    crediti, e per gli effetti se ne sono spesi circa 4.135 (555 il 25 novembre, 360 il 1° dicembre, il 2 dicembre 1.900 per gli ambienti e 1.320 per i rumori di oggetti e azioni). I crediti si guardano sul sito.
-> 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
-> 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 280 MP3 degli effetti, degli ambienti e dei rumori (M18, una sola copia).
+>    della copertina (il verso della canzone, «THE RUNTIMERS» al posto dei marchi): «Vanno bene» (3 dicembre 2026). I due versi del testo
+>    trascritto («di calce e persiane», «ti ha custodito») vanno bene (Simone, 3 dicembre 2026). Diario «La colonna sonora ha una schermata sua».
+> 3. **Rifare il trailer nei materiali** (deciso da Simone il 3 dicembre 2026: «hai ragione, dobbiamo rifare il trailer»): i video in
+>    `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43 (`strumenti/esporta-trailer.cjs`,
+>    `strumenti/schermate.cjs`). Servono alla distribuzione, prima della pagina su itch.io.
+> 4. **La licenza degli effetti e delle voci ElevenLabs**: **chiusa il 3 dicembre 2026**. Simone: «io ho l'abbonamento» e «il gioco
+>    non sarà mai a pagamento», quindi una licenza sola per tutti: fuori dalla licenza libera, si ridistribuiscono solo col gioco
+>    (diari «I titoli di coda aggiornati e la licenza di ElevenLabs» e «Licenze uniformi, la seconda copia dei master e il rilascio 1.46.0»).
+> 5. **La distribuzione: la pagina su itch.io e la scheda su IFDB** (il catalogo delle avventure testuali). Simone, 3 dicembre 2026:
+>    «li facciamo prestissimo ma mi dovrai super guidare passo passo». La pagina su itch.io si riprende dalla domanda rimasta aperta
+>    (più sotto); Simone lavora nel suo browser, Claude lo guida un passo per volta e controlla dalle schermate. Il progetto, per
+>    Simone, è da chiudere: «abbiamo fatto anche troppo».
+> 6. **La seconda copia dei master: fatta il 3 dicembre 2026** su `F:\Backup\Il Viaggiatore - fuori da GitHub - 2026-12-03\`
+>    (3.186 file, SHA-256 uguali; registro). `F:` è nello stesso computer: una copia fuori dal computer non c'è ancora.
 >
 > Non provati: il pacchetto 1.45.0 scaricato e l'aggiornamento automatico da una 1.44.0 installata.
 
@@ -78,7 +79,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 - **La pagina del gioco su itch.io: in corso, in pausa** (Simone, 1° novembre 2026, sera: «mettimi in pausa questa sessione. Ci
   ritorniamo presto da questa domanda. La linea va troppo male»). **Deciso** (a questionario): su itch.io i quattro pacchetti da
   scaricare e, nella descrizione, il collegamento al gioco nel browser su GitHub Pages (lo zip HTML5 ha 1.839 file, itch.io ne
-  accetta 1.000); nessun pagamento (le battute del piano gratuito di ElevenLabs sono «solo uso non commerciale»: punto 4); pagina in italiano e inglese; resta in
+  accetta 1.000); nessun pagamento (il gioco è e resta gratuito, Simone, 3 dicembre 2026); pagina in italiano e inglese; resta in
   bozza e la pubblica Simone. **Pronti** in [`grafica/itch/`](../grafica/itch/LEGGIMI.md): copertina, banner, descrizione da
   incollare e la scheda con tutti i campi. **Si riprende dalla domanda rimasta senza risposta**: i pacchetti li scarica Claude in
   `C:\Users\Utente\Downloads\Il-Viaggiatore-itch` (circa 760 MB) o Simone; quali schermate (inglesi, italiane, tutte e otto); la
@@ -98,9 +99,8 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
     il connettore ElevenLabs»). Quattro con le loro voci italiane di ElevenLabs, tre come esperimenti di Simone, tre generati da Claude con voci di libreria (Pierpaolo, Vittorio, Corrado Noventa,
     scelte da me, mai ascoltate da Simone) e quattro con voci disegnate da Simone (Voice Design). 193 parti, nel banco e nel gioco. Il resto va **ascoltato** nel gioco desktop (io non posso). **Decisione
     di Simone**, dopo l'abbonamento a ElevenLabs: se avanzano crediti, rifare con ElevenLabs anche le voci **italiane** di Gemini, con la stessa voce di ogni personaggio nelle due lingue (eseguita il 1° novembre 2026, sotto). **Stima del 1° novembre 2026** (un credito per carattere, con qualunque modello del connettore, Flash compreso): le **dieci voci italiane di Gemini** (personaggi) costano 9.883 crediti con i tag; il resto, se si rifacesse tutto con ElevenLabs, 91.655 (narratore italiano 38.836 + scelte 1.954 + trailer 709 + Kira 2.935 = 44.434; Enzo inglese 41.154 + scelte 2.251 + trailer 708 + Kira inglese 3.108 = 47.221): in tutto circa **101.500 crediti**, circa 117.000 con le riprese. **Fatto il 1° novembre 2026 per tutti i personaggi**: nove rifatti con la voce dell'inglese (9.112 crediti; Simone aveva 17.877 crediti a metà giornata) e Concetta, prima con Tosca e poi con una voce disegnata apposta, «America Marchetti», la stessa in italiano e in inglese (1.889 crediti). La voce del narratore e quella di Kira restano di Gemini, già la stessa in italiano e in inglese;
-  - **la licenza delle voci ElevenLabs**: la cartella a parte e l'esclusione dalla licenza libera valgono per tutte, con la nota «in parte sul piano gratuito e in
-    parte con un abbonamento»; se i diritti dell'abbonamento permettono l'uso commerciale (da leggere nei termini di ElevenLabs, non è una consulenza legale), le
-    voci rifatte a pagamento potrebbero uscire dall'esclusione. Decide Simone;
+  - (chiuso il 3 dicembre 2026) **la licenza delle voci ElevenLabs**: una sola per tutte, fuori dalla licenza libera e solo col gioco, che resta gratuito
+    (punto 4 in testa);
   - **gli altri 39 «Generated Audio» in `Downloads`** (maggio – 30 ottobre, non nei master): che cosa sono, se vanno nel backup su F:;
   - confermare le scelte mie (Kira britannica neutra; le voci di Ciro (Pierpaolo), Peppe (Vittorio) e Cosimo (Corrado Noventa), scelte da me e mai ascoltate da Simone; il tag `Italian accent` (`strong` per Concetta e Onofrio), che non è stato confrontato con altri; la voce che segue il testo nella
     prima finestra; il tetto del peso a 40 MB) (il rilascio è fatto: **1.41.0**, 1° novembre 2026, su ordine di Simone).
