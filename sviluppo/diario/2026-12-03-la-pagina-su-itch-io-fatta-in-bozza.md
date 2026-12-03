@@ -47,7 +47,9 @@ suo browser, dal suo account, mandando le schermate; io gli dicevo un passo per 
 - I quattro pacchetti scaricati hanno le stesse dimensioni, byte per byte, di quelli della release (`gh release view`).
 
 ## Questioni aperte
-- Simone pubblica la pagina (*Edit game* → *Visibility & access* → *Public*).
+- ~~Simone pubblica la pagina~~: **pubblicata** lo stesso giorno, <https://pitz72.itch.io/il-viaggiatore>. Controllata da fuori, senza accesso: risponde (200), titolo
+  «Il Viaggiatore by Pitz72», i quattro pacchetti coi loro nomi, quattro schermate, il trailer italiano incorporato, i collegamenti
+  al gioco nel browser.
 - La scheda su IFDB.
 - La proposta di FAVELLA 1 a itch.io aspetta un moderatore; non aveva un'immagine.
 - Simone è ipovedente (lo ha ricordato oggi): i nomi da dare ai file, scritti come «`win-x64.exe` → Windows (installer)», li ha

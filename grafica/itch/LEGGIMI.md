@@ -66,8 +66,7 @@ riquadri `#15111a`, testo `#ece5d8`, collegamenti e pulsanti `#f2b46d`.
 
 ## La pagina com'è stata fatta (3 dicembre 2026)
 
-Simone l'ha creata dal suo account, guidato passo per passo; è in **bozza** (*Draft*, con l'indirizzo segreto) finché non la
-pubblica lui. Rispetto alla scheda qui sopra, le cose andate diversamente o decise lì:
+Simone l'ha creata dal suo account, guidato passo per passo, e l'ha **pubblicata** lo stesso giorno: <https://pitz72.itch.io/il-viaggiatore>. Rispetto alla scheda qui sopra, le cose andate diversamente o decise lì:
 
 - **Le schermate** sono quattro, a lingue alternate: `1-diario-it`, `2-dialogo-en`, `3-mappa-it`, `4-scelta-en` (da
   `pagine/schermate/`).
