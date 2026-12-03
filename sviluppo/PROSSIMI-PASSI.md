@@ -54,7 +54,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    «li facciamo prestissimo ma mi dovrai super guidare passo passo». **La pagina su itch.io è fatta e pubblicata** (3 dicembre 2026, https://pitz72.itch.io/il-viaggiatore):
 >    descrizione, trailer, quattro schermate, tema, metadati e i quattro pacchetti della 1.46.0 (come è fatta: `grafica/itch/LEGGIMI.md`;
 >    diario «La pagina su itch.io fatta, in bozza»). Pubblicata da Simone. A ogni nuova versione i pacchetti su itch.io vanno
->    sostituiti a mano. Ora la scheda su IFDB, sempre guidandolo passo per passo. Il progetto, per Simone, è da chiudere: «abbiamo fatto anche troppo».
+>    sostituiti a mano. **Anche la scheda su IFDB è pubblicata** (3 dicembre 2026, https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v; `grafica/ifdb/LEGGIMI.md`, diario «La scheda su IFDB pubblicata»): la distribuzione è fatta. Il progetto, per Simone, è da chiudere: «abbiamo fatto anche troppo».
 > 6. **La seconda copia dei master: fatta il 3 dicembre 2026** su `F:\Backup\Il Viaggiatore - fuori da GitHub - 2026-12-03\`
 >    (3.186 file, SHA-256 uguali; registro). `F:` è nello stesso computer: una copia fuori dal computer non c'è ancora.
 >

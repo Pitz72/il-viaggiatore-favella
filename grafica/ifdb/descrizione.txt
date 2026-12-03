@@ -1,0 +1,11 @@
+A man returns home. On foot. Across a land the water has emptied.
+
+Your wife's letters have stopped coming. The last note, in block capitals and unsigned, says only: "There's no need to come back." You go back anyway.
+
+Seven stages home, from Acquaviva to Acquamorta, through a southern land that has run dry. Thirst sets the pace, water is the currency and every choice carries weight: whom you help, what you give away, when you raise a hand to someone. And at the ford, waiting for you, your brother.
+
+7 stages, 39 places, 14 characters, 6 endings. In Italian you can type, as in classic text adventures, or click; in English you play by clicking, with exits, objects and replies right at hand. Fully voiced in Italian and English (about an hour of speech), with a track for each zone, thirty trophies, named saves and UNDO, and a high-accessibility mode. It plays in the browser, or as a download for Windows and Linux.
+
+Written in FAVELLA 1, a programming language in natural Italian by the same author. The game was made with substantial help from the Claude family of LLMs, and its images, music and voices were generated with AI models, as the in-game credits list. It is free, and the source is open (code MIT, content CC BY-SA 4.0).
+
+In italiano: un uomo torna a casa, a piedi, attraverso una terra che l'acqua ha svuotato. Un'avventura testuale di sopravvivenza e cammino, scritta in FAVELLA 1 e doppiata per intero, in italiano e in inglese.

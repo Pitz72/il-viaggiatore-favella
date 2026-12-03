@@ -26,7 +26,8 @@ Poi si controlla che il repository dica lo stesso: `git status`, `git log`, la C
 `prototipo/`), con l'app React in `app/` e il guscio Electron in `desktop/`. In italiano e, dalla 1.40.0, in inglese.
 7 zone, 39 luoghi, 14 personaggi, 6 finali. Si scarica dalle release (Windows e Linux) e si gioca nel browser dalla pagina su
 GitHub Pages (https://pitz72.github.io/il-viaggiatore-favella/: la presentazione in `pagine/`, il gioco in `gioca/`; la rifà il
-workflow «Rilascio» a ogni versione). La storia è definitiva dalla 1.12.0; il progetto è dichiarato concluso e il
+workflow «Rilascio» a ogni versione). Dal 3 dicembre 2026 ha anche una pagina su itch.io (https://pitz72.itch.io/il-viaggiatore,
+pacchetti da sostituire a mano a ogni versione) e una scheda su IFDB (`grafica/itch/`, `grafica/ifdb/`). La storia è definitiva dalla 1.12.0; il progetto è dichiarato concluso e il
 lavoro riprende solo su richiesta di Simone.
 
 ## Regole che valgono sempre
