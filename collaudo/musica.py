@@ -47,6 +47,23 @@ def prova(nome, ok, dettaglio=""):
     print(f"{'OK ' if ok else 'KO '}{nome}" + (f"\n     → {dettaglio}" if dettaglio and not ok else ""))
 
 
+def frequenza_mp3(percorso):
+    """La frequenza di campionamento letta dal primo fotogramma MPEG audio, dopo l'eventuale etichetta ID3v2."""
+    with open(percorso, "rb") as fh:
+        dati = fh.read()
+    i = 0
+    if dati[:3] == b"ID3":
+        i = 10 + ((dati[6] & 0x7F) << 21 | (dati[7] & 0x7F) << 14 | (dati[8] & 0x7F) << 7 | (dati[9] & 0x7F))
+    tabella = {3: (44100, 48000, 32000), 2: (22050, 24000, 16000), 0: (11025, 12000, 8000)}  # MPEG-1, MPEG-2, MPEG-2.5
+    while i < len(dati) - 4:
+        if dati[i] == 0xFF and dati[i + 1] & 0xE0 == 0xE0:
+            versione, indice = (dati[i + 1] >> 3) & 3, (dati[i + 2] >> 2) & 3
+            if versione in tabella and indice < 3:
+                return tabella[versione][indice]
+        i += 1
+    return None
+
+
 def zone_del_gioco():
     testo = open(os.path.join(RADICE, "app", "src", "data", "viaggiatore.ts"), encoding="utf-8").read()
     blocco = testo[testo.index("export const ROOM_ZONE"):]
@@ -96,10 +113,9 @@ def main():
           testo.get("brano") == len(album["brani"]) and bool(testo.get("it")) and bool(testo.get("en"))
           and testo["it"].count("\n\n") == testo["en"].count("\n\n") and testo["it"].count("\n") == testo["en"].count("\n")
           and prima_it in leggimi and prima_it in readme and prima_en in readme and "Translation of the Italian lyrics" in readme)
-    frequenze = {b["file"]: subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate",
-                                            "-of", "csv=p=0", os.path.join(ALBUM, b["file"])], capture_output=True, text=True).stdout.strip()
-                 for b in album["brani"]}
-    prova("gli otto MP3 dell'album sono a 48 kHz", set(frequenze.values()) == {"48000"}, str(frequenze))
+    # la frequenza dall'intestazione del primo fotogramma MP3, senza ffprobe (la CI non ha ffmpeg)
+    frequenze = {b["file"]: frequenza_mp3(os.path.join(ALBUM, b["file"])) for b in album["brani"]}
+    prova("gli otto MP3 dell'album sono a 48 kHz", set(frequenze.values()) == {48000}, str(frequenze))
     try:
         from mutagen.id3 import ID3
         uslt = {f.lang: f.text for f in ID3(os.path.join(ALBUM, album["brani"][-1]["file"])).getall("USLT")}

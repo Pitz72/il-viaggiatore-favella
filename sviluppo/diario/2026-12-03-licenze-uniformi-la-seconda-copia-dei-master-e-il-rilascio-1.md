@@ -64,6 +64,10 @@ Dopo i titoli di coda, ho fatto a Simone il punto della situazione. Ha risposto:
   - pulsanti, mappa, trofei, musica, doppiaggio, effetti, ambienti, rumori, traduzione.
 
   Tutti a posto. Il workflow «Rilascio» li rifà con le partite.
+- **La CI era rossa** dal commit della colonna sonora (`3121643`): il controllo nuovo dei 48 kHz in `collaudo/musica.py`
+  chiamava `ffprobe`, che sulla macchina della CI non c'è. Ora la frequenza si legge dall'intestazione del primo fotogramma MP3, in
+  Python (provato su MP3 a 48 e a 44,1 kHz, e lanciando il collaudo senza ffmpeg nel percorso). Me ne sono accorto prima di
+  rilasciare, guardando le ultime esecuzioni.
 
 ## Questioni aperte
 - Rifare il trailer e le schermate dei materiali.
