@@ -1,7 +1,7 @@
 // ====================================================================
 //  Le immagini promozionali del gioco (solo in sviluppo: locandine.html).
 // --------------------------------------------------------------------
-//  ?formato=16x9 | 21x9 | 4x3 | 1x1 | locandina | github  dipinge quel
+//  ?formato=16x9 | 21x9 | 4x3 | 1x1 | locandina | album | youtube | youtube-en | github  dipinge quel
 //  formato su una tela delle sue misure esatte: la tavola pittorica al
 //  guado di Acquamorta (scena.ts), la grana di carta, il titolo, la firma
 //  «un gioco in FAVELLA1 di Simone Pizzi», la frase del biglietto del
@@ -21,6 +21,8 @@ const AUTORE_PRIMA = "un gioco in ";
 const AUTORE_FAVELLA = "FAVELLA1";
 const AUTORE_DOPO = " di Simone Pizzi";
 const FRASE = "Non è il caso di tornare.";
+// la stessa frase nel trailer inglese (trailer/scaletta.ts, testoEn), per le copertine in inglese
+const FRASE_EN = "There's no point coming back.";
 // la copertina dell'album (formati.ts, «album»): il sottotitolo, il verso che chiude la canzone, l'autore della musica
 const ALBUM_SOTTO = "OFFICIAL SOUNDTRACK";
 const ALBUM_VERSO = "La mano sa ancora la forma.";
@@ -139,10 +141,10 @@ async function rendi(f: Formato, runtimeSvg: string, tavole?: Partial<Record<Tav
 
   // La firma d'autore: «un gioco in FAVELLA1 di Simone Pizzi»; nell'album il sottotitolo, Sora 700 spaziato nell'ambra
   ombra(f.autore.corpo * 0.55, "rgba(8,3,4,.92)", Math.max(1, f.autore.corpo * 0.03));
-  if (f.album) {
+  if (f.album || f.sotto) {
     g.font = `700 ${f.autore.corpo}px ${FONT.display}`;
     g.fillStyle = "#ffe3c0";
-    centrato(g, ALBUM_SOTTO, w / 2, f.autore.y, 0.42, f.autore.corpo);
+    centrato(g, f.sotto ?? ALBUM_SOTTO, w / 2, f.autore.y, 0.42, f.autore.corpo);
   } else {
     disegnaAutore(g, w / 2, f.autore.y, f.autore.corpo);
   }
@@ -154,7 +156,7 @@ async function rendi(f: Formato, runtimeSvg: string, tavole?: Partial<Record<Tav
   g.font = `400 ${f.frase.corpo}px ${FONT.mano}`;
   g.fillStyle = "rgba(252,242,228,.96)";
   ombra(f.frase.corpo * 0.48, "rgba(8,3,4,.94)", Math.max(1, f.frase.corpo * 0.025));
-  centrato(g, f.album ? ALBUM_VERSO : FRASE, 0, 0, 0.02, f.frase.corpo);
+  centrato(g, f.album ? ALBUM_VERSO : f.lingua === "en" ? FRASE_EN : FRASE, 0, 0, 0.02, f.frase.corpo);
   g.restore();
   g.shadowBlur = 0;
   g.shadowColor = "transparent";

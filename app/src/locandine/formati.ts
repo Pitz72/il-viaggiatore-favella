@@ -45,6 +45,10 @@ export interface Formato {
   /** la copertina dell'album della colonna sonora: «OFFICIAL SOUNDTRACK» al posto della firma, un verso della canzone al posto
    *  della frase del biglietto, «THE RUNTIMERS» al posto dei marchi */
   album?: boolean;
+  /** una scritta in ambra al posto della firma d'autore («TRAILER» nelle copertine di YouTube) */
+  sotto?: string;
+  /** la lingua della frase del biglietto (in inglese quella del trailer inglese, scaletta.ts) */
+  lingua?: "it" | "en";
 }
 
 export const FORMATI: Formato[] = [
@@ -112,6 +116,30 @@ export const FORMATI: Formato[] = [
     marchi: { y: 1344, alto: 34 },
     veloAlto: { finoA: 0.27, forza: 0.56 },
     veloBasso: { da: 0.76, forza: 0.86 },
+  },
+  {
+    // le copertine dei video del trailer su YouTube (Simone, 3/12/2026), 1280×720: si vedono piccole fra i suggerimenti, quindi
+    // titolo grande, «TRAILER» in ambra sotto, la frase del biglietto e i marchi in basso, lontani dall'angolo della durata
+    id: "youtube", file: "il-viaggiatore-youtube-it", nome: "copertina YouTube", w: 1280, h: 720, impagina: "cielo",
+    sotto: "TRAILER", lingua: "it",
+    scena: { tavola: "panoramica", modo: "copri", dx: 0, dy: 10 },
+    titolo: { y: 118, corpo: 96 },
+    autore: { y: 176, corpo: 30 },
+    frase: { y: 618, corpo: 50 },
+    marchi: { y: 682, alto: 30 },
+    veloAlto: { finoA: 0.32, forza: 0.62 },
+    veloBasso: { da: 0.72, forza: 0.86 },
+  },
+  {
+    id: "youtube-en", file: "il-viaggiatore-youtube-en", nome: "copertina YouTube (inglese)", w: 1280, h: 720, impagina: "cielo",
+    sotto: "TRAILER", lingua: "en",
+    scena: { tavola: "panoramica", modo: "copri", dx: 0, dy: 10 },
+    titolo: { y: 118, corpo: 96 },
+    autore: { y: 176, corpo: 30 },
+    frase: { y: 618, corpo: 50 },
+    marchi: { y: 682, alto: 30 },
+    veloAlto: { finoA: 0.32, forza: 0.62 },
+    veloBasso: { da: 0.72, forza: 0.86 },
   },
   {
     // l'anteprima social del repository su GitHub e Open Graph (1280×640): si vede piccola, quindi testi ben leggibili

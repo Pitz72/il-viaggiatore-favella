@@ -44,7 +44,8 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43 (`strumenti/esporta-trailer.cjs`,
 >    `strumenti/schermate.cjs`). Servono alla distribuzione, prima della pagina su itch.io.
 >    **Rifatti il 3 dicembre 2026**: il trailer in italiano e in inglese (`video/il-viaggiatore-intro[-en][-720p].mp4`) e le otto
->    schermate; mandati a Simone, aspettano il suo giudizio. Da decidere: «MARE» nella mappa inglese (una 1.46.1) e l'aggiornamento
+>    schermate; **approvati da Simone** («si vanno bene»). Testi e copertine per YouTube in `grafica/youtube/` (3 dicembre 2026): li
+>    carica Simone, poi gli indirizzi vanno nella pagina su itch.io. Da decidere: «MARE» nella mappa inglese (una 1.46.1) e l'aggiornamento
 >    delle schermate su GitHub Pages (diario «Il trailer e le schermate rifatti per la distribuzione»).
 > 4. **La licenza degli effetti e delle voci ElevenLabs**: **chiusa il 3 dicembre 2026**. Simone: «io ho l'abbonamento» e «il gioco
 >    non sarà mai a pagamento», quindi una licenza sola per tutti: fuori dalla licenza libera, si ridistribuiscono solo col gioco

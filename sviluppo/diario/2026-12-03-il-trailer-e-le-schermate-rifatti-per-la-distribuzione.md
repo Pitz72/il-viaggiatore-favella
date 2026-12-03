@@ -51,8 +51,27 @@ distribuzione: la pagina su itch.io (che vuole il trailer e le schermate) e la s
   titolo, tutti in inglese.
 - Le schermate guardate una per una nelle due lingue.
 
+## Seguito: i testi e le copertine per YouTube
+Simone: «si vanno bene. Devi scrivermi i titoli, i testi e le copertine per youtube cosi li carico».
+- **`grafica/youtube/LEGGIMI.md`**, per ognuno dei due trailer:
+  - titolo, descrizione con i collegamenti (gioco nel browser, release, FAVELLA 1, codice), capitoli, crediti del trailer e tag;
+  - le impostazioni di YouTube Studio da scegliere.
+  Dati e frasi vengono dalla descrizione per itch.io e dai titoli di coda.
+- **Le copertine** 1280×720 (`grafica/youtube/il-viaggiatore-youtube-it.jpg` ed `-en.jpg`): due formati nuovi nel generatore delle
+  locandine, `youtube` e `youtube-en` (`app/src/locandine/formati.ts`). La tavola panoramica, «IL VIAGGIATORE» grande, «TRAILER»
+  in ambra, la frase del biglietto a mano (in inglese quella del trailer inglese) e i marchi. In `main.ts` due campi nuovi del formato:
+  `sotto`, la scritta al posto della firma, e `lingua`, per la frase.
+- **I capitoli** riuniscono le scene della scaletta a due a due: YouTube vuole capitoli di almeno 10 secondi, e diverse scene ne
+  durano 8. La licenza consigliata è quella standard di YouTube, non Creative Commons, per via dei rumori ElevenLabs. Sulla domanda
+  dei «contenuti alterati o sintetici» ho dato il mio parere, «No» (il trailer è illustrato e la voce non imita nessuno), e la
+  scelta resta a Simone.
+- **Una discordanza trovata**: il biglietto, nel gioco inglese e sulle pagine, dice «There's no need to come back.»; nel trailer
+  inglese, «THERE'S NO POINT COMING BACK.». Le descrizioni per YouTube seguono il gioco, la copertina inglese segue il trailer.
+
 ## Questioni aperte
-- Simone guarda trailer e schermate.
+- ~~Simone guarda trailer e schermate~~: «si vanno bene» (3 dicembre 2026).
+- Simone carica i due trailer su YouTube; gli indirizzi servono per la pagina su itch.io.
+- La frase del biglietto in inglese: una sola fra «no need to come back» e «no point coming back».
 - **Nella mappa inglese il mare è scritto «MARE»** (`app/src/gioco/stampa.ts`, il nome stampato sulla carta). Serra Alta e Torrente
   Morto restano di proposito, come nomi propri, ma «mare» è un nome comune e in inglese è «SEA». La stampa non conosce la lingua,
   quindi correggerlo vuol dire cambiare il gioco: una 1.46.1. Lo chiedo a Simone.
