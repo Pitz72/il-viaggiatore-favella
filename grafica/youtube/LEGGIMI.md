@@ -8,6 +8,7 @@ e dai titoli di coda (`app/src/finale/crediti.ts`): se cambiano lì, si cambiano
 |---|---|---|
 | Video da caricare | `video/il-viaggiatore-intro.mp4` (1080p, 88 MB) | `video/il-viaggiatore-intro-en.mp4` (1080p, 91 MB) |
 | Copertina | `grafica/youtube/il-viaggiatore-youtube-it.jpg` | `grafica/youtube/il-viaggiatore-youtube-en.jpg` |
+| **Pubblicato** (3 dicembre 2026, canale Runtime Radio) | <https://www.youtube.com/watch?v=gP0bcxNUTSs> | <https://www.youtube.com/watch?v=tb6fwlK9e4g> |
 
 I video stanno fuori da git (registro, M03); le copertine (1280×720, JPEG, 0,3 MB) le fa `strumenti/locandine.cjs --formati youtube,youtube-en
 --uscita grafica/youtube`.

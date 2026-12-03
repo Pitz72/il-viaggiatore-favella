@@ -45,7 +45,7 @@ ridotte con Pillow. Le schermate sono quelle di `pagine/schermate/` (1600 × 900
 | *Community* | Comments |
 | *Visibility & access* | Draft (la pubblica Simone) |
 | *Cover image* | `copertina-630x500.jpg` |
-| *Gameplay video or trailer* | l'indirizzo YouTube del trailer, quando Simone l'ha caricato (testi e copertine in `grafica/youtube/`, 3 dicembre 2026) |
+| *Gameplay video or trailer* | https://www.youtube.com/watch?v=gP0bcxNUTSs (il trailer italiano; quello inglese è https://www.youtube.com/watch?v=tb6fwlK9e4g, da mettere nella parte inglese della descrizione) |
 | *Screenshots* | da `pagine/schermate/` |
 
 **I pacchetti** (release `v1.41.1`), ognuno col suo sistema:

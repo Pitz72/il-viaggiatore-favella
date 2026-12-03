@@ -70,7 +70,8 @@ Simone: «si vanno bene. Devi scrivermi i titoli, i testi e le copertine per you
 
 ## Questioni aperte
 - ~~Simone guarda trailer e schermate~~: «si vanno bene» (3 dicembre 2026).
-- Simone carica i due trailer su YouTube; gli indirizzi servono per la pagina su itch.io.
+- ~~Simone carica i due trailer su YouTube~~: fatto lo stesso giorno, sul canale Runtime Radio: italiano <https://www.youtube.com/watch?v=gP0bcxNUTSs>, inglese
+  <https://www.youtube.com/watch?v=tb6fwlK9e4g> (titoli controllati con l'oEmbed di YouTube). Vanno nella pagina su itch.io.
 - La frase del biglietto in inglese: una sola fra «no need to come back» e «no point coming back».
 - **Nella mappa inglese il mare è scritto «MARE»** (`app/src/gioco/stampa.ts`, il nome stampato sulla carta). Serra Alta e Torrente
   Morto restano di proposito, come nomi propri, ma «mare» è un nome comune e in inglese è «SEA». La stampa non conosce la lingua,
