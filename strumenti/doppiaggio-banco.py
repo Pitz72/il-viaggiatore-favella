@@ -6,7 +6,7 @@ manifest (una generazione: una voce, un tono di fondo, un livello):
 
   1. prende SOLO le parti del blocco: non le cartelle archiviate (tore-gemini, vito-gemini, la
      vecchia servizio-kira) né le parti «fuori_uso» (le 81 scelte di riserva nell'audio di Kira);
-  2. toglie il silenzio in testa e in coda (lascia TESTA e CODA secondi attorno al parlato);
+  2. toglie il silenzio in testa e in coda, coi respiri interi (SOPRA_FONDO: dal 3/12/2026);
   3. pareggia il volume: misura la loudness integrata del blocco (EBU R128, con ffmpeg) e porta
      tutte le sue parti a BERSAGLIO LUFS con lo stesso guadagno, così dentro un blocco un sussurro
      resta più piano di un grido; una parte che col guadagno supererebbe PICCO_MAX dBFS si alza
@@ -54,11 +54,24 @@ RESOCONTO = os.path.join(DOPPIAGGIO, "banco.json")
 # tetto dei picchi (594 su 878), a -23 sono 30, quasi tutte di meno di 1 dB (misurato il 20/10/2026).
 BERSAGLIO = -23.0
 PICCO_MAX = -1.5       # dBFS di picco dopo il guadagno, prima della codifica
-PICCO_DOPO = -0.5      # dBFS di picco del file codificato, come lo suona il gioco
-SILENZIO = -45.0       # dBFS (RMS su 10 ms): sotto è silenzio (il fondo delle clip sta fra -70 e -82)
-TESTA = 0.04           # secondi lasciati prima del parlato
-CODA = 0.08            # secondi lasciati dopo: le code delle vocali si spengono piano
-DISSOLVENZA = 0.005    # secondi di dissolvenza ai bordi, contro i «clic»
+PICCO_DOPO = -0.8      # dBFS di picco del file codificato, come lo suona il gioco (-0.5 fino al 3/12/2026: coi respiri interi una scelta arrivava a -0.1 dBTP)
+SILENZIO = -45.0       # dBFS (RMS su 10 ms): sopra è parlato sicuro (il fondo delle clip sta fra -70 e -82)
+TESTA = 0.04           # secondi lasciati almeno prima del parlato
+CODA = 0.08            # secondi lasciati almeno dopo: le code delle vocali si spengono piano
+# I respiri (Simone, 3/12/2026: «i tagli dei respiri dello speaker sono fatti male»). Un respiro sta fra -60 e -40 dBFS: tagliando a
+# TESTA prima del primo punto sopra SILENZIO se ne perdeva l'inizio e restava mezzo respiro che partiva di colpo (in 65 parti su
+# 531 del narratore, e la coda in 45). Ora il taglio cerca dove il suono si stacca davvero dal fondo (SOPRA_FONDO dB sopra il fondo
+# della parte): in testa il respiro si tiene intero, anche staccato dalla prima parola da una pausa breve (PAUSA_RESPIRO); in coda
+# si tiene la voce finché si spegne, ma non un respiro staccato dopo (è di chi viene dopo). Se il master stesso comincia o finisce a
+# metà di un suono (il taglio fra due parti è caduto lì), quel pezzo si lascia fuori.
+SOPRA_FONDO = 10.0     # dB sopra il fondo della parte: lì comincia il suono
+FONDO_MAX = -65.0      # dBFS: il fondo stimato non sale oltre (nelle parti corte quasi senza silenzio)
+PAUSA_RESPIRO = 0.15   # secondi: una pausa più breve fra respiro e parola tiene il respiro attaccato alla parola
+RESPIRO_MAX = 0.7      # secondi: fin dove si cerca indietro l'inizio del respiro
+CODA_MAX = 0.5         # secondi: fin dove si segue in avanti la voce che si spegne
+MARGINE = 0.02         # secondi di fondo lasciati prima e dopo il suono
+SFUMA_ENTRATA = 0.02   # secondi di dissolvenza in entrata (sul fondo, prima del respiro)
+SFUMA_USCITA = 0.04    # secondi di dissolvenza in uscita
 BITRATE = "32k"
 ESTENSIONE = ".opus"
 # in italiano: i quattro del 20/10/2026, e dal 1/11/2026 tutti gli altri, rifatti con ElevenLabs al posto di Gemini: tutti e quattordici i personaggi
@@ -82,22 +95,57 @@ def leggi_wav(percorso):
 
 
 def rifila(x, sr):
-    """La parte senza il silenzio in testa e in coda (più TESTA e CODA), con le dissolvenze."""
+    """La parte senza il silenzio in testa e in coda, coi respiri interi e le dissolvenze (vedi SOPRA_FONDO)."""
     f = int(0.01 * sr)
     n = len(x) // f
     if n == 0:
         return x
-    rms = np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(axis=1) + 1e-12)
-    sopra = np.where(20 * np.log10(rms) > SILENZIO)[0]
+    db = 20 * np.log10(np.sqrt((x[:n * f].reshape(n, f) ** 2).mean(axis=1) + 1e-12))
+    sopra = np.where(db > SILENZIO)[0]
     if len(sopra) == 0:
         raise ValueError("nessun parlato sopra %.0f dBFS" % SILENZIO)
-    a = max(0, sopra[0] * f - int(TESTA * sr))
-    b = min(len(x), (sopra[-1] + 1) * f + int(CODA * sr))
+    suono = db > min(np.percentile(db, 5), FONDO_MAX) + SOPRA_FONDO
+    # in testa: indietro dal primo parlato, finché c'è suono (un respiro), saltando pause più brevi di PAUSA_RESPIRO
+    i0 = inizio = sopra[0]
+    pausa = 0
+    k = i0
+    while k > 0 and i0 - k < RESPIRO_MAX / 0.01:
+        k -= 1
+        if suono[k]:
+            inizio, pausa = k, 0
+        else:
+            pausa += 1
+            if pausa > PAUSA_RESPIRO / 0.01:
+                break
+    if inizio == 0 and suono[0]:
+        # il master comincia a metà di un suono: si parte dalla pausa più vicina al parlato, se c'è
+        pause = [j for j in range(1, i0) if not suono[j]]
+        inizio = pause[-1] + 1 if pause else 0
+    # in coda: avanti dall'ultimo parlato finché la voce si spegne, senza saltare pause (un respiro dopo è di chi viene dopo)
+    j1 = fine = sopra[-1]
+    pausa = 0
+    j = j1
+    while j < n - 1 and j - j1 < CODA_MAX / 0.01:
+        j += 1
+        if suono[j]:
+            fine, pausa = j, 0
+        else:
+            pausa += 1
+            if pausa > 3:
+                break
+    if fine == n - 1 and suono[n - 1]:
+        pause = [k for k in range(j1 + 1, n) if not suono[k]]
+        fine = pause[0] - 1 if pause else n - 1
+    a = max(0, min(sopra[0] * f - int(TESTA * sr), inizio * f - int(MARGINE * sr)))
+    b = min(len(x), max((sopra[-1] + 1) * f + int(CODA * sr), (fine + 1) * f + int(MARGINE * sr)))
     y = x[a:b].copy()
-    d = min(int(DISSOLVENZA * sr), len(y) // 2)
-    rampa = np.linspace(0.0, 1.0, d, endpoint=False)
-    y[:d] *= rampa
-    y[len(y) - d:] *= rampa[::-1]
+    for durata, testa in ((SFUMA_ENTRATA, True), (SFUMA_USCITA, False)):
+        d = min(int(durata * sr), len(y) // 2)
+        rampa = 0.5 - 0.5 * np.cos(np.linspace(0.0, np.pi, d, endpoint=False))   # a coseno: senza spigoli
+        if testa:
+            y[:d] *= rampa
+        else:
+            y[len(y) - d:] *= rampa[::-1]
     return y
 
 
@@ -313,7 +361,7 @@ def main():
               "mb_a_parte": round(peso(A_PARTE_CARTELLA) / 1048576, 2)}
     with open(RESOCONTO, "w", encoding="utf-8", newline="\n") as f:
         json.dump({"parametri": {"bersaglio_lufs": a.bersaglio, "picco_max_dbfs": PICCO_MAX,
-                                 "picco_dopo_dbfs": PICCO_DOPO, "silenzio_dbfs": SILENZIO, "testa_s": TESTA, "coda_s": CODA,
+                                 "picco_dopo_dbfs": PICCO_DOPO, "silenzio_dbfs": SILENZIO, "testa_s": TESTA, "coda_s": CODA, "sopra_fondo_db": SOPRA_FONDO,
                                  "opus": BITRATE + " mono, VBR"},
                    "totale": totale, "blocchi": resoconto}, f, ensure_ascii=False, indent=1)
         f.write("\n")

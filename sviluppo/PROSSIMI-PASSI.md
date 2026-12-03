@@ -28,9 +28,12 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
    (`app/public/rumori/`, `app/src/gioco/rumori.ts`), provati con partite vere e registrati in frammenti (`video/rumori-*.mp4`) per
    Simone. **Approvati** la stessa sera («per ora è tutto ok») e rilasciati nella 1.45.0. Eventuali ritocchi, dopo pareri esterni:
    `RITOCCHI` e `PRESE` in `strumenti/rumori.py`.
-> 2. **Controllare la sequenza finale** rielaborata nella 1.43.0. **Misurata il 3 dicembre 2026** sui video di sei partite vere
->    (`video/sequenza-finale-*.mp4`): tempi giusti, nessun fermo né nero fuori posto; è una sola per tutti i finali, cambia la frase.
->    Video mandati a Simone: **si chiude col suo giudizio** (diario «La sequenza finale mostrata a Simone»).
+> 2. **La sequenza finale: approvata da Simone il 3 dicembre 2026** («i finali sono tutti ok»), con tre difetti. Corretti lo stesso
+>    giorno, su main e non rilasciati: musica e ambiente restano sotto la lettura del finale (anche di una morte) e si spengono al
+>    passaggio; i respiri del narratore non sono più tagliati a metà (nuovo taglio del banco, tutte le voci rifatte). La frase nel
+>    cielo resta senza voce: Simone, «possiamo tranquillamente lasciar stare». **Resta**: Simone ascolta il nuovo finale D
+>    (`video/sequenza-finale-D_vuoto.mp4`) e dice se va; poi, se vuole, il rilascio (diario «I finali con la musica sotto e i respiri
+>    interi»).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
 > 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non

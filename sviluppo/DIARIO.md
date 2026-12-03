@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-03 | sessione | 1.45.0 | [I finali con la musica sotto e i respiri interi](diario/2026-12-03-i-finali-con-la-musica-sotto-e-i-respiri-interi.md) — Corretti due dei tre difetti che Simone ha sentito nei video dei finali: musica e ambiente non tacciono più durante la lettura |
 | 2026-12-03 | sessione | 1.45.0 | [La sequenza finale mostrata a Simone](diario/2026-12-03-la-sequenza-finale-mostrata-a-simone.md) — Registrati nel gioco vero i sei finali della storia, con la sequenza finale (intera per il finale A), per farla vedere a Simone; |
 | 2026-12-02 | sessione | 1.45.0 | [Il rilascio 1.45.0](diario/2026-12-02-il-rilascio-1-45-0.md) — Rilasciata la **1.45.0**, su richiesta di Simone, dopo l'approvazione dei rumori di oggetti e azioni: gli ambienti in partita, i rumori, |
 | 2026-12-02 | sessione | 1.44.0 | [I rumori di oggetti e azioni](diario/2026-12-02-i-rumori-di-oggetti-e-azioni.md) — Generati con ElevenLabs i 56 rumori del censimento, tre prese ciascuno, scelte con l'analisi, e messi in partita: 59 rumori di |

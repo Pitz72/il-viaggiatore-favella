@@ -8,6 +8,14 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+### Cambiato
+- **Il finale non resta più in silenzio**: la musica della zona e l'ambiente restano sotto la voce che legge il finale (anche quello
+  di una morte) e si spengono in dissolvenza quando si va avanti; la sequenza finale arriva senza il buco di silenzio di prima.
+
+### Corretto
+- **I respiri del narratore** non sono più tagliati a metà: ogni battuta comincia dove comincia davvero il fiato e finisce dove la
+  voce si spegne, con dissolvenze morbide. Rifatte così tutte le voci del gioco, in italiano e in inglese.
+
 ## [1.45.0] - 2026-12-02
 
 ### Aggiunto

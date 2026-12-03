@@ -52,6 +52,7 @@ class Musica {
   private indice: Promise<Indice | null> | null = null;
   private suona: Suona | null = null;
   private posti = new Map<string, number>();           // zona → dove era rimasto il suo brano (s)
+  private spentaFino = 0;                              // fin quando dura l'ultima dissolvenza (tempo del contesto)
   private giro = 0;                                     // cresce a ogni cambio: un caricamento vecchio non suona
   private risali: ReturnType<typeof setTimeout> | null = null;
 
@@ -108,6 +109,7 @@ class Musica {
     s.src.stop(ora + secondi + 0.05);
     s.src.onended = () => { s.src.disconnect(); s.gain.disconnect(); };
     this.suona = null;
+    this.spentaFino = Math.max(this.spentaFino, ora + secondi);
   }
 
   /** La musica della zona di adesso; `interno` è il tipo di luogo chiuso (Panorama.tsx), o niente se si è all'aperto. */
@@ -154,13 +156,15 @@ class Musica {
     this.lascia(secondi);
   }
 
-  /** Lascia la partita: la musica si spegne e le zone ricominceranno dall'inizio. */
+  /** Lascia la partita: la musica si spegne e le zone ricominceranno dall'inizio. Una dissolvenza già cominciata (la fine
+   *  del viaggio) finisce prima che il contesto si sospenda. */
   chiudi() {
     this.ferma(0.6);
     this.posti.clear();
     const g = this.giro;
+    const resta = this.ctx ? Math.max(0, this.spentaFino - this.ctx.currentTime) : 0;
     if (typeof window !== "undefined") {
-      window.setTimeout(() => { if (this.giro === g && !this.suona && this.ctx?.state === "running") this.ctx.suspend().catch(() => {}); }, 750);
+      window.setTimeout(() => { if (this.giro === g && !this.suona && this.ctx?.state === "running") this.ctx.suspend().catch(() => {}); }, Math.max(750, resta * 1000 + 150));
     }
   }
 

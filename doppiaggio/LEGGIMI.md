@@ -115,8 +115,9 @@ python strumenti/doppiaggio-trailer.py              # la traccia della voce del 
 ## Dal taglio al gioco: il banco della voce
 
 `strumenti/doppiaggio-banco.py` prende le parti tagliate di ogni blocco del manifest (`master/clip/<blocco>/`,
-mai le cartelle archiviate né le parti `fuori_uso` di Kira), toglie il silenzio in testa e in coda (ne lascia
-0,04 s prima e 0,08 s dopo), porta ogni blocco a **−23 LUFS** (EBU R128) con un guadagno solo, così dentro un
+mai le cartelle archiviate né le parti `fuori_uso` di Kira), toglie il silenzio in testa e in coda tenendo
+interi i respiri (dal 3/12/2026: il taglio parte dove il suono si stacca dal fondo e finisce dove la voce si spegne, con
+dissolvenze a coseno di 20 e 40 ms; prima tagliava 0,04 s prima del primo punto sopra −45 dB e lasciava mezzi respiri), porta ogni blocco a **−23 LUFS** (EBU R128) con un guadagno solo, così dentro un
 blocco un sussurro resta più piano di un grido (una parte il cui picco supererebbe −1,5 dBFS si alza di meno;
 niente compressione), codifica in **Opus mono a 32 kbit/s** e scrive `app/public/voce/` e `banco.json`. Una
 parte che dopo la codifica supera −0,5 dBFS si ricodifica un poco più piano. Lo stesso ingresso dà gli stessi

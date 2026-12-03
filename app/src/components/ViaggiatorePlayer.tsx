@@ -33,7 +33,8 @@
 //  quelli dell'ultimo turno si annunciano sul menu d'avvio. Le sfide della
 //  partita (scritto, toccato, tornato indietro) viaggiano nei salvataggi.
 //  La MUSICA delle zone (gioco/musica.ts) segue il luogo: un brano per zona, che
-//  negli interni si sente da dentro; alla fine del viaggio si spegne. Sotto, più
+//  negli interni si sente da dentro; resta sotto la lettura del finale (anche di una
+//  morte) e si spegne quando si va avanti (Simone, 3/12/2026). Sotto, più
 //  basso, l'AMBIENTE (gioco/ambiente.ts): l'aria della zona e qualche accento.
 //  LA FINE (piano 11): il riquadro del finale tiene la frase, senza pulsanti;
 //  quando il narratore ha finito di leggere (o, senza voce, dopo il tempo di
@@ -287,11 +288,12 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
   useEffect(() => { if (!recitata) voce.ferma(); }, [recitata]);
 
   // ── la musica delle zone e gli ambienti ────────────────────────────
-  // seguono il luogo (zona e interno); a viaggio finito si spengono (mai sopra il finale); lasciando la partita si chiudono
+  // seguono il luogo (zona e interno); a viaggio finito restano sotto la voce del finale e si spengono quando si va avanti
+  // (continua, più sotto): «non deve essere così», Simone, 3/12/2026, sul silenzio di prima. Lasciando la partita si chiudono
   const sparato = mondo.stati?.["stato di cosimo"] === "abbattuto";   // dopo lo sparo, al guado solo il vento
   useEffect(() => {
     if (fase !== "gioca") return;
-    if (finita) { musica.ferma(); ambiente.ferma(); return; }
+    if (finita) return;
     const z = zoneOf(mondo.roomId);
     const zona = z === "z0" ? null : z, interno = tipoInterno(mondo.roomId);
     musica.vai(zona, interno);
@@ -538,6 +540,7 @@ const ViaggiatorePlayer = ({ onExit, onFine, carica = null }: { onExit: () => vo
     if (passata.current) return;
     passata.current = true;
     voce.ferma();
+    musica.ferma(); ambiente.ferma();   // in dissolvenza: la chiusura della partita aspetta che finisca
     const esciConTrofei = () => onFine({ esito, frase: finale || null, trofei: [...trofeiDellaFine.current] });
     if (scritturaTrofei.current) scritturaTrofei.current.finally(esciConTrofei);
     else esciConTrofei();

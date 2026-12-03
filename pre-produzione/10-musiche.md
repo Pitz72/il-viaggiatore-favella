@@ -32,7 +32,8 @@ li ha generati (il più vecchio alla zona 1). L'ordine combacia coi nomi che Lyr
   incisa prima della fine: il salto è al campione esatto e non si sente (misurato: `collaudo/musica.py`). I giri vanno da
   112 a 152 secondi.
 - **Il motore** è `app/src/gioco/musica.ts`, come nel §4: dissolvenza fra zone, ripresa dal punto lasciato, interni filtrati
-  (la stessa tabella del panorama), la musica sotto la voce, niente musica a viaggio finito.
+  (la stessa tabella del panorama), la musica sotto la voce. A viaggio finito la musica resta sotto la lettura del finale e si spegne quando si va avanti
+  (Simone, 3 dicembre 2026: prima taceva, «non deve essere così»).
 - **Extra** nel menu d'avvio: «Scarica la colonna sonora ufficiale» (sul desktop in una cartella a scelta, nella versione web
   uno ZIP). Lì potranno andare altre cose, come il sito di FAVELLA 1.
 
@@ -227,7 +228,8 @@ menu. Con i brani:
 - **sotto la voce:** quando il narratore parla, la musica scende di qualche decibel e risale dopo (come Enzo e il brano
   nel trailer, `VOCE_SOTTO`); livello di base ben sotto la voce (il doppiaggio sta attorno a −23 LUFS);
 - **negli interni** la stessa musica, più bassa e filtrata;
-- **mai sopra il finale** e niente musica dopo una morte (la sequenza finale avrà la sua);
+- **mai sopra il finale** e niente musica dopo una morte (la sequenza finale avrà la sua); *superato il 3 dicembre 2026*: la musica
+  e l'ambiente restano sotto la lettura del finale, anche di una morte, e si spengono al passaggio;
 - **la riga «Musica» delle opzioni** varrà anche in partita, e la sua spiegazione lo dirà;
 - formato come le voci (Opus), peso da tenere d'occhio per la versione web.
 

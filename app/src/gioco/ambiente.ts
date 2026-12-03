@@ -85,6 +85,7 @@ class Ambiente {
   private letto: Suona | null = null;
   private accento: Suona | null = null;
   private voluti = { letto: undefined as string | undefined, accento: undefined as string | undefined };
+  private spentoFino = 0;                               // fin quando dura l'ultima dissolvenza (tempo del contesto)
   private turno = 0;                                    // cresce a ogni chiamata: un caricamento vecchio non suona
   private risali: ReturnType<typeof setTimeout> | null = null;
 
@@ -148,6 +149,7 @@ class Ambiente {
     s.gain.gain.exponentialRampToValueAtTime(0.0001, ora + secondi);
     s.src.stop(ora + secondi + 0.05);
     s.src.onended = () => { s.src.disconnect(); s.gain.disconnect(); };
+    this.spentoFino = Math.max(this.spentoFino, ora + secondi);
   }
 
   /** Cambia un giro (letto o accento) con quello della chiave nuova; la stessa chiave continua. */
@@ -200,12 +202,13 @@ class Ambiente {
     this.buffer.clear();
   }
 
-  /** Lascia la partita: l'ambiente si spegne e il contesto si sospende. */
+  /** Lascia la partita: l'ambiente si spegne e il contesto si sospende, dopo una dissolvenza già cominciata (la fine del viaggio). */
   chiudi() {
     this.ferma(0.6);
     const t = this.turno;
+    const resta = this.ctx ? Math.max(0, this.spentoFino - this.ctx.currentTime) : 0;
     if (typeof window !== "undefined") {
-      window.setTimeout(() => { if (this.turno === t && this.ctx?.state === "running") this.ctx.suspend().catch(() => {}); }, 750);
+      window.setTimeout(() => { if (this.turno === t && this.ctx?.state === "running") this.ctx.suspend().catch(() => {}); }, Math.max(750, resta * 1000 + 150));
     }
   }
 
