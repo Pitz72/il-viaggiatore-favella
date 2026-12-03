@@ -103,6 +103,9 @@ async function giro(lingua) {
   win.destroy();
 }
 
+// chiusa la finestra di una lingua, Electron uscirebbe da solo prima della seguente (3/12/2026: il giro inglese non partiva)
+app.on("window-all-closed", () => {});
+
 app.whenReady().then(async () => {
   fs.mkdirSync(USCITA, { recursive: true });
   for (const l of LINGUE) { console.log(`[${l}]`); await giro(l); }

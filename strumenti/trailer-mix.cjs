@@ -7,7 +7,7 @@
 //  sonora vera (app/src/trailer/audio.ts) su un OfflineAudioContext, ci mette
 //  intro.mp3 dal punto `da`, fa suonare i rumori di scaletta.ts del tratto col
 //  livello che hanno col brano (0,55) e, con `voce`, la voce di Enzo
-//  (public/voce/trailer.opus) con la musica che le scende sotto. Passa dal master
+//  (public/voce/trailer.opus; con `lingua: "en"` quella inglese, voce/en/) con la musica che le scende sotto. Passa dal master
 //  e dal compressore come nell'app. Non c'è la latenza d'uscita: quella si sente
 //  solo sulla macchina vera.
 // ====================================================================
@@ -17,7 +17,8 @@ const path = require("node:path");
 const MP3_BASE64 = fs.readFileSync(path.join(__dirname, "..", "app", "src", "assets", "intro.mp3")).toString("base64");
 
 /** {sr, canali: [Int16Array sinistro, destro], eventi, frasi} del tratto [da, a] del trailer. */
-async function mixOffline(win, da, a, { voce = true, effetti = true } = {}) {
+async function mixOffline(win, da, a, { voce = true, effetti = true, lingua = "it" } = {}) {
+  const cartella = lingua === "en" ? "voce/en/" : "voce/";
   const js = (s) => win.webContents.executeJavaScript(s);
   const r = await js(`(async () => { try {
     const A = await import('/src/trailer/audio.ts');
@@ -30,7 +31,7 @@ async function mixOffline(win, da, a, { voce = true, effetti = true } = {}) {
     Object.defineProperty(off, 'currentTime', { get: () => cursore });      // il «ora» di suona() lo decidiamo noi
     const Originale = window.AudioContext;
     window.AudioContext = function () { return off; };
-    const c = new A.ColonnaSonora(undefined, ${voce ? "{ traccia: 'voce/trailer.opus', scaletta: 'voce/trailer.json', volume: 1 }" : "undefined"});
+    const c = new A.ColonnaSonora(undefined, ${voce ? `{ traccia: '${cartella}trailer.opus', scaletta: '${cartella}trailer.json', volume: 1 }` : "undefined"});
     c.costruisci();
     window.AudioContext = Originale;
     await c.voceCaricata;

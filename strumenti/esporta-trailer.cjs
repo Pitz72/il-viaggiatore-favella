@@ -3,7 +3,7 @@
 //  per fotogramma.
 // --------------------------------------------------------------------
 //  Uso (dalla cartella del progetto, col server di sviluppo su 5200):
-//      desktop\node_modules\.bin\electron strumenti\esporta-trailer.cjs [fotogrammi]
+//      desktop\node_modules\.bin\electron strumenti\esporta-trailer.cjs [fotogrammi] [--lingua en] [--senza-voce]
 //  Apre una finestra Electron fuori schermo 1920×1080 sul server di sviluppo,
 //  porta il trailer a ogni istante con window.__trailer.vai(t) (solo DEV) e
 //  passa i pixel a ffmpeg. Scrive video/il-viaggiatore-intro.mp4 (1920×1080,
@@ -12,8 +12,12 @@
 //  la voce di Enzo, con la musica che scende sotto la voce (con --senza-voce,
 //  musica e rumori soli).
 //  Con un numero come argomento esporta solo i primi N fotogrammi (prova).
+//  Con --lingua en (3/12/2026, per la distribuzione) i testi a schermo e la voce di Enzo sono inglesi e i file
+//  si chiamano il-viaggiatore-intro-en.mp4 e il-viaggiatore-intro-en-720p.mp4. Le opzioni stanno in un profilo
+//  temporaneo, come in strumenti/schermate.cjs: niente tocca quello di chi lavora.
 // ====================================================================
 const { app, BrowserWindow } = require("electron");
+const os = require("node:os");
 const { spawn, spawnSync } = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -21,16 +25,19 @@ const { mixOffline, wav } = require("./trailer-mix.cjs");
 
 const RADICE = path.resolve(__dirname, "..");
 const URL_DEV = "http://localhost:5200/";
-const FPS = 30, DURATA = 88.4, L = 1920, A = 1080;
+const FPS = 30, DURATA = 88.5, L = 1920, A = 1080;   // DURATA come in app/src/trailer/scaletta.ts
+const iL = process.argv.indexOf("--lingua"), LINGUA = iL >= 0 ? process.argv[iL + 1] : "it";
+const SUFFISSO = LINGUA === "en" ? "-en" : "";
 const totale = Number(process.argv.find((a) => /^\d+$/.test(a))) || Math.round(DURATA * FPS);
-const FILE = path.join(RADICE, "video", "il-viaggiatore-intro.mp4");
-const FILE_720 = path.join(RADICE, "video", "il-viaggiatore-intro-720p.mp4");
+const FILE = path.join(RADICE, "video", `il-viaggiatore-intro${SUFFISSO}.mp4`);
+const FILE_720 = path.join(RADICE, "video", `il-viaggiatore-intro${SUFFISSO}-720p.mp4`);
 const TEMP = path.join(RADICE, "video", totale < DURATA * FPS ? "prova.mp4" : "_nuovo.mp4");
 const IMMAGINI = path.join(RADICE, "video", "_immagini.mp4"), SUONO = path.join(RADICE, "video", "_suono.wav");
 const VOCE = !process.argv.includes("--senza-voce");
 
 const dormi = (ms) => new Promise((r) => setTimeout(r, ms));
 
+app.setPath("userData", fs.mkdtempSync(path.join(os.tmpdir(), "viaggiatore-trailer-")));
 app.commandLine.appendSwitch("disable-renderer-backgrounding");
 app.commandLine.appendSwitch("ignore-gpu-blocklist");
 app.commandLine.appendSwitch("force-device-scale-factor", "1");
@@ -43,6 +50,9 @@ app.whenReady().then(async () => {
   win.setContentSize(L, A);
   win.webContents.setFrameRate(60);
   const js = (s) => win.webContents.executeJavaScript(s);
+  await win.loadURL(URL_DEV);
+  // la lingua e la voce prima che l'app le legga (la voce recitata: il trailer la legge sopra la musica)
+  await js(`localStorage.clear(); localStorage.setItem("viaggiatore.opzioni", JSON.stringify({ lingua: "${LINGUA}", linguaScelta: true, voce: "${LINGUA === "en" ? "inglese" : "recitata"}" }))`);
   await win.loadURL(URL_DEV);
 
   // loghi e avviso si saltano con Esc; si smette appena il trailer esiste
@@ -76,7 +86,7 @@ app.whenReady().then(async () => {
   await fine;
 
   // il suono: la colonna vera del trailer, resa offline sullo stesso tratto, poi immagini e suono insieme
-  const mix = await mixOffline(win, 0, totale / FPS, { voce: VOCE });
+  const mix = await mixOffline(win, 0, totale / FPS, { voce: VOCE, lingua: LINGUA });
   fs.writeFileSync(SUONO, wav(mix.pcm, mix.sr));
   console.log(`suono: ${mix.eventi} rumori, ${mix.frasi} frasi di voce`);
   const unisci = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", IMMAGINI, "-i", SUONO, "-map", "0:v:0", "-map", "1:a:0",
