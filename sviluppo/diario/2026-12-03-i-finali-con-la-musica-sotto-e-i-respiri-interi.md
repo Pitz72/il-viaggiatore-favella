@@ -57,5 +57,5 @@ Il lavoro è ripreso dopo le 13, per i limiti d'uso.
   c'erano 2–4 secondi di silenzio sotto −60.
 
 ## Questioni aperte
-- Simone ascolta il nuovo finale D e dice se musica e respiri vanno bene: io non posso ascoltare, solo misurare.
+- ~~Simone ascolta il nuovo finale D e dice se musica e respiri vanno bene~~: ascoltato, «Sì ora è perfetto» (3 dicembre 2026).
 - Le voci sono cambiate tutte: il rilascio (una 1.45.1 o 1.46.0, `sviluppo/VERSIONI.md`) quando lo dice lui.

@@ -31,9 +31,9 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 > 2. **La sequenza finale: approvata da Simone il 3 dicembre 2026** («i finali sono tutti ok»), con tre difetti. Corretti lo stesso
 >    giorno, su main e non rilasciati: musica e ambiente restano sotto la lettura del finale (anche di una morte) e si spengono al
 >    passaggio; i respiri del narratore non sono più tagliati a metà (nuovo taglio del banco, tutte le voci rifatte). La frase nel
->    cielo resta senza voce: Simone, «possiamo tranquillamente lasciar stare». **Resta**: Simone ascolta il nuovo finale D
->    (`video/sequenza-finale-D_vuoto.mp4`) e dice se va; poi, se vuole, il rilascio (diario «I finali con la musica sotto e i respiri
->    interi»).
+>    cielo resta senza voce: Simone, «possiamo tranquillamente lasciar stare». Simone ha ascoltato il nuovo finale D
+>    (`video/sequenza-finale-D_vuoto.mp4`): **«Sì ora è perfetto»** (3 dicembre 2026). Punto chiuso; resta il rilascio, quando lo dice
+>    lui (diario «I finali con la musica sotto e i respiri interi»).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
 > 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
