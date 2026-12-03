@@ -31,30 +31,32 @@ const VOCI_DEI_PERSONAGGI_EN = VOCI.map(([chi, voce, disegnata]) => `${chi} · $
 
 /** [che cosa, chi o che licenza]. collaudo/testo.py non le controlla: sono dell'app. */
 export const CREDITI: [string, string][] = [
-  ["Il Viaggiatore", "un gioco di Simone Pizzi (Pitz72), 2026"],
+  ["Il Viaggiatore", "un gioco di Simone Pizzi, 2026"],
   ["Storia, testi, musica dell'intro, grafica", "CC BY-SA 4.0"],
   ["Musiche delle zone", "The Runtimers · generate con Lyria 3.5 (Google) · fuori dalla licenza libera"],
   ["Il narratore e la voce di servizio", "Enzo, il narratore, e Kira, la voce di servizio · sintesi vocale Google Gemini 3.8 Flash TTS, in italiano e in inglese (CC BY-SA 4.0)"],
-  ["I personaggi", "voci ElevenLabs (Eleven v4) · elevenlabs.io · nove della Voice Library, dei loro autori, e cinque disegnate con il Voice Design · solo uso non commerciale, fuori dalla licenza libera"],
+  ["I personaggi", "voci ElevenLabs (Eleven v4) · elevenlabs.io · nove della Voice Library, dei loro autori, e cinque disegnate con il Voice Design · fuori dalla licenza libera"],
   ["Le voci dei personaggi", VOCI_DEI_PERSONAGGI],
+  ["Rumori e ambienti", "effetti sonori, l'aria dei luoghi e i rumori di oggetti e azioni · generati con ElevenLabs Sound Effects · elevenlabs.io · fuori dalla licenza libera"],
   ["Ritratti e oggetti", "illustrazioni generate con Nano Banana Pro 2.1 (Google) in Google Flow (CC BY-SA 4.0)"],
   ["Codice", "MIT"],
-  ["Motore", "FAVELLA 1 · MIT"],
+  ["Motore", "FAVELLA 1 · linguaggio di programmazione in italiano naturale, sviluppato da Simone Pizzi · open source (MIT) · github.com/Pitz72/FAVELLA1"],
   ["Componenti", "Pyodide (MPL-2.0) · Lark, React, Electron (MIT) · caratteri Inter, Lora, Sora, Source Code Pro, Covered By Your Grace, Atkinson Hyperlegible Next (SIL OFL 1.1)"],
   ["Marchi", "i loghi di Runtime Multimedia e di FAVELLA 1 sono dei rispettivi titolari"],
 ];
 
 /** Le stesse righe in inglese, nello stesso ordine. */
 export const CREDITI_EN: [string, string][] = [
-  ["Il Viaggiatore", "a game by Simone Pizzi (Pitz72), 2026"],
+  ["Il Viaggiatore", "a game by Simone Pizzi, 2026"],
   ["Story, text, intro music, graphics", "CC BY-SA 4.0"],
   ["Zone music", "The Runtimers · generated with Lyria 3.5 (Google) · outside the free licence"],
   ["The narrator and the service voice", "Enzo, the narrator, and Kira, the service voice · Google Gemini 3.8 Flash TTS speech synthesis, in Italian and English (CC BY-SA 4.0)"],
-  ["The characters", "ElevenLabs voices (Eleven v4) · elevenlabs.io · nine from the Voice Library, belonging to their authors, and five designed with Voice Design · non-commercial use only, outside the free licence"],
+  ["The characters", "ElevenLabs voices (Eleven v4) · elevenlabs.io · nine from the Voice Library, belonging to their authors, and five designed with Voice Design · outside the free licence"],
   ["The characters' voices", VOCI_DEI_PERSONAGGI_EN],
+  ["Sounds and ambience", "sound effects, the air of each place and the sounds of objects and actions · generated with ElevenLabs Sound Effects · elevenlabs.io · outside the free licence"],
   ["Portraits and objects", "illustrations generated with Nano Banana Pro 2.1 (Google) in Google Flow (CC BY-SA 4.0)"],
   ["Code", "MIT"],
-  ["Engine", "FAVELLA 1 · MIT"],
+  ["Engine", "FAVELLA 1 · a programming language in natural Italian, developed by Simone Pizzi · open source (MIT) · github.com/Pitz72/FAVELLA1"],
   ["Components", "Pyodide (MPL-2.0) · Lark, React, Electron (MIT) · typefaces Inter, Lora, Sora, Source Code Pro, Covered By Your Grace, Atkinson Hyperlegible Next (SIL OFL 1.1)"],
   ["Trademarks", "the Runtime Multimedia and FAVELLA 1 logos belong to their respective owners"],
 ];

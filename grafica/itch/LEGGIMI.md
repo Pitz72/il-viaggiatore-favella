@@ -13,8 +13,10 @@ parti doppiate di `app/public/voce/`). Lo zip `Il-Viaggiatore-web.zip` del workf
 se un giorno lo si vuole anche lì: chiedere a itch.io di alzare il limite (dal loro supporto), o riunire le voci in pochi
 archivi (lavoro sul gioco, nuova versione).
 
-**Perché nessun pagamento:** le voci dei personaggi (ElevenLabs) sono «solo uso non commerciale»; donazioni o prezzo
-potrebbero contare come uso commerciale (non è una consulenza legale; vedi `sviluppo/PROSSIMI-PASSI.md`).
+**Perché nessun pagamento:** le battute italiane di Imma, Rosaria, Tore e Vito sono state fatte con ElevenLabs sul piano gratuito,
+«solo uso non commerciale»; donazioni o prezzo potrebbero contare come uso commerciale. Il resto dei suoni e delle voci ElevenLabs è
+fatto con l'abbonamento di Simone, che permette l'uso commerciale (3 dicembre 2026; non è una consulenza legale). Per chiedere un
+prezzo o le donazioni bisognerebbe rifare quelle battute con l'abbonamento (`sviluppo/PROSSIMI-PASSI.md`).
 
 ## I file di questa cartella
 

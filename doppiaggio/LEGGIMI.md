@@ -123,8 +123,8 @@ niente compressione), codifica in **Opus mono a 32 kbit/s** e scrive `app/public
 parte che dopo la codifica supera −0,5 dBFS si ricodifica un poco più piano. Lo stesso ingresso dà gli stessi
 byte: rifarlo non sporca git. I blocchi dei quattordici personaggi, fatti con ElevenLabs (Imma, Rosaria, Tore e Vito sul piano gratuito, gli altri in parte con un abbonamento),
 vanno in `voce/elevenlabs/`, con un indice loro che dice la licenza: sono distribuiti col gioco ma esclusi
-dalla licenza CC BY-SA, solo per uso non commerciale (scelta di Simone, che ne accetta il rischio:
-`LICENSE-CONTENUTI.md`, piano 08, decisione 6). Se un giorno si rifanno su un piano a pagamento o con Gemini,
+dalla licenza CC BY-SA (scelta di Simone, che ne accetta il rischio: `LICENSE-CONTENUTI.md`, piano 08, decisione 6). Quelle fatte con
+l'abbonamento si possono usare anche a fini commerciali; quelle del piano gratuito (le italiane di Imma, Rosaria, Tore e Vito) no. Se un giorno si rifanno su un piano a pagamento o con Gemini,
 basta toglierli da `A_PARTE` in `strumenti/doppiaggio-banco.py` e rifare il banco. Lo stesso vale per i loro blocchi inglesi
 (`doppiaggio/en/`, voce inglese dei quattordici personaggi): `app/public/voce/en/elevenlabs/`, con un indice e una licenza loro.
 Il collaudo è `collaudo/doppiaggio.py`.

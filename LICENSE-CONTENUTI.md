@@ -55,29 +55,30 @@ il tema dell'intro). La copertina dell'album è la tavola dipinta del guado di A
 
 Le voci dei **quattordici personaggi**, in italiano e in inglese
 (`app/public/voce/elevenlabs/` e `app/public/voce/en/elevenlabs/`), sono state generate con
-ElevenLabs (elevenlabs.io), in parte sul piano gratuito, che non concede l'uso commerciale, e in parte con un abbonamento a pagamento (vedi sotto). **Non** sono
-coperte da questa licenza: si possono ridistribuire solo come parte di questo gioco e **solo per
-uso non commerciale**, citando elevenlabs.io. Un'opera derivata o un uso commerciale deve toglierle
-o sostituirle (il gioco funziona anche senza: quelle battute restano scritte). Le voci della
-libreria di ElevenLabs (Victoria, Valeria, Criss, Luigi, Elettra, Nonno Ben, Pierpaolo, Vittorio, Corrado Noventa; Nunzio, Saverio, Rocco, Pasquale e Concetta sono voci disegnate dall'autore con il Voice Design di ElevenLabs) sono dei loro titolari.
+ElevenLabs (elevenlabs.io). **Non** sono coperte da questa licenza: si possono ridistribuire solo come parte
+di questo gioco, citando elevenlabs.io. Un'opera derivata deve toglierle o sostituirle (il gioco funziona
+anche senza: quelle battute restano scritte). Le voci della libreria di ElevenLabs (Victoria, Valeria, Criss,
+Luigi, Elettra, Nonno Ben, Pierpaolo, Vittorio, Corrado Noventa; Nunzio, Saverio, Rocco, Pasquale e Concetta
+sono voci disegnate dall'autore con il Voice Design di ElevenLabs) sono dei loro titolari.
 
-Dal 1° novembre 2026 l'autore ha un abbonamento a pagamento a ElevenLabs: le voci generate dopo l'acquisto (le inglesi e le italiane rifatte) potrebbero
-avere diritti più ampi di quelle del piano gratuito. Finché non si verifica nei termini di ElevenLabs, restano tutte nella
-stessa cartella e con la stessa esclusione (scelta prudente: non è una consulenza legale).
+Dal 1° novembre 2026 l'autore ha un abbonamento a pagamento a ElevenLabs, e i termini di ElevenLabs permettono
+a chi paga di usare il servizio anche a fini commerciali. Le voci fatte con l'abbonamento (le italiane rifatte il
+1° novembre e quasi tutte le inglesi) valgono quindi anche per un uso commerciale del gioco. Non quelle fatte prima,
+sul piano gratuito, che lo concede solo per uso non commerciale: di sicuro le battute italiane di Imma, Rosaria,
+Tore e Vito (ottobre 2026), forse alcune inglesi del 31 ottobre e della mattina del 1° novembre. Un uso
+commerciale del gioco deve rifarle con l'abbonamento, toglierle o sostituirle. (Non è una consulenza legale.)
 
-## Cosa NON copre: gli effetti sonori di ElevenLabs
+## Cosa NON copre: gli effetti sonori, gli ambienti e i rumori di ElevenLabs
 
 Gli **effetti sonori registrati** (`app/public/effetti/`: la carta, i passi, i tasti, il timbro, i soffi, il televisore e il
-libro dei loghi, la mappa) sono stati generati il 25 novembre 2026 con ElevenLabs Sound Effects (elevenlabs.io), con
-l'abbonamento dell'autore. Valgono come le voci qui sopra: **non** sono coperti da questa licenza, si possono ridistribuire solo
-come parte di questo gioco e **solo per uso non commerciale**, finché i diritti dell'abbonamento non sono verificati. Un'opera
-derivata o un uso commerciale deve toglierli o sostituirli: il gioco funziona anche senza, e suona allora i suoni sintetici che
-avevano preso il posto.
-
-Lo stesso vale per gli **ambienti** (`app/public/ambienti/`: l'aria delle sette zone e i dieci accenti dei luoghi), generati il
-2 dicembre 2026 con ElevenLabs Sound Effects e l'abbonamento dell'autore: esclusi da questa licenza, solo uso non commerciale. Senza
-di loro il gioco va avanti senza ambienti. E così i **rumori** di oggetti e azioni (`app/public/rumori/`: gli oggetti presi e posati, i
-sorsi, l'acqua, i colpi, lo sparo), generati lo stesso giorno: senza, il gioco va avanti in silenzio.
+libro dei loghi, la mappa, l'alba del menu d'avvio), generati il 25 novembre e il 1° dicembre 2026; gli **ambienti**
+(`app/public/ambienti/`: l'aria delle sette zone e i dieci accenti dei luoghi) e i **rumori** di oggetti e azioni
+(`app/public/rumori/`: gli oggetti presi e posati, i sorsi, l'acqua, i colpi, lo sparo), generati il 2 dicembre 2026.
+Sono fatti tutti con ElevenLabs Sound Effects (elevenlabs.io) e l'abbonamento a pagamento dell'autore, che ne permette
+l'uso commerciale. **Non** sono coperti da questa licenza: i termini di ElevenLabs non permettono di distribuirli come
+file audio a sé, e si ridistribuiscono solo come parte di questo gioco. Un'opera derivata deve toglierli o sostituirli: il
+gioco funziona anche senza (senza effetti suona i suoni sintetici che avevano preso il posto, senza ambienti e rumori
+va avanti in silenzio).
 
 ## In breve
 

@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-03 | sessione | 1.45.0 | [I titoli di coda aggiornati e la licenza di ElevenLabs](diario/2026-12-03-i-titoli-di-coda-aggiornati-e-la-licenza-di-elevenlabs.md) — (Una frase: che cosa è successo e perché conta.) |
 | 2026-12-03 | sessione | 1.45.0 | [La colonna sonora ha una schermata sua](diario/2026-12-03-la-colonna-sonora-ha-una-schermata-sua.md) — «La colonna sonora ufficiale», in Extra, non scarica più l'album a occhi chiusi: apre una schermata con la copertina del disco, gli |
 | 2026-12-03 | sessione | 1.45.0 | [I finali con la musica sotto e i respiri interi](diario/2026-12-03-i-finali-con-la-musica-sotto-e-i-respiri-interi.md) — Corretti due dei tre difetti che Simone ha sentito nei video dei finali: musica e ambiente non tacciono più durante la lettura |
 | 2026-12-03 | sessione | 1.45.0 | [La sequenza finale mostrata a Simone](diario/2026-12-03-la-sequenza-finale-mostrata-a-simone.md) — Registrati nel gioco vero i sei finali della storia, con la sequenza finale (intera per il finale A), per farla vedere a Simone; |

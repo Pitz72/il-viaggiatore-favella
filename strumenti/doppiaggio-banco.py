@@ -18,8 +18,9 @@ manifest (una generazione: una voce, un tono di fondo, un livello):
 
 I blocchi di A_PARTE (Imma, Rosaria, Tore e Vito, fatti con ElevenLabs sul piano gratuito) vanno in
 app/public/voce/elevenlabs/, con un indice loro: sono distribuiti col gioco ma ESCLUSI dalla licenza
-CC BY-SA (solo uso non commerciale, «elevenlabs.io»: LICENSE-CONTENUTI.md). Scelta di Simone del
-20/10/2026, sera, accettando il rischio (piano 08, decisione 6). L'indice principale nomina le cartelle
+CC BY-SA («elevenlabs.io»: LICENSE-CONTENUTI.md). Scelta di Simone del 20/10/2026, sera, accettando il
+rischio (piano 08, decisione 6); dal 3/12/2026 la licenza dice che le voci fatte con l'abbonamento si possono usare anche
+a fini commerciali, quelle del piano gratuito no. L'indice principale nomina le cartelle
 a parte («cartelle»), così l'app e i collaudi sanno dove cercare. In inglese (--lingua en) è lo stesso: i
 quattro personaggi inglesi (chiave «personaggi» del manifest inglese) vanno in app/public/voce/en/elevenlabs/,
 con l'indice e la licenza loro, e l'indice inglese li nomina.
@@ -76,14 +77,18 @@ BITRATE = "32k"
 ESTENSIONE = ".opus"
 # in italiano: i quattro del 20/10/2026, e dal 1/11/2026 tutti gli altri, rifatti con ElevenLabs al posto di Gemini: tutti e quattordici i personaggi
 A_PARTE = ("imma", "rosaria", "tore", "vito", "nunzio", "saverio", "iole", "rocco", "peppe", "ciro", "pasquale", "onofrio", "cosimo", "concetta")
-LICENZA_A_PARTE = ("Voci generate con ElevenLabs (elevenlabs.io), in parte sul piano gratuito e in parte con un abbonamento: "
-                   "escluse dalla licenza CC BY-SA del gioco, solo uso non commerciale, finché i diritti dell'abbonamento non "
-                   "sono verificati; chi fa un'opera derivata o un uso commerciale le toglie o le sostituisce (LICENSE-CONTENUTI.md).")
-# In inglese i personaggi di ElevenLabs sono sette e non tutti dal piano gratuito (dal 1/11/2026 Simone ha un abbonamento): finché i
-# diritti dell'abbonamento non sono verificati nei termini di ElevenLabs, tutti nella stessa cartella e con la stessa esclusione.
-LICENZA_A_PARTE_EN = ("Voci generate con ElevenLabs (elevenlabs.io), in parte sul piano gratuito e in parte con un abbonamento: "
-                      "escluse dalla licenza CC BY-SA del gioco, solo uso non commerciale, finché i diritti dell'abbonamento non "
-                      "sono verificati; chi fa un'opera derivata o un uso commerciale le toglie o le sostituisce (LICENSE-CONTENUTI.md).")
+LICENZA_A_PARTE = ("Voci generate con ElevenLabs (elevenlabs.io): escluse dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come "
+                   "parte del gioco. Le battute di Imma, Rosaria, Tore e Vito sono state fatte sul piano gratuito, che concede solo l'uso "
+                   "non commerciale; le altre con l'abbonamento a pagamento dell'autore, che permette l'uso commerciale. Chi fa un'opera "
+                   "derivata le toglie o le sostituisce (LICENSE-CONTENUTI.md).")
+# In inglese non si sa quali generazioni del 31/10 e della mattina del 1/11/2026 vengano prima dell'abbonamento di Simone (1/11/2026):
+# tutte nella stessa cartella e con la stessa esclusione dalla licenza libera. I termini di ElevenLabs (letti il 3/12/2026, versione
+# fuori dall'UE): chi paga può usare il servizio a fini commerciali, chi non paga solo per uso non commerciale.
+LICENZA_A_PARTE_EN = ("Voci generate con ElevenLabs (elevenlabs.io): escluse dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come "
+                      "parte del gioco. Le prime (31 ottobre e mattina del 1° novembre 2026) potrebbero essere state fatte prima "
+                      "dell'abbonamento a pagamento dell'autore, sul piano gratuito, che concede solo l'uso non commerciale; le altre con "
+                      "l'abbonamento, che permette l'uso commerciale. Chi fa un'opera derivata le toglie o le sostituisce "
+                      "(LICENSE-CONTENUTI.md).")
 
 
 def leggi_wav(percorso):

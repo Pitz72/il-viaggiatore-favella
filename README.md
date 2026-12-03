@@ -349,8 +349,11 @@ Il rilascio ([`rilascio.yml`](.github/workflows/rilascio.yml), solo a mano) rif�
   The Runtimers, generate con Lyria 3.5 di Google, **escluse dalla licenza libera**; per il loro uso valgono i termini di
   Google per i contenuti generati con Lyria. Si ridistribuiscono come parte del gioco.
 - **Le voci dei personaggi**, tutti e quattordici, in italiano (`app/public/voce/elevenlabs/`) e in inglese (`app/public/voce/en/elevenlabs/`): fatte con [ElevenLabs](https://elevenlabs.io),
-  in parte sul piano gratuito e in parte con un abbonamento, **escluse dalla licenza libera** e **solo per uso non commerciale**; chi fa un'opera derivata o un
-  uso commerciale del gioco deve toglierle o sostituirle.
+  quasi tutte con l'abbonamento a pagamento dell'autore, che ne permette l'uso commerciale, ed **escluse dalla licenza libera**: si ridistribuiscono
+  solo come parte del gioco, e chi fa un'opera derivata deve toglierle o sostituirle. Le battute italiane di Imma, Rosaria, Tore e Vito, fatte sul piano gratuito,
+  restano solo per uso non commerciale (`LICENSE-CONTENUTI.md`).
+- **Gli effetti sonori, gli ambienti e i rumori** (`app/public/effetti/`, `ambienti/`, `rumori/`): generati con ElevenLabs Sound Effects con
+  l'abbonamento dell'autore, anche a fini commerciali, **esclusi dalla licenza libera** come le voci.
 - **I marchi** di Runtime Multimedia e di FAVELLA 1 (i loghi d'apertura, le immagini promozionali) restano dei
   rispettivi titolari.
 
@@ -362,7 +365,7 @@ Il doppiaggio è fatto con la sintesi vocale, a partire dai testi del gioco:
 |---|---|---|
 | il narratore (anche le scelte del giocatore e il trailer) | Google Gemini 3.8 Flash TTS | Enzo |
 | la voce di servizio (suggerimenti, numeri delle scorte) | Google Gemini 3.8 Flash TTS | Kira |
-| I quattordici personaggi, in italiano e in inglese | ElevenLabs Eleven v4 · elevenlabs.io | voci di libreria o disegnate (Victoria, Valeria, Criss, Luigi, Pierpaolo, Corrado Noventa e altre): generate in parte sul piano gratuito e in parte con un abbonamento, distribuite **fuori dalla licenza libera, solo per uso non commerciale** (scelta dell'autore, che ne accetta il rischio) |
+| I quattordici personaggi, in italiano e in inglese | ElevenLabs Eleven v4 · elevenlabs.io | voci di libreria o disegnate (Victoria, Valeria, Criss, Luigi, Pierpaolo, Corrado Noventa e altre): generate quasi tutte con l'abbonamento a pagamento dell'autore (le italiane di Imma, Rosaria, Tore e Vito sul piano gratuito, solo per uso non commerciale), distribuite **fuori dalla licenza libera** |
 
 Google non rivendica la proprietà dell'audio generato, che però non è esclusivo; ogni clip porta la filigrana SynthID,
 che non si sente. Le stesse indicazioni sono nel gioco, nei titoli di coda (anche da Extra → Titoli di coda).

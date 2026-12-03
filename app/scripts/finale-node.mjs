@@ -74,9 +74,9 @@ prova("presenza: zero fuori, uno dentro, rampe", () => {
 
 // ── i crediti ────────────────────────────────────────────────────────
 const VOCI_DEL_CARTELLO = ["Il Viaggiatore", "Storia, testi, musica dell'intro, grafica", "Musiche delle zone",
-  "Il narratore e la voce di servizio", "I personaggi", "Le voci dei personaggi", "Ritratti e oggetti", "Codice", "Motore",
+  "Il narratore e la voce di servizio", "I personaggi", "Le voci dei personaggi", "Rumori e ambienti", "Ritratti e oggetti", "Codice", "Motore",
   "Componenti", "Marchi"];
-prova("le righe del vecchio cartello d'avvio (più i ritratti, dalla 1.38, e le voci una per una, dal doppiaggio completo), tutte e nell'ordine", () => {
+prova("le righe del vecchio cartello d'avvio (più i ritratti, dalla 1.38, le voci una per una, dal doppiaggio completo, e i suoni, dalla 1.46), tutte e nell'ordine", () => {
   assert.deepEqual(C.CREDITI.map(([che]) => che), VOCI_DEL_CARTELLO);
 });
 prova("l'attribuzione delle voci ElevenLabs c'è", () => {

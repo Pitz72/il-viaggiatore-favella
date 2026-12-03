@@ -41,8 +41,12 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    riascoltare due versi del testo trascritto («di calce e persiane», «ti ha custodito»). Diario «La colonna sonora ha una schermata sua».
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
-> 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
->    commerciale»): la decide lui, leggendo i termini. Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
+> 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone: **decisa il 3 dicembre 2026** («io ho
+>    l'abbonamento»). I termini di ElevenLabs (letti nella versione fuori dall'UE; per l'Italia vale quella UE, non letta) permettono a
+>    chi paga l'uso commerciale: suoni e voci fatti con l'abbonamento restano fuori dalla licenza libera ma senza «solo uso non
+>    commerciale», che resta alle battute del piano gratuito (le italiane di Imma, Rosaria, Tore e Vito, forse qualche inglese del
+>    31 ottobre – 1° novembre). Se un giorno il gioco chiede soldi (prezzo o donazioni su itch.io), quelle battute si rifanno con
+>    l'abbonamento. Titoli di coda corretti lo stesso giorno (diario «I titoli di coda aggiornati e la licenza di ElevenLabs»). Il piano costa 22 dollari al mese; il 25 novembre 2026 c'erano 116.031
 >    crediti, e per gli effetti se ne sono spesi circa 4.135 (555 il 25 novembre, 360 il 1° dicembre, il 2 dicembre 1.900 per gli ambienti e 1.320 per i rumori di oggetti e azioni). I crediti si guardano sul sito.
 > 5. **La pagina su itch.io**, in pausa dal 1° novembre: si riprende dalla domanda rimasta aperta (più sotto).
 > 6. **Una seconda copia fuori dal computer** per i master fuori da git, ora anche i 280 MP3 degli effetti, degli ambienti e dei rumori (M18, una sola copia).
@@ -74,7 +78,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 - **La pagina del gioco su itch.io: in corso, in pausa** (Simone, 1° novembre 2026, sera: «mettimi in pausa questa sessione. Ci
   ritorniamo presto da questa domanda. La linea va troppo male»). **Deciso** (a questionario): su itch.io i quattro pacchetti da
   scaricare e, nella descrizione, il collegamento al gioco nel browser su GitHub Pages (lo zip HTML5 ha 1.839 file, itch.io ne
-  accetta 1.000); nessun pagamento (le voci ElevenLabs sono «solo uso non commerciale»); pagina in italiano e inglese; resta in
+  accetta 1.000); nessun pagamento (le battute del piano gratuito di ElevenLabs sono «solo uso non commerciale»: punto 4); pagina in italiano e inglese; resta in
   bozza e la pubblica Simone. **Pronti** in [`grafica/itch/`](../grafica/itch/LEGGIMI.md): copertina, banner, descrizione da
   incollare e la scheda con tutti i campi. **Si riprende dalla domanda rimasta senza risposta**: i pacchetti li scarica Claude in
   `C:\Users\Utente\Downloads\Il-Viaggiatore-itch` (circa 760 MB) o Simone; quali schermate (inglesi, italiane, tutte e otto); la

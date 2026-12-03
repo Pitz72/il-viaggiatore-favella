@@ -16,9 +16,10 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 M = os.path.join(RADICE, "effetti", "master")
 USCITA = os.path.join(RADICE, "app", "public", "effetti")
 PROVA = sys.argv[sys.argv.index("--prova") + 1] if "--prova" in sys.argv else tempfile.mkdtemp(prefix="effetti-")
-LICENZA = ("Effetti sonori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento dell'autore: esclusi dalla licenza "
-           "CC BY-SA del gioco, solo uso non commerciale, finché i diritti dell'abbonamento non sono verificati; chi fa un'opera derivata o "
-           "un uso commerciale li toglie (il gioco suona allora i suoni sintetici) o li sostituisce (LICENSE-CONTENUTI.md).")
+LICENZA = ("Effetti sonori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento a pagamento dell'autore, che ne "
+           "permette l'uso commerciale: esclusi dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come parte del gioco e "
+           "non come file audio a sé; chi fa un'opera derivata li toglie (il gioco suona allora i suoni sintetici) o li "
+           "sostituisce (LICENSE-CONTENUTI.md).")
 SR = 48000
 PICCO = 10**(-1.5/20)            # ogni effetto al picco di -1,5 dBFS: il livello lo decide il codice
 os.makedirs(USCITA, exist_ok=True); os.makedirs(PROVA, exist_ok=True)

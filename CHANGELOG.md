@@ -20,6 +20,12 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 - La canzone dei titoli di coda, nell'album, è a 48 kHz come gli altri brani (dall'originale, a 192 kbit/s, senza perdere qualità).
 - **Il finale non resta più in silenzio**: la musica della zona e l'ambiente restano sotto la voce che legge il finale (anche quello
   di una morte) e si spengono in dissolvenza quando si va avanti; la sequenza finale arriva senza il buco di silenzio di prima.
+- **I titoli di coda**: una riga nuova per rumori e ambienti (ElevenLabs Sound Effects); FAVELLA 1 è detto per quel che è, un
+  linguaggio di programmazione in italiano naturale di Simone Pizzi, open source, col suo indirizzo su GitHub; via «(Pitz72)» dal nome
+  dell'autore e «solo uso non commerciale» dalle voci dei personaggi.
+- **La licenza dei suoni e delle voci ElevenLabs** (`LICENSE-CONTENUTI.md`): fatti con l'abbonamento a pagamento dell'autore, si
+  possono usare anche a fini commerciali; restano fuori dalla licenza libera e si ridistribuiscono solo col gioco. Restano «solo uso
+  non commerciale» le battute fatte sul piano gratuito (le italiane di Imma, Rosaria, Tore e Vito).
 
 ### Corretto
 - **I respiri del narratore** non sono più tagliati a metà: ogni battuta comincia dove comincia davvero il fiato e finisce dove la

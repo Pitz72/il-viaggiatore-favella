@@ -7,7 +7,7 @@
   "colpo": -25.0,
   "sparo": -21.0
  },
- "licenza": "Rumori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento dell'autore: esclusi dalla licenza CC BY-SA del gioco, solo uso non commerciale, finché i diritti dell'abbonamento non sono verificati; chi fa un'opera derivata o un uso commerciale li toglie (il gioco va avanti senza rumori) o li sostituisce (LICENSE-CONTENUTI.md).",
+ "licenza": "Rumori generati con ElevenLabs Sound Effects (elevenlabs.io) con l'abbonamento a pagamento dell'autore, che ne permette l'uso commerciale: esclusi dalla licenza CC BY-SA del gioco, si ridistribuiscono solo come parte del gioco e non come file audio a sé; chi fa un'opera derivata li toglie (il gioco va avanti senza rumori) o li sostituisce (LICENSE-CONTENUTI.md).",
  "rumori": {
   "mappa": {
    "file": "mappa.opus",
