@@ -1,8 +1,8 @@
 # Prossimi passi
 
 > **Lo stato vivo del progetto.** *Il Viaggiatore* è concluso come storia (definitiva dalla 1.12.0) e il lavoro riprende solo
-> su richiesta di Simone. Ultima versione rilasciata: **1.45.0**, 2 dicembre 2026 (gli ambienti in partita, i rumori di oggetti e
-> azioni, il mix «voce 100, musica 50, ambiente 30»). Questo file tiene il conto di che cosa è aperto, di
+> su richiesta di Simone. Ultima versione rilasciata: **1.46.0**, 3 dicembre 2026 (i finali con la musica sotto, i respiri interi, la
+> schermata della colonna sonora, i titoli di coda e le licenze aggiornati). Questo file tiene il conto di che cosa è aperto, di
 > che cosa si è chiuso e di che cosa, di proposito, non si fa; **si aggiorna a ogni sessione** (vedi [`CLAUDE.md`](../CLAUDE.md)).
 > (Com'era prima, fermo alla 1.7.0: nella storia di git.)
 
@@ -10,8 +10,9 @@
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 
-> **Rilasciata la 1.45.0 il 2 dicembre 2026**, su richiesta di Simone, dopo l'approvazione di ambienti e rumori («per ora è tutto
-> ok»; eventuali aggiustamenti dopo pareri esterni). Il lavoro riprende quando lo dice lui.
+> **Rilasciata la 1.46.0 il 3 dicembre 2026**, su richiesta di Simone (commit `13ac9c6`, workflow «Rilascio» run `47135626010`, tag
+> `v1.46.0` con sette file, la pagina su GitHub Pages alla 1.46.0). Per Simone il progetto è da chiudere: restano il trailer da rifare
+> e la distribuzione (punti 3 e 5). La 1.45.0 era del 2 dicembre.
 >
 > **Il programma per la prossima volta**, nell'ordine in cui se n'è parlato (i dettagli sono più sotto):
 >
@@ -29,12 +30,12 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
    Simone. **Approvati** la stessa sera («per ora è tutto ok») e rilasciati nella 1.45.0. Eventuali ritocchi, dopo pareri esterni:
    `RITOCCHI` e `PRESE` in `strumenti/rumori.py`.
 > 2. **La sequenza finale: approvata da Simone il 3 dicembre 2026** («i finali sono tutti ok»), con tre difetti. Corretti lo stesso
->    giorno, su main e non rilasciati: musica e ambiente restano sotto la lettura del finale (anche di una morte) e si spengono al
+>    giorno e rilasciati nella 1.46.0: musica e ambiente restano sotto la lettura del finale (anche di una morte) e si spengono al
 >    passaggio; i respiri del narratore non sono più tagliati a metà (nuovo taglio del banco, tutte le voci rifatte). La frase nel
 >    cielo resta senza voce: Simone, «possiamo tranquillamente lasciar stare». Simone ha ascoltato il nuovo finale D
->    (`video/sequenza-finale-D_vuoto.mp4`): **«Sì ora è perfetto»** (3 dicembre 2026). Punto chiuso; resta il rilascio, quando lo dice
->    lui (diario «I finali con la musica sotto e i respiri interi»).
-> 2b. **La schermata della colonna sonora** (Simone, 3 dicembre 2026): fatta lo stesso giorno, su main e non rilasciata. Copertina
+>    (`video/sequenza-finale-D_vuoto.mp4`): **«Sì ora è perfetto»** (3 dicembre 2026). Punto chiuso, rilasciato nella 1.46.0
+>    (diario «I finali con la musica sotto e i respiri interi»).
+> 2b. **La schermata della colonna sonora** (Simone, 3 dicembre 2026): fatta lo stesso giorno, rilasciata nella 1.46.0. Copertina
 >    nuova con la grafica pittorica, gli otto brani da ascoltare, il testo della canzone (in inglese la traduzione), l'ottavo brano a
 >    48 kHz, il README in inglese. **Approvate da Simone** copertina e schermata, con le scelte
 >    della copertina (il verso della canzone, «THE RUNTIMERS» al posto dei marchi): «Vanno bene» (3 dicembre 2026). I due versi del testo
@@ -52,7 +53,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 > 6. **La seconda copia dei master: fatta il 3 dicembre 2026** su `F:\Backup\Il Viaggiatore - fuori da GitHub - 2026-12-03\`
 >    (3.186 file, SHA-256 uguali; registro). `F:` è nello stesso computer: una copia fuori dal computer non c'è ancora.
 >
-> Non provati: il pacchetto 1.45.0 scaricato e l'aggiornamento automatico da una 1.44.0 installata.
+> Non provati: il pacchetto 1.46.0 scaricato e l'aggiornamento automatico da una versione installata.
 
 - **I suoni d'ambiente** — **fatti e rilasciati nella 1.45.0** (2 dicembre 2026, `pre-produzione/13-ambienti.md`); restano qui
   le note di partenza del 25 novembre, superate. (Il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una

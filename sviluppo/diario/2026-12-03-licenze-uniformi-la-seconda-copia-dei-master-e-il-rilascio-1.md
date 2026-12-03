@@ -69,7 +69,13 @@ Dopo i titoli di coda, ho fatto a Simone il punto della situazione. Ha risposto:
   Python (provato su MP3 a 48 e a 44,1 kHz, e lanciando il collaudo senza ffmpeg nel percorso). Me ne sono accorto prima di
   rilasciare, guardando le ultime esecuzioni.
 
+- **Il rilascio**: dopo la CI verde su `13ac9c6`, workflow «Rilascio» lanciato con `gh workflow run rilascio.yml` (run
+  `47135626010`, riuscito). Release `v1.46.0` pubblicata, non bozza, con sette file (installatore e portatile Windows, AppImage e
+  .deb Linux, blockmap, `latest.yml` e `latest-linux.yml`); la pagina su GitHub Pages dice 1.46.0. Tag, `main` locale e
+  `origin/main` sullo stesso commit.
+
 ## Questioni aperte
 - Rifare il trailer e le schermate dei materiali.
 - La pagina su itch.io e la scheda su IFDB, con Simone, passo per passo.
 - Una copia fuori dal computer: `F:` è nello stesso PC.
+- Non provati: il pacchetto 1.46.0 scaricato e l'aggiornamento automatico da una versione installata.
