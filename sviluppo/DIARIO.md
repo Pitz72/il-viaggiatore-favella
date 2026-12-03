@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-03 | sessione | 1.46.0 | [Distribuzione chiusa: README, Pagine, favella.eu e il computer pulito](diario/2026-12-03-distribuzione-chiusa-readme-pagine-favella-eu-e-il-computer-.md) — README, pagina di presentazione e sito di FAVELLA 1 (con una notizia in evidenza) puntano ora a itch.io e a IFDB; il gioco è stato tolto dal computer di Simone, che lo vuole reinstallare da zero per farlo giocare a sua moglie. |
 | 2026-12-03 | sessione | 1.46.0 | [La scheda su IFDB pubblicata](diario/2026-12-03-la-scheda-su-ifdb-pubblicata.md) — Il gioco ha la sua scheda su IFDB, il catalogo delle avventure testuali, con FAVELLA 1 come sistema di sviluppo: https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v. |
 | 2026-12-03 | sessione | 1.46.0 | [La pagina su itch.io fatta, in bozza](diario/2026-12-03-la-pagina-su-itch-io-fatta-in-bozza.md) — La pagina del gioco su itch.io esiste, in bozza, coi quattro pacchetti della 1.46.0; la pubblica Simone, poi viene IFDB. |
 | 2026-12-03 | sessione | 1.46.0 | [Il trailer e le schermate rifatti per la distribuzione](diario/2026-12-03-il-trailer-e-le-schermate-rifatti-per-la-distribuzione.md) — I video del trailer erano del 20 ottobre e le schermate della pagina del 1° novembre, tutti di prima della veste pittorica. Ora ci |

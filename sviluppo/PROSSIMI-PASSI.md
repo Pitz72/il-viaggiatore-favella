@@ -54,11 +54,12 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    «li facciamo prestissimo ma mi dovrai super guidare passo passo». **La pagina su itch.io è fatta e pubblicata** (3 dicembre 2026, https://pitz72.itch.io/il-viaggiatore):
 >    descrizione, trailer, quattro schermate, tema, metadati e i quattro pacchetti della 1.46.0 (come è fatta: `grafica/itch/LEGGIMI.md`;
 >    diario «La pagina su itch.io fatta, in bozza»). Pubblicata da Simone. A ogni nuova versione i pacchetti su itch.io vanno
->    sostituiti a mano. **Anche la scheda su IFDB è pubblicata** (3 dicembre 2026, https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v; `grafica/ifdb/LEGGIMI.md`, diario «La scheda su IFDB pubblicata»): la distribuzione è fatta. Il progetto, per Simone, è da chiudere: «abbiamo fatto anche troppo».
+>    sostituiti a mano. **Anche la scheda su IFDB è pubblicata** (3 dicembre 2026, https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v; `grafica/ifdb/LEGGIMI.md`, diario «La scheda su IFDB pubblicata»): la distribuzione è fatta. README, pagina di presentazione e sito favella.eu (con una notizia in evidenza) puntano a itch.io e a IFDB (diario «Distribuzione chiusa: README, Pagine, favella.eu e il computer pulito»). Il progetto, per Simone, è da chiudere: «abbiamo fatto anche troppo».
 > 6. **La seconda copia dei master: fatta il 3 dicembre 2026** su `F:\Backup\Il Viaggiatore - fuori da GitHub - 2026-12-03\`
 >    (3.186 file, SHA-256 uguali; registro). `F:` è nello stesso computer: una copia fuori dal computer non c'è ancora.
 >
-> Non provati: il pacchetto 1.46.0 scaricato e l'aggiornamento automatico da una versione installata.
+> Non provati: il pacchetto 1.46.0 scaricato e l'aggiornamento automatico da una versione installata. Il 3 dicembre 2026 il gioco è
+> stato tolto del tutto dal computer di Simone, che lo reinstalla da zero per farlo giocare a sua moglie: sarà la prima prova vera.
 
 - **I suoni d'ambiente** — **fatti e rilasciati nella 1.45.0** (2 dicembre 2026, `pre-produzione/13-ambienti.md`); restano qui
   le note di partenza del 25 novembre, superate. (Il primo, quello del menu, è fatto il 1° dicembre 2026; Simone, 25 novembre 2026, sera: «in linea di principio ci siamo ma in una

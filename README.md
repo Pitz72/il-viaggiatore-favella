@@ -12,6 +12,8 @@
   <a href="https://github.com/Pitz72/il-viaggiatore-favella/releases/latest"><b>⬇ SCARICA IL GIOCO PER WINDOWS E LINUX</b></a>
   &nbsp;·&nbsp; <a href="https://pitz72.github.io/il-viaggiatore-favella/gioca/"><b>▶ GIOCA NEL BROWSER</b></a>
   <br>in italiano e, dalla 1.40, in inglese · la pagina del gioco: <a href="https://pitz72.github.io/il-viaggiatore-favella/">pitz72.github.io/il-viaggiatore-favella</a>
+  <br>anche su <a href="https://pitz72.itch.io/il-viaggiatore"><b>itch.io</b></a> · la scheda su <a href="https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v"><b>IFDB</b></a>
+  · i trailer su YouTube: <a href="https://www.youtube.com/watch?v=gP0bcxNUTSs">italiano</a>, <a href="https://www.youtube.com/watch?v=tb6fwlK9e4g">inglese</a>
 </p>
 
 <p align="center">
@@ -60,6 +62,9 @@ titoli di coda e la sua canzone. **Si gioca anche nel browser**, senza installar
 [`gioca/`](https://pitz72.github.io/il-viaggiatore-favella/gioca/), il gioco stesso, sempre all'ultima release (il workflow
 «Rilascio» rifà le Pagine a ogni versione; i salvataggi restano nel browser). Dalla 1.40.0 alla 1.41.1 la copia nel browser era
 ferma alla 1.23.0 e non si offriva più; dal 1° novembre 2026 è tornata, aggiornata.
+
+Gli stessi pacchetti stanno anche sulla [pagina su itch.io](https://pitz72.itch.io/il-viaggiatore), e il gioco ha la sua
+[scheda su IFDB](https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v), il catalogo delle avventure testuali (dal 3 dicembre 2026).
 
 Dalla pagina [Releases](https://github.com/Pitz72/il-viaggiatore-favella/releases):
 
