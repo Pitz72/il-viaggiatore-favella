@@ -18,6 +18,11 @@
 //      python strumenti/percorso-ascolto.py --rumori <scena> <scena.json>
 //      desktop\node_modules\.bin\electron strumenti\registra-partita.cjs <scena.json>
 //  e i video sono video/rumori-<scena>-<frammento>.mp4.
+//  Per la sequenza finale (3 dicembre 2026), la partita di un finale con gli ultimi passi e la sequenza (per N secondi, o
+//  fino al menu d'avvio):
+//      python strumenti/percorso-ascolto.py --finale <percorso> [N] <finale.json>
+//      desktop\node_modules\.bin\electron strumenti\registra-partita.cjs <finale.json>
+//  e il video è video/sequenza-finale-<percorso>.mp4.
 // ====================================================================
 const { app, BrowserWindow, session } = require("electron");
 const { spawnSync } = require("node:child_process");
@@ -167,6 +172,15 @@ app.whenReady().then(async () => {
       await finisca(0, 300);                                // la voce dell'ultimo comando veloce tace
       if (!registra) { await avvia(); registra = true; } else await riprendi();
       for (let i = a; i <= b; i++) await manda(i, true);
+      if (f.finale !== undefined) {                         // il riquadro del finale, poi la sequenza: per f.finale secondi o fino al menu
+        const inSequenza = () => js(`!!document.querySelector('[aria-label="La sequenza finale"]')`);
+        for (let k = 0; k < 240 && !(await inSequenza()); k++) await dormi(250);
+        if (!(await inSequenza())) throw new Error("la sequenza finale non è partita");
+        const t0 = Date.now();
+        while ((await inSequenza()) && (f.finale === null || Date.now() - t0 < f.finale * 1000) && Date.now() - t0 < 240000) await dormi(250);
+        if (f.finale === null) await dormi(4000);           // il menu d'avvio che torna
+        continue;
+      }
       await dormi(2500);                                    // l'aria del luogo, da sola
       let qui = await luogo();
       for (let k = 0; k < 20 && qui !== percorso[b].luogo; k++) { await dormi(250); qui = await luogo(); }

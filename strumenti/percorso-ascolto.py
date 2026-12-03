@@ -13,6 +13,11 @@
 #  Uso (dalla cartella del progetto):  python strumenti/percorso-ascolto.py <file.json>
 #                                       python strumenti/percorso-ascolto.py --rumori <scena> <file.json>
 #  Scene: oggetti (il finale A), veglia (il cane ucciso, la veglia al guado), sparo, vito (la chiave inglese), bluff.
+#
+#  Con --finale <percorso> [secondi] scrive la partita di uno dei sei finali (A_peppe, B_cavallo, C_fede, D_vuoto, E_fucile,
+#  F_fucile_pep di collaudo/percorsi.py), giocata dal ponte, con un solo frammento: dall'ultimo comando al guado alla soglia, poi
+#  la sequenza finale, per i secondi dati (senza: fino al menu d'avvio). registra-partita.cjs scrive video/sequenza-finale-<percorso>.mp4.
+#                                       python strumenti/percorso-ascolto.py --finale <percorso> [secondi] <file.json>
 # ====================================================================
 import importlib.util
 import json
@@ -76,7 +81,29 @@ def scena_rumori(nome):
     return {"prefisso": "rumori", "comandi": out, "frammenti": frammenti}
 
 
+def scena_finale(nome, secondi):
+    """La partita di un finale e il suo frammento: gli ultimi passi dal guado alla soglia, poi la sequenza finale."""
+    spec = importlib.util.spec_from_file_location("rumori_scene", os.path.join(QUI, "collaudo", "rumori-scene.py"))
+    rs = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rs)
+    out = [{"c": t["c"], "luogo": t["dopo"]["roomId"]} for t in rs.gioca(percorsi.comandi(nome))]
+    assert out[-1]["luogo"] == "soglia", f"{nome}: la partita non arriva alla soglia ({out[-1]})"
+    a = max(i for i, t in enumerate(out) if t["luogo"] == "guado")
+    return {"prefisso": "sequenza", "comandi": out,
+            "frammenti": [{"zona": "finale", "nome": nome, "tratti": [[a, len(out) - 1]], "finale": secondi}]}
+
+
 def main():
+    if "--finale" in sys.argv:
+        k = sys.argv.index("--finale")
+        secondi = next((float(x) for x in sys.argv[k + 2:-1] if x.replace(".", "").isdigit()), None)
+        scena = scena_finale(sys.argv[k + 1], secondi)
+        with open(sys.argv[-1], "w", encoding="utf-8", newline="\n") as f:
+            json.dump(scena, f, ensure_ascii=False, indent=0)
+        a, b = scena["frammenti"][0]["tratti"][0]
+        print(f"{sys.argv[k + 1]}: {len(scena['comandi'])} comandi, frammento {a}-{b}: "
+              + " | ".join(t["c"] for t in scena["comandi"][a:b + 1]))
+        return
     if "--rumori" in sys.argv:
         k = sys.argv.index("--rumori")
         scena = scena_rumori(sys.argv[k + 1])

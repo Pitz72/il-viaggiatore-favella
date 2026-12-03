@@ -18,7 +18,7 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 > 1. **I suoni d'ambiente in partita: fatti e approvati da Simone il 2 dicembre 2026** («per ora è tutto approvato»), rilasciati
 >    nella 1.45.0. Diciassette giri (sette letti, dieci accenti) in `app/public/ambienti/`, il canale e il cursore «ambiente», il mix
 >    «voce 100, musica 50, ambiente 30», i livelli ritoccati con l'analisi (`strumenti/ambienti-analisi.py`) e luogo per luogo
->    sull'ascolto di Simone. Resta aperto: decidere se anche il menu d'avvio segue la regola del mix. Dettagli in
+>    sull'ascolto di Simone. Il menu d'avvio resta com'era approvato (deciso il 3 dicembre 2026). Dettagli in
 >    [`pre-produzione/13-ambienti.md`](../pre-produzione/13-ambienti.md).
 > 1b. **I rumori degli oggetti e delle azioni: il censimento, chiesto da Simone il 2 dicembre 2026.** Gli oggetti quando si prendono o
 >    si maneggiano, le azioni (spari, cazzotti, bastonate, il cane della serra…). **Censimento scritto** in
@@ -28,7 +28,9 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
    (`app/public/rumori/`, `app/src/gioco/rumori.ts`), provati con partite vere e registrati in frammenti (`video/rumori-*.mp4`) per
    Simone. **Approvati** la stessa sera («per ora è tutto ok») e rilasciati nella 1.45.0. Eventuali ritocchi, dopo pareri esterni:
    `RITOCCHI` e `PRESE` in `strumenti/rumori.py`.
-> 2. **Controllare la sequenza finale** rielaborata nella 1.43.0, mai verificata (la notte, la sincronia, l'orologio preso dalla musica).
+> 2. **Controllare la sequenza finale** rielaborata nella 1.43.0. **Misurata il 3 dicembre 2026** sui video di sei partite vere
+>    (`video/sequenza-finale-*.mp4`): tempi giusti, nessun fermo né nero fuori posto; è una sola per tutti i finali, cambia la frase.
+>    Video mandati a Simone: **si chiude col suo giudizio** (diario «La sequenza finale mostrata a Simone»).
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
 > 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
@@ -51,7 +53,8 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
   - si generano con ElevenLabs Sound Effects in giro continuo (`loop`, fino a 30 s), come il ronzio del tubo; si mettono accanto agli
     effetti (`app/public/effetti/`, fuori dalla licenza libera) e si controllano con `collaudo/effetti.py`;
   - prima un piccolo censimento dei luoghi (le 7 zone, i 39 luoghi, gli interni), poi le prove su una zona, poi le altre.
-- **Controllare la sequenza finale** dopo il lavoro della 1.43.0 (Simone, 25 novembre 2026: Gemini Carbon l'ha rielaborata). La
+- **Controllare la sequenza finale** (misurata il 3 dicembre 2026 sui video, vedi il punto 2 in testa; resta il giudizio di Simone)
+  dopo il lavoro della 1.43.0 (Simone, 25 novembre 2026: Gemini Carbon l'ha rielaborata). La
   notte e la sincronia sono state toccate e mai verificate; il suo orologio prende il tempo dalla musica come il trailer prima della
   correzione del lampo. Si guarda nella versione di produzione (`vite preview`, voce `viaggiatore-produzione` di
   `.claude/launch.json`), misurando la luce dei fotogrammi.

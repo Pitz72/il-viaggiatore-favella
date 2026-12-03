@@ -230,6 +230,9 @@ voce e musica (il `livello` dell'indice; le prese quasi silenziose non si alzano
 0,3 della voce (la voce esce a 0,9 dal bus: musica 0,45, ambiente 0,27). Quando il narratore parla la musica scende ancora a metà e
 l'ambiente a 0,6, come prima. Gli accenti stanno a 0,7 del letto, sopra di lui. Il menu d'avvio resta come l'ha approvato Simone il
 1° dicembre.
+**Deciso il 3 dicembre 2026**: il menu non segue la regola del mix e resta così. Simone: «se i volumi sono quelli che ho chiesto io
+quando ho detto ok, allora è ok». Lo sono: l'alba a 0,13 e il brano a 1,5 come nella 1.44.0; dal 2 dicembre l'alba passa dal cursore
+«ambiente» invece che dagli «effetti», e i due cursori partono tutti e due al 100%.
 
 **L'ascolto**: `strumenti/registra-partita.cjs` rigioca nel gioco vero il percorso del finale A (`strumenti/percorso-ascolto.py`,
 con le deviazioni per il fondale e il sottopasso) e registra un frammento per zona, immagine e suono della sola scheda del gioco:
