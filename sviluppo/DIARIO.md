@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-03 | sessione | 1.46.0 | [La pagina su itch.io fatta, in bozza](diario/2026-12-03-la-pagina-su-itch-io-fatta-in-bozza.md) — La pagina del gioco su itch.io esiste, in bozza, coi quattro pacchetti della 1.46.0; la pubblica Simone, poi viene IFDB. |
 | 2026-12-03 | sessione | 1.46.0 | [Il trailer e le schermate rifatti per la distribuzione](diario/2026-12-03-il-trailer-e-le-schermate-rifatti-per-la-distribuzione.md) — I video del trailer erano del 20 ottobre e le schermate della pagina del 1° novembre, tutti di prima della veste pittorica. Ora ci |
 | 2026-12-03 | sessione | 1.46.0 | [Licenze uniformi, la seconda copia dei master e il rilascio 1.46.0](diario/2026-12-03-licenze-uniformi-la-seconda-copia-dei-master-e-il-rilascio-1.md) — Suoni e voci di ElevenLabs hanno ora una licenza sola, perché il gioco non sarà mai a pagamento. I materiali fuori da git hanno una |
 | 2026-12-03 | sessione | 1.45.0 | [I titoli di coda aggiornati e la licenza di ElevenLabs](diario/2026-12-03-i-titoli-di-coda-aggiornati-e-la-licenza-di-elevenlabs.md) — I titoli di coda hanno una riga per rumori e ambienti, dicono che cos'è FAVELLA 1 col suo indirizzo, e non dicono più «(Pitz72)» né |

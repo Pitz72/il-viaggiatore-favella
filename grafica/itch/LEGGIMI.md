@@ -48,22 +48,41 @@ ridotte con Pillow. Le schermate sono quelle di `pagine/schermate/` (1600 × 900
 | *Gameplay video or trailer* | https://www.youtube.com/watch?v=gP0bcxNUTSs (il trailer italiano; quello inglese è https://www.youtube.com/watch?v=tb6fwlK9e4g, da mettere nella parte inglese della descrizione) |
 | *Screenshots* | da `pagine/schermate/` |
 
-**I pacchetti** (release `v1.41.1`), ognuno col suo sistema:
+**I pacchetti** (release `v1.46.0`, 3 dicembre 2026), ognuno col suo sistema:
 
 | File | Sistema | Nome da mostrare |
 |---|---|---|
-| `Il-Viaggiatore-1.41.1-win-x64.exe` | Windows | Windows (installer) |
-| `Il-Viaggiatore-1.41.1-portable.exe` | Windows | Windows (portatile · portable) |
-| `Il-Viaggiatore-1.41.1-linux-x86_64.AppImage` | Linux | Linux (AppImage) |
-| `Il-Viaggiatore-1.41.1-linux-amd64.deb` | Linux | Linux (.deb) |
+| `Il-Viaggiatore-1.46.0-win-x64.exe` | Windows | Windows (installer) |
+| `Il-Viaggiatore-1.46.0-portable.exe` | Windows | Windows (portatile · portable) |
+| `Il-Viaggiatore-1.46.0-linux-x86_64.AppImage` | Linux | Linux (AppImage) |
+| `Il-Viaggiatore-1.46.0-linux-amd64.deb` | Linux | Linux (.deb) |
 
 Non vanno caricati il `.blockmap` né i `latest*.yml`, che servono solo all'aggiornamento automatico da GitHub. L'installer
 e l'AppImage scaricati da itch.io si aggiornano comunque da GitHub, come quelli della release. A ogni nuova versione i
 pacchetti su itch.io vanno sostituiti a mano.
 
-**Metadati** (in fondo alla pagina di modifica): piattaforme Windows e Linux; lingue italiano e inglese; ingressi tastiera
-e mouse; accessibilità: alto contrasto e sottotitoli (il testo accompagna sempre la voce); collegamenti: la pagina su GitHub
-Pages, il codice su GitHub, favella.eu.
-
 **Tema** (*Edit theme*), coi colori della pagina su GitHub Pages (`pagine/stile.css`): fondo `#0c0a0e`, fondo dei
 riquadri `#15111a`, testo `#ece5d8`, collegamenti e pulsanti `#f2b46d`.
+
+## La pagina com'è stata fatta (3 dicembre 2026)
+
+Simone l'ha creata dal suo account, guidato passo per passo; è in **bozza** (*Draft*, con l'indirizzo segreto) finché non la
+pubblica lui. Rispetto alla scheda qui sopra, le cose andate diversamente o decise lì:
+
+- **Le schermate** sono quattro, a lingue alternate: `1-diario-it`, `2-dialogo-en`, `3-mappa-it`, `4-scelta-en` (da
+  `pagine/schermate/`).
+- **I pacchetti** si chiamano sulla pagina «Windows (installer)», «Windows (portatile · portable)», «Linux (AppImage)» e
+  «Linux (.deb)», ognuno col suo sistema spuntato; restano in ordine AppImage, portatile, installer, `.deb` (spostarli non è
+  importante). Le piattaforme della pagina vengono da qui.
+- **Tema**: anche il banner (`banner-960x411.jpg`, al centro), carattere Lato grande; i titoli senza un colore loro.
+- **Metadati** (scheda *Metadata*, separata da *Edit game*):
+  - *Classification*: ingressi tastiera e mouse; durata di una sessione «About an hour» (stima: in una partita intera c'è circa
+    mezz'ora di voce); un giocatore; lingue italiano e inglese; accessibilità sottotitoli e alto contrasto; **nessun** «contenuto
+    sensibile» (la violenza è raccontata a parole).
+  - *Engines & tools*: vuoto. Electron, React, Python e Pyodide non sono nell'elenco di itch.io. **FAVELLA 1 è stata proposta**
+    a itch.io come motore (con favella.eu, il codice su GitHub e una descrizione in inglese), senza immagine: decide un loro
+    moderatore.
+  - *Release info*: codice **MIT**, contenuti **CC BY-SA 4.0** (rumori e voci ElevenLabs ne sono fuori, e lo dicono descrizione e
+    titoli di coda); data d'uscita vuota (non cambia la visibilità fra le novità); editore vuoto.
+  - *External links*: *Homepage* la pagina su GitHub Pages, *Source code* il repository, «FAVELLA 1» favella.eu.
+  - *Promo images*: nessuna.

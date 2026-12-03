@@ -51,9 +51,10 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    non sarà mai a pagamento», quindi una licenza sola per tutti: fuori dalla licenza libera, si ridistribuiscono solo col gioco
 >    (diari «I titoli di coda aggiornati e la licenza di ElevenLabs» e «Licenze uniformi, la seconda copia dei master e il rilascio 1.46.0»).
 > 5. **La distribuzione: la pagina su itch.io e la scheda su IFDB** (il catalogo delle avventure testuali). Simone, 3 dicembre 2026:
->    «li facciamo prestissimo ma mi dovrai super guidare passo passo». La pagina su itch.io si riprende dalla domanda rimasta aperta
->    (più sotto); Simone lavora nel suo browser, Claude lo guida un passo per volta e controlla dalle schermate. Il progetto, per
->    Simone, è da chiudere: «abbiamo fatto anche troppo».
+>    «li facciamo prestissimo ma mi dovrai super guidare passo passo». **La pagina su itch.io è fatta, in bozza** (3 dicembre 2026):
+>    descrizione, trailer, quattro schermate, tema, metadati e i quattro pacchetti della 1.46.0 (come è fatta: `grafica/itch/LEGGIMI.md`;
+>    diario «La pagina su itch.io fatta, in bozza»). **La pubblica Simone** quando vuole (*Edit game* → *Visibility & access* →
+>    *Public*). Poi la scheda su IFDB, sempre guidandolo passo per passo. Il progetto, per Simone, è da chiudere: «abbiamo fatto anche troppo».
 > 6. **La seconda copia dei master: fatta il 3 dicembre 2026** su `F:\Backup\Il Viaggiatore - fuori da GitHub - 2026-12-03\`
 >    (3.186 file, SHA-256 uguali; registro). `F:` è nello stesso computer: una copia fuori dal computer non c'è ancora.
 >
@@ -81,7 +82,8 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
   futuro della difficoltà si misura con il metodo di [`bilanciamento.md`](bilanciamento.md) e deve tenere la regola
   (`python collaudo/verosimili.py --regola`).
 
-- **La pagina del gioco su itch.io: in corso, in pausa** (Simone, 1° novembre 2026, sera: «mettimi in pausa questa sessione. Ci
+- **La pagina del gioco su itch.io: fatta in bozza il 3 dicembre 2026** (punto 5 in testa); qui restano le note della pausa del
+  1° novembre, superate. (Simone, 1° novembre 2026, sera: «mettimi in pausa questa sessione. Ci
   ritorniamo presto da questa domanda. La linea va troppo male»). **Deciso** (a questionario): su itch.io i quattro pacchetti da
   scaricare e, nella descrizione, il collegamento al gioco nel browser su GitHub Pages (lo zip HTML5 ha 1.839 file, itch.io ne
   accetta 1.000); nessun pagamento (il gioco è e resta gratuito, Simone, 3 dicembre 2026); pagina in italiano e inglese; resta in
