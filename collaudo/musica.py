@@ -7,7 +7,8 @@ Che cosa si pretende:
   · il giro di ogni brano sta dentro il file: 0 < inizio < fine < durata, lungo almeno un minuto, con la coda
     di mezzo secondo dopo la fine (strumenti/colonna-sonora.py);
   · l'album (app/public/colonna-sonora/album.json) elenca i sette brani nell'ordine delle zone, poi la canzone
-    dei titoli di coda, la copertina e il LEGGIMI; ogni file c'è e ha un nome semplice (il desktop li copia per nome);
+    dei titoli di coda, la copertina, il LEGGIMI e il README (in inglese); ogni file c'è e ha un nome semplice (il desktop li
+    copia per nome); gli otto MP3 sono a 48 kHz; la canzone ha il testo, nell'album, nei due documenti e nell'MP3 (USLT);
   · la canzone per la sequenza finale (app/public/musica/finale.opus) è nell'indice col titolo dell'album, e i
     titoli di coda (app/src/finale/crediti.ts) la chiamano con quel titolo;
   · lo ZIP che la versione web compone (app/src/lib/zip.ts, in Node con app/scripts/zip-node.mjs) si apre
@@ -78,12 +79,34 @@ def main():
     prova("i file delle zone e della canzone ci sono",
           all(os.path.exists(os.path.join(MUSICA, v["file"])) for v in [*indice["zone"].values(), indice.get("finale", {"file": "?"})]))
     nome_buono = re.compile(r'^[^\\/:*?"<>|]+\.(mp3|jpg|txt)$')
-    prova("l'album elenca gli otto MP3, la copertina e il LEGGIMI, con nomi semplici, e ci sono tutti",
-          album["file"] == [b["file"] for b in album["brani"]] + ["copertina.jpg", "LEGGIMI.txt"]
+    prova("l'album elenca gli otto MP3, la copertina, il LEGGIMI e il README, con nomi semplici, e ci sono tutti",
+          album["file"] == [b["file"] for b in album["brani"]] + ["copertina.jpg", "LEGGIMI.txt", "README.txt"]
           and all(nome_buono.match(f) and os.path.exists(os.path.join(ALBUM, f)) for f in album["file"]))
     leggimi = open(os.path.join(ALBUM, "LEGGIMI.txt"), encoding="utf-8").read()
     prova("il LEGGIMI nomina autore, Lyria e la licenza, e ogni titolo",
           "The Runtimers" in leggimi and "Lyria" in leggimi and "CC BY-SA" in leggimi and all(b["titolo"] in leggimi for b in album["brani"]))
+    readme = open(os.path.join(ALBUM, "README.txt"), encoding="utf-8").read()
+    prova("il README dice lo stesso in inglese: autore, Lyria, la licenza, ogni titolo e ogni luogo in inglese",
+          "The Runtimers" in readme and "Lyria" in readme and "CC BY-SA" in readme and "licence" in readme
+          and all(b["titolo"] in readme and b.get("luogo_en", "?")[1:] in readme for b in album["brani"]))
+    testo = album.get("testo") or {}
+    prima_it = (testo.get("it") or "?").split("\n")[0]
+    prima_en = (testo.get("en") or "?").split("\n")[0]
+    prova("la canzone ha il testo in italiano e la traduzione inglese, strofa per strofa, nei due documenti",
+          testo.get("brano") == len(album["brani"]) and bool(testo.get("it")) and bool(testo.get("en"))
+          and testo["it"].count("\n\n") == testo["en"].count("\n\n") and testo["it"].count("\n") == testo["en"].count("\n")
+          and prima_it in leggimi and prima_it in readme and prima_en in readme and "Translation of the Italian lyrics" in readme)
+    frequenze = {b["file"]: subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate",
+                                            "-of", "csv=p=0", os.path.join(ALBUM, b["file"])], capture_output=True, text=True).stdout.strip()
+                 for b in album["brani"]}
+    prova("gli otto MP3 dell'album sono a 48 kHz", set(frequenze.values()) == {"48000"}, str(frequenze))
+    try:
+        from mutagen.id3 import ID3
+        uslt = {f.lang: f.text for f in ID3(os.path.join(ALBUM, album["brani"][-1]["file"])).getall("USLT")}
+        prova("l'MP3 della canzone ha il testo (USLT): l'italiano e la traduzione inglese",
+              uslt.get("ita") == testo.get("it") and uslt.get("eng") == testo.get("en"), str(list(uslt)))
+    except ImportError:
+        print("-- senza mutagen non si guarda il testo dentro l'MP3")
 
     # ── lo ZIP della versione web ───────────────────────────────────────────
     with tempfile.TemporaryDirectory() as tmp:

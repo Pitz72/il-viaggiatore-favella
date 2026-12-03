@@ -35,7 +35,7 @@ import { etichettaVersione } from "../lib/versione";
 import ComeSiGioca from "../gioco/ComeSiGioca";
 import PannelloOpzioni from "../gioco/Opzioni";
 import PaginaTrofei from "../gioco/PaginaTrofei";
-import { scaricaColonnaSonora } from "../lib/colonnaSonora";
+import PaginaColonnaSonora from "../gioco/PaginaColonnaSonora";
 import { ascoltaOpzioni, opzioni, type Qualita } from "../lib/opzioni";
 import { useOpzioni } from "../lib/useOpzioni";
 import { tr, type Lingua } from "../lib/lingua";
@@ -299,6 +299,9 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
   const [trofeiAperti, setTrofeiAperti] = useState(false);
   // il menu Extra: una seconda colonna al posto della prima; sotto, com'è andato lo scaricamento (o quale sito si è aperto)
   const [extra, setExtra] = useState(false);
+  const [colonnaAperta, setColonnaAperta] = useState(false);
+  // la colonna sonora sopra il menu: il suono del menu tace finché è aperta
+  useEffect(() => { suono.current?.attutisci(colonnaAperta); }, [colonnaAperta]);
   const [notaExtra, setNotaExtra] = useState<string | null>(null);
   const [domandaNuovo, setDomandaNuovo] = useState(false);
   const [opz] = useOpzioni();   // il testo grande fa crescere la colonna del menu e i pannelli; la lingua cambia le scritte
@@ -537,7 +540,7 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
 
   // ── la tela più grande, se il computer la regge, PRIMA che partano audio e orologio ──
   const copertoRef = useRef(false);
-  copertoRef.current = guida || taccuino || opzioniAperte || trofeiAperti || domandaNuovo;
+  copertoRef.current = guida || taccuino || opzioniAperte || trofeiAperti || domandaNuovo || colonnaAperta;
   useEffect(() => {
     if (!pronto) return;
     const el = palcoRef.current, tela = telaRef.current;
@@ -644,13 +647,13 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
   // (tasto o clic) accende anche la musica: i browser non la lasciano partire da sola.
   useEffect(() => {
     const tasto = (e: KeyboardEvent) => {
-      if (taccuino || guida || opzioniAperte || trofeiAperti || domandaNuovo) return;   // i pannelli gestiscono Esc da sé
+      if (taccuino || guida || opzioniAperte || trofeiAperti || domandaNuovo || colonnaAperta) return;   // i pannelli gestiscono Esc da sé
       if (e.key === "Escape" && finito && extra) { e.preventDefault(); setExtra(false); return; }   // da Extra si torna al menu
       if (e.key === "Escape" && !finito) { e.preventDefault(); salta(); }
     };
     window.addEventListener("keydown", tasto);
     return () => window.removeEventListener("keydown", tasto);
-  }, [finito, salta, guida, taccuino, opzioniAperte, trofeiAperti, domandaNuovo, extra]);
+  }, [finito, salta, guida, taccuino, opzioniAperte, trofeiAperti, domandaNuovo, extra, colonnaAperta]);
 
   useEffect(() => {
     if (inDesktop()) return;
@@ -691,12 +694,6 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
   ];
   // Extra, le cose di contorno (il menu d'avvio resta corto): la colonna sonora ufficiale (sul desktop si sceglie la
   // cartella, nel browser si scarica uno ZIP), il trailer da rivedere, i due siti
-  const scaricaColonna = () => {
-    setNotaExtra(tr("Un momento…", "One moment…"));
-    scaricaColonnaSonora()
-      .then((e) => setNotaExtra(e.tipo === "cartella" ? tr(`Salvata in ${e.dove}`, `Saved in ${e.dove}`) : e.tipo === "zip" ? tr(`Scaricata: ${e.nome}`, `Downloaded: ${e.nome}`) : null))
-      .catch((err) => setNotaExtra(tr("Non è stato possibile: ", "It could not be done: ") + (err instanceof Error ? err.message : String(err))));
-  };
   // sul desktop il link esce dalla finestra e va nel browser di sistema (desktop/main.cjs, setWindowOpenHandler)
   const apriSito = (indirizzo: string, nome: string) => {
     window.open(indirizzo, "_blank", "noopener,noreferrer");
@@ -724,8 +721,10 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
   }, [finito]);
 
   const vociExtra: VoceMenu[] = [
-    { id: "colonna", etichetta: tr("Scarica la colonna sonora ufficiale", "Download the official soundtrack"),
-      dettaglio: tr("Il Viaggiatore Official Soundtrack · The Runtimers · otto brani", "Il Viaggiatore Official Soundtrack · The Runtimers · eight tracks"), principale: true, azione: scaricaColonna },
+    // la colonna sonora ha una schermata sua: ascoltare i brani, leggere il testo della canzone, scaricare l'album (Simone, 3/12/2026)
+    { id: "colonna", etichetta: tr("La colonna sonora ufficiale", "The official soundtrack"),
+      dettaglio: tr("The Runtimers · otto brani · ascoltala e scaricala", "The Runtimers · eight tracks · listen and download"), principale: true,
+      azione: () => { setNotaExtra(null); setColonnaAperta(true); } },
     // finito il trailer si torna al menu d'avvio, non a Extra
     { id: "rivedi", etichetta: tr("Rivedi il trailer", "Watch the trailer again"), azione: () => { setExtra(false); setNotaExtra(null); rivedi(); } },
     // i crediti (e l'attribuzione delle voci ElevenLabs) restano raggiungibili anche da chi non arriva in fondo
@@ -897,6 +896,7 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
           {guida && !compatto && <ComeSiGioca base={19} onChiudi={() => setGuida(false)} />}
           {opzioniAperte && !compatto && <PannelloOpzioni base={19} onChiudi={() => setOpzioniAperte(false)} />}
           {trofeiAperti && !compatto && <PaginaTrofei base={19} onChiudi={() => setTrofeiAperti(false)} />}
+          {colonnaAperta && !compatto && <PaginaColonnaSonora base={19} onChiudi={() => setColonnaAperta(false)} />}
           {domandaNuovo && !compatto && (
             <Domanda base={19} domanda={tr("Cominciare un viaggio nuovo?", "Start a new journey?")}
               sotto={tr("I salvataggi del taccuino restano. Il posto automatico si riscriverà al primo cambio di luogo.",
@@ -912,6 +912,7 @@ const Trailer = ({ startAtEnd = false, onLaunch, onTitoli, annuncia = [], onAnnu
       {guida && compatto && <ComeSiGioca base={14} compatto onChiudi={() => setGuida(false)} />}
       {opzioniAperte && compatto && <PannelloOpzioni base={13} onChiudi={() => setOpzioniAperte(false)} />}
       {trofeiAperti && compatto && <PaginaTrofei base={12} onChiudi={() => setTrofeiAperti(false)} />}
+      {colonnaAperta && compatto && <PaginaColonnaSonora base={12} onChiudi={() => setColonnaAperta(false)} />}
       {taccuino && compatto && <Taccuino base={12} modo="carica" puoSalvare={false} onCarica={(d) => { setTaccuino(false); onLaunch(d); }} onChiudi={() => setTaccuino(false)} />}
       {domandaNuovo && compatto && (
         <Domanda base={14} domanda={tr("Cominciare un viaggio nuovo?", "Start a new journey?")}

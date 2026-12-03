@@ -8,7 +8,16 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+### Aggiunto
+- **La colonna sonora ha una schermata sua** (Extra → La colonna sonora ufficiale): la copertina del disco, gli otto brani da
+  ascoltare toccandoli, con la barra per spostarsi, il testo della canzone dei titoli di coda (nel gioco in inglese la traduzione,
+  detta per quel che è) e lo scaricamento di tutto l'album. Mentre è aperta il menu tace.
+- Nell'album un **README in inglese** accanto al LEGGIMI, e nella canzone il testo, in italiano e tradotto, anche dentro l'MP3.
+
 ### Cambiato
+- **La copertina dell'album** è nuova: la tavola dipinta dei due fratelli al guado di Acquamorta, con «Official Soundtrack», al posto
+  del vecchio logo.
+- La canzone dei titoli di coda, nell'album, è a 48 kHz come gli altri brani (dall'originale, a 192 kbit/s, senza perdere qualità).
 - **Il finale non resta più in silenzio**: la musica della zona e l'ambiente restano sotto la voce che legge il finale (anche quello
   di una morte) e si spengono in dissolvenza quando si va avanti; la sequenza finale arriva senza il buco di silenzio di prima.
 

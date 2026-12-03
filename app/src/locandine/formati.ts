@@ -42,6 +42,9 @@ export interface Formato {
   /** velatura scura in cima e in fondo (frazione dell'altezza e intensità 0…1) */
   veloAlto: { finoA: number; forza: number };
   veloBasso: { da: number; forza: number };
+  /** la copertina dell'album della colonna sonora: «OFFICIAL SOUNDTRACK» al posto della firma, un verso della canzone al posto
+   *  della frase del biglietto, «THE RUNTIMERS» al posto dei marchi */
+  album?: boolean;
 }
 
 export const FORMATI: Formato[] = [
@@ -96,6 +99,19 @@ export const FORMATI: Formato[] = [
     marchi: { y: 3836, alto: 92 },
     veloAlto: { finoA: 0.18, forza: 0.60 },
     veloBasso: { da: 0.74, forza: 0.98 },
+  },
+  {
+    // la copertina dell'album «Il Viaggiatore Official Soundtrack» (Simone, 3/12/2026: con le grafiche nuove, non il vecchio logo):
+    // la tavola quadrata, testi più grandi del quadrato perché si vede anche piccola (la schermata della colonna sonora, i lettori
+    // musicali). Esce in grafica/copertina-album.jpg (--uscita grafica), che strumenti/colonna-sonora.py mette nell'album.
+    id: "album", file: "copertina-album", nome: "copertina dell'album", w: 1400, h: 1400, impagina: "cielo", album: true,
+    scena: { tavola: "quadrata", modo: "copri", dx: 0, dy: 0 },
+    titolo: { y: 196, corpo: 112 },
+    autore: { y: 262, corpo: 38 },
+    frase: { y: 1262, corpo: 62 },
+    marchi: { y: 1344, alto: 34 },
+    veloAlto: { finoA: 0.27, forza: 0.56 },
+    veloBasso: { da: 0.76, forza: 0.86 },
   },
   {
     // l'anteprima social del repository su GitHub e Open Graph (1280×640): si vede piccola, quindi testi ben leggibili

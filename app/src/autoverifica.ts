@@ -209,7 +209,7 @@ async function provaLaMusica(nota: (r: string) => void): Promise<boolean> {
     const album = await (await fetch(`${base}colonna-sonora/album.json`)).json() as { file: string[] };
     const copertina = await fetch(`${base}colonna-sonora/copertina.jpg`);
     if (zone.length !== 7 || !(z.inizio > 0 && z.fine > z.inizio && buf.duration >= z.fine) || !canzone
-        || Math.abs(canzone.duration - indice.finale!.durata) > 0.1 || album.file.length !== 10 || !copertina.ok) {
+        || Math.abs(canzone.duration - indice.finale!.durata) > 0.1 || album.file.length !== 11 || !copertina.ok) {
       nota(`KO musica: ${zone.length} zone, «${z.titolo}» ${buf.duration.toFixed(2)} s con giro ${z.inizio}–${z.fine}, `
         + `canzone ${canzone ? canzone.duration.toFixed(2) + " s" : "assente"}, album di ${album.file.length} file`);
       return false;

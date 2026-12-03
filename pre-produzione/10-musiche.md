@@ -24,7 +24,8 @@ li ha generati (il più vecchio alla zona 1). L'ordine combacia coi nomi che Lyr
 | 7 · Il guado | Deep Stillness | **Cosa sei tornato a trovare** | il sottotitolo del guado, la domanda del trailer |
 
 - **L'album**, «Il Viaggiatore Official Soundtrack», di **The Runtimers**: sette MP3 (l'audio di Lyria così com'è, 128 kbit/s)
-  con titolo, numero, anno, genere e copertina (il logo del gioco a tutto quadrato, `grafica/copertina-album.jpg`), più un
+  con titolo, numero, anno, genere e copertina (`grafica/copertina-album.jpg`: fino al 3 dicembre 2026 il logo del gioco a tutto quadrato; ora la tavola quadrata della
+  grafica nuova, i due fratelli al guado, con «OFFICIAL SOUNDTRACK», disegnata da `strumenti/locandine.cjs`, formato «album»), più un
   LEGGIMI; in `app/public/colonna-sonora/`. Fuori dalla CC BY-SA, come le voci ElevenLabs (scelta di Simone).
 - **Nel gioco**, `app/public/musica/z1…z7.opus` (96 kbit/s, −23 LUFS) con `indice.json`, scritti da
   `strumenti/colonna-sonora.py anelli`. Ogni brano suona una volta dall'inizio e poi gira in tondo su un tratto [inizio, fine]

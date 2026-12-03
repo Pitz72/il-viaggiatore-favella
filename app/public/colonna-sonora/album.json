@@ -8,58 +8,79 @@
    "titolo": "Dove finiscono i binari",
    "zona": "z1",
    "luogo": "Acquaviva, il capolinea",
-   "file": "01 - Dove finiscono i binari.mp3"
+   "luogo_en": "Acquaviva, the end of the line",
+   "file": "01 - Dove finiscono i binari.mp3",
+   "durata": 176.8
   },
   {
    "numero": 2,
    "titolo": "Il catrame che ondeggia",
    "zona": "z2",
    "luogo": "La piana, il sole",
-   "file": "02 - Il catrame che ondeggia.mp3"
+   "luogo_en": "The plain, the sun",
+   "file": "02 - Il catrame che ondeggia.mp3",
+   "durata": 171.0
   },
   {
    "numero": 3,
    "titolo": "Acqua ovunque, niente da bere",
    "zona": "z3",
    "luogo": "L'invaso morto, il sale",
-   "file": "03 - Acqua ovunque, niente da bere.mp3"
+   "luogo_en": "The dead reservoir, the salt",
+   "file": "03 - Acqua ovunque, niente da bere.mp3",
+   "durata": 168.6
   },
   {
    "numero": 4,
    "titolo": "Il silenzio delle cose costruite",
    "zona": "z4",
    "luogo": "La statale, il casello",
-   "file": "04 - Il silenzio delle cose costruite.mp3"
+   "luogo_en": "The highway, the toll booth",
+   "file": "04 - Il silenzio delle cose costruite.mp3",
+   "durata": 147.2
   },
   {
    "numero": 5,
    "titolo": "Il bicchiere tenuto da parte",
    "zona": "z5",
    "luogo": "Il paese, i vivi",
-   "file": "05 - Il bicchiere tenuto da parte.mp3"
+   "luogo_en": "The village, the living",
+   "file": "05 - Il bicchiere tenuto da parte.mp3",
+   "durata": 168.4
   },
   {
    "numero": 6,
    "titolo": "Il vento che non smette",
    "zona": "z6",
    "luogo": "Le colline, la pietra",
-   "file": "06 - Il vento che non smette.mp3"
+   "luogo_en": "The hills, the stone",
+   "file": "06 - Il vento che non smette.mp3",
+   "durata": 180.8
   },
   {
    "numero": 7,
    "titolo": "Cosa sei tornato a trovare",
    "zona": "z7",
    "luogo": "Il guado, il fratello",
-   "file": "07 - Cosa sei tornato a trovare.mp3"
+   "luogo_en": "The ford, the brother",
+   "file": "07 - Cosa sei tornato a trovare.mp3",
+   "durata": 179.1
   },
   {
    "numero": 8,
    "titolo": "La mano sa ancora la forma",
    "zona": "finale",
    "luogo": "I titoli di coda",
-   "file": "08 - La mano sa ancora la forma.mp3"
+   "luogo_en": "The end credits",
+   "file": "08 - La mano sa ancora la forma.mp3",
+   "durata": 158.9
   }
  ],
+ "testo": {
+  "brano": 8,
+  "it": "Lettere storte sul legno del tavolo,\npoi più nessuna notizia di noi.\nSolo due righe tracciate a matita,\ndove i binari finiscono al sole.\nL'erba bruciata ti sfiora i ginocchi,\nl'ultima insegna che trema nel vento.\nFinisce la strada, si torna a piedi.\n\nMa il ferro freddo lo senti nel palmo,\nla mano sa ancora la forma che ha.\nCosa sei sceso a cercare nel bianco,\ncosa ti resta da chiudere qua.\n\nL'acqua contata nel fondo dei vetri,\nsopra il catrame che fuma e che cede.\nDentro l'invaso è rimasto il silenzio,\nossa di barche, una crosta di sale.\nQualcuno all'ombra di calce e persiane\nti ha custodito un bicchiere da bere.\nSulle colline non cade più niente.\n\nC'era già scritto sul foglio piegato\nche non serviva tornare quaggiù.\nMa i passi conoscono solo una via.\n\nMa il ferro freddo lo senti nel palmo,\nla mano sa ancora la forma che ha.\nCosa sei sceso a cercare nel bianco,\ncosa ti resta da chiudere qua.\n\nLa mano sa ancora la forma che ha.",
+  "en": "Crooked letters on the wood of the table,\nthen no more news of us at all.\nJust two lines traced out in pencil,\nwhere the tracks run out in the sun.\nScorched grass brushing against your knees,\nthe last sign shaking in the wind.\nThe road gives out; from here you walk.\n\nBut you feel the cold iron in your palm,\nyour hand still knows the shape it holds.\nWhat did you come down here to find in the white,\nwhat is left for you to settle here.\n\nWater counted out at the bottom of the glasses,\nover the tar that smokes and gives way.\nInside the reservoir, only silence is left,\nbones of boats, a crust of salt.\nSomeone in the shade of whitewash and shutters\nhas kept a glass of water for you.\nOn the hills, nothing falls anymore.\n\nIt was already written on the folded sheet\nthat there was no point coming back down here.\nBut your feet know only one way.\n\nBut you feel the cold iron in your palm,\nyour hand still knows the shape it holds.\nWhat did you come down here to find in the white,\nwhat is left for you to settle here.\n\nYour hand still knows the shape it holds."
+ },
  "file": [
   "01 - Dove finiscono i binari.mp3",
   "02 - Il catrame che ondeggia.mp3",
@@ -70,6 +91,7 @@
   "07 - Cosa sei tornato a trovare.mp3",
   "08 - La mano sa ancora la forma.mp3",
   "copertina.jpg",
-  "LEGGIMI.txt"
+  "LEGGIMI.txt",
+  "README.txt"
  ]
 }

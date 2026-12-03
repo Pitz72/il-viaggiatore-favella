@@ -49,7 +49,7 @@ di **The Runtimers**, generate con **Lyria 3.5** di Google. **Non**
 sono coperte da questa licenza: per il loro uso valgono i termini di Google per i contenuti generati con
 Lyria. Si ridistribuiscono come parte di questo gioco; un'opera derivata che non ne abbia i diritti deve
 toglierle (il gioco funziona anche senza: le zone restano in silenzio, e sotto la sequenza finale suona
-il tema dell'intro). La copertina dell'album è il logo del gioco, sotto questa licenza.
+il tema dell'intro). La copertina dell'album è la tavola dipinta del guado di Acquamorta, dalla grafica del gioco, sotto questa licenza.
 
 ## Cosa NON copre: le voci di ElevenLabs
 

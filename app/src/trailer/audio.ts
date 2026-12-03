@@ -137,6 +137,12 @@ export class ColonnaSonora {
     this.attivo = true;
   }
 
+  /** La schermata della colonna sonora (gioco/PaginaColonnaSonora.tsx) sta sopra il menu: il menu tace, poi torna. */
+  attutisci(si: boolean) {
+    if (!this.ac || !this.attivo) return;
+    this.master.gain.setTargetAtTime(si ? 0 : 0.9, this.ac.currentTime, si ? 0.15 : 0.6);
+  }
+
   spegni() {
     if (!this.ac) return;
     this.master.gain.setTargetAtTime(0, this.ac.currentTime, 0.15);

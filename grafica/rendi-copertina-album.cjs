@@ -1,4 +1,6 @@
 // ====================================================================
+//  SUPERATO il 3 dicembre 2026: la copertina dell'album ora la disegna strumenti/locandine.cjs (formato «album», la tavola
+//  quadrata della grafica nuova). Lanciato, questo script riscriverebbe la copertina col vecchio logo: resta solo come storia.
 //  La copertina dell'album «Il Viaggiatore Official Soundtrack»: il logo del gioco
 //  (grafica/icona.svg) a tutto quadrato, senza gli angoli arrotondati dell'icona,
 //  in PNG 1400×1400. Con Electron fuori schermo, lo stesso motore che disegna il

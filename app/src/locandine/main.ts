@@ -21,6 +21,10 @@ const AUTORE_PRIMA = "un gioco in ";
 const AUTORE_FAVELLA = "FAVELLA1";
 const AUTORE_DOPO = " di Simone Pizzi";
 const FRASE = "Non è il caso di tornare.";
+// la copertina dell'album (formati.ts, «album»): il sottotitolo, il verso che chiude la canzone, l'autore della musica
+const ALBUM_SOTTO = "OFFICIAL SOUNDTRACK";
+const ALBUM_VERSO = "La mano sa ancora la forma.";
+const ALBUM_AUTORE = "THE RUNTIMERS";
 const MARCHI = "#efe5d6";
 
 /** Testo centrato con la spaziatura data (in em), senza lo spazio in coda all'ultima lettera. */
@@ -133,9 +137,15 @@ async function rendi(f: Formato, runtimeSvg: string, tavole?: Partial<Record<Tav
     centrato(g, TITOLO, w / 2, f.titolo.y, 0.14, c);
   }
 
-  // La firma d'autore: «un gioco in FAVELLA1 di Simone Pizzi»
+  // La firma d'autore: «un gioco in FAVELLA1 di Simone Pizzi»; nell'album il sottotitolo, Sora 700 spaziato nell'ambra
   ombra(f.autore.corpo * 0.55, "rgba(8,3,4,.92)", Math.max(1, f.autore.corpo * 0.03));
-  disegnaAutore(g, w / 2, f.autore.y, f.autore.corpo);
+  if (f.album) {
+    g.font = `700 ${f.autore.corpo}px ${FONT.display}`;
+    g.fillStyle = "#ffe3c0";
+    centrato(g, ALBUM_SOTTO, w / 2, f.autore.y, 0.42, f.autore.corpo);
+  } else {
+    disegnaAutore(g, w / 2, f.autore.y, f.autore.corpo);
+  }
 
   // La frase del biglietto del fratello, a mano, appena inclinata
   g.save();
@@ -144,11 +154,23 @@ async function rendi(f: Formato, runtimeSvg: string, tavole?: Partial<Record<Tav
   g.font = `400 ${f.frase.corpo}px ${FONT.mano}`;
   g.fillStyle = "rgba(252,242,228,.96)";
   ombra(f.frase.corpo * 0.48, "rgba(8,3,4,.94)", Math.max(1, f.frase.corpo * 0.025));
-  centrato(g, FRASE, 0, 0, 0.02, f.frase.corpo);
+  centrato(g, f.album ? ALBUM_VERSO : FRASE, 0, 0, 0.02, f.frase.corpo);
   g.restore();
   g.shadowBlur = 0;
   g.shadowColor = "transparent";
   g.shadowOffsetY = 0;
+
+  // nell'album, al posto dei marchi, chi ha fatto la musica
+  if (f.album) {
+    g.save();
+    g.font = `700 ${f.marchi.alto}px ${FONT.display}`;
+    g.fillStyle = MARCHI;
+    ombra(f.marchi.alto * 0.5, "rgba(6,2,3,.9)", 0);
+    g.globalAlpha = 0.94;
+    centrato(g, ALBUM_AUTORE, w / 2, f.marchi.y, 0.5, f.marchi.alto);
+    g.restore();
+    return tela;
+  }
 
   // ── i marchi: Runtime Multimedia e FAVELLA 1, separati da un filo verticale
   const a = f.marchi.alto;

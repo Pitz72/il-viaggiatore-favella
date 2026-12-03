@@ -73,7 +73,7 @@ Dalla pagina [Releases](https://github.com/Pitz72/il-viaggiatore-favella/release
 Il gioco parte a schermo intero e funziona senza connessione. **Esc** salta i
 loghi e il trailer (e chiude l'avviso, come Invio). Il **menu d'avvio** è una colonna di voci
 (continua, nuovo viaggio, carica, trofei, opzioni, come si gioca, extra, esci) che si sceglie con le frecce e Invio o
-col mouse; **Extra** raccoglie la colonna sonora da scaricare, il trailer da rivedere, i titoli di coda e i siti favella.eu ed
+col mouse; **Extra** raccoglie la colonna sonora da ascoltare e scaricare, il trailer da rivedere, i titoli di coda e i siti favella.eu ed
 ecosystem.runtimeradio.com. In partita **Esc** apre la **pausa** (riprendi, salva, carica, trofei, opzioni, come si gioca, menu d'avvio, esci),
 **F11** commuta lo schermo intero, **F5** salva al volo e **F9** ricarica quel salvataggio rapido; Alt+F4 chiude. Gli eseguibili non sono firmati:
 Windows SmartScreen può chiedere una conferma.
@@ -146,8 +146,10 @@ dall'inizio la prima volta e poi gira in tondo senza cuciture (il punto di ripet
 giuntura è incisa nel file); cambiando zona i brani si danno il cambio in dissolvenza, e tornando indietro una zona
 riprende il suo da dove era rimasto. Negli interni (il bar, l'osteria, la grotta…) si sente da dentro, più bassa e
 senza acuti; quando il narratore parla si abbassa. A viaggio finito tace. Il volume è la riga «Musica» delle opzioni.
-Nel menu, **Extra → Scarica la colonna sonora ufficiale** dà l'album «Il Viaggiatore Official Soundtrack»: otto MP3
-(le sette zone e la canzone dei titoli di coda) con la copertina e un LEGGIMI, copiati in una cartella a scelta sul desktop, o in uno ZIP nella versione web.
+Nel menu, **Extra → La colonna sonora ufficiale** apre una schermata sua: la copertina del disco, gli otto brani (le sette zone e
+la canzone dei titoli di coda) da ascoltare toccandoli, il testo della canzone (in inglese, la traduzione del testo italiano) e
+lo scaricamento dell'album «Il Viaggiatore Official Soundtrack»: gli otto MP3 con la copertina, un LEGGIMI e un README in inglese,
+copiati in una cartella a scelta sul desktop, o in uno ZIP nella versione web.
 
 **I trofei.** Trenta, in sei famiglie: i sei finali, le tre fini lungo la strada, i dieci gesti verso chi incontri, sei
 modi di arrivare, tre sfide (arrivare a un finale senza mai tornare indietro, scrivendo ogni comando, coi soli pulsanti) e

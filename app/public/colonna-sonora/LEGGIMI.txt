@@ -13,10 +13,45 @@ zone del viaggio, da Acquaviva ad Acquamorta, e la canzone dei titoli di coda.
   7. Cosa sei tornato a trovare (Il guado, il fratello)
   8. La mano sa ancora la forma (i titoli di coda)
 
+Il testo della canzone, «La mano sa ancora la forma»:
+
+  Lettere storte sul legno del tavolo,
+  poi più nessuna notizia di noi.
+  Solo due righe tracciate a matita,
+  dove i binari finiscono al sole.
+  L'erba bruciata ti sfiora i ginocchi,
+  l'ultima insegna che trema nel vento.
+  Finisce la strada, si torna a piedi.
+
+  Ma il ferro freddo lo senti nel palmo,
+  la mano sa ancora la forma che ha.
+  Cosa sei sceso a cercare nel bianco,
+  cosa ti resta da chiudere qua.
+
+  L'acqua contata nel fondo dei vetri,
+  sopra il catrame che fuma e che cede.
+  Dentro l'invaso è rimasto il silenzio,
+  ossa di barche, una crosta di sale.
+  Qualcuno all'ombra di calce e persiane
+  ti ha custodito un bicchiere da bere.
+  Sulle colline non cade più niente.
+
+  C'era già scritto sul foglio piegato
+  che non serviva tornare quaggiù.
+  Ma i passi conoscono solo una via.
+
+  Ma il ferro freddo lo senti nel palmo,
+  la mano sa ancora la forma che ha.
+  Cosa sei sceso a cercare nel bianco,
+  cosa ti resta da chiudere qua.
+
+  La mano sa ancora la forma che ha.
+
 Musica (e il testo della canzone): The Runtimers, generati con Lyria 3.5 (Google).
-Copertina: il logo del gioco (CC BY-SA 4.0).
+Copertina: la tavola dipinta del guado di Acquamorta, dalla grafica del gioco (CC BY-SA 4.0).
 
 I brani non sono coperti dalla licenza CC BY-SA 4.0 del gioco: per il loro uso valgono i termini di
 Google per i contenuti generati con Lyria. Si ridistribuiscono come parte del gioco.
 
 Il gioco: https://github.com/Pitz72/il-viaggiatore-favella
+(In inglese: README.txt.)

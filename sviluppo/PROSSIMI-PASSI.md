@@ -34,6 +34,11 @@ Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti 
 >    cielo resta senza voce: Simone, «possiamo tranquillamente lasciar stare». Simone ha ascoltato il nuovo finale D
 >    (`video/sequenza-finale-D_vuoto.mp4`): **«Sì ora è perfetto»** (3 dicembre 2026). Punto chiuso; resta il rilascio, quando lo dice
 >    lui (diario «I finali con la musica sotto e i respiri interi»).
+> 2b. **La schermata della colonna sonora** (Simone, 3 dicembre 2026): fatta lo stesso giorno, su main e non rilasciata. Copertina
+>    nuova con la grafica pittorica, gli otto brani da ascoltare, il testo della canzone (in inglese la traduzione), l'ottavo brano a
+>    48 kHz, il README in inglese. **Resta**: Simone guarda copertina e schermata, e riascolta due versi del testo trascritto («di
+>    calce e persiane», «ti ha custodito»); confermare le scelte della copertina (il verso della canzone, «THE RUNTIMERS» al posto
+>    dei marchi). Diario «La colonna sonora ha una schermata sua».
 > 3. **Il trailer nei materiali**: i video in `video/` (M03) e le otto schermate di `pagine/schermate/` sono di prima della 1.43; con
 >    Simone si decide se rifarli (`strumenti/esporta-trailer.cjs`, `strumenti/schermate.cjs`).
 > 4. **La licenza degli effetti e delle voci ElevenLabs** con l'abbonamento di Simone (oggi fuori dalla licenza libera, «solo uso non
