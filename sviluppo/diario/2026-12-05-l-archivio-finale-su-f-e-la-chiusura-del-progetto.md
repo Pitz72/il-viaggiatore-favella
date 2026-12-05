@@ -47,6 +47,9 @@ cancellazione della cartella di progetto ha chiesto di sentire come avevo capito
   poi tolto dagli originali e dall'archivio del Viaggiatore (Cestino), con `SHA256.txt` e `LEGGIMI-ARCHIVIO.md` corretti e
   l'archivio ricontrollato per intero: 3.688 file su 3.688.
 
+- **Infine la cartella degli originali nel Cestino**, chiesto da Simone: i 62 file rimasti confrontati con l'archivio (impronte uguali), poi
+  il Cestino. Sul computer non resta niente del progetto fuori dalla cartella di progetto, che Simone cancella a mano.
+
 ## Decisioni
 - **Una cartella nuova e completa**, non un'aggiunta a quella del 3 dicembre — perché: una sola cartella deve bastare a riprendere,
   come ha chiesto Simone. Le copie del 22 ottobre e del 3 dicembre restano dove sono.
