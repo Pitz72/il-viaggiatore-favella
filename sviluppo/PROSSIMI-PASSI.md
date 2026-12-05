@@ -11,11 +11,11 @@
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 
 > **Progetto chiuso e archiviato il 5 dicembre 2026** (Simone: concluso definitivamente, salvo bug). Resta attivo solo il repository
-> su GitHub; tutto ciò che GitHub non contiene sta in `F:\Backup\Il Viaggiatore - archivio finale - 2026-12-05\` (3.759 file,
+> su GitHub; tutto ciò che GitHub non contiene sta in `F:\Backup\Il Viaggiatore - archivio finale - 2026-12-05\` (3.688 file,
 > SHA-256 uguali, più il bundle del repository e `LEGGIMI-ARCHIVIO.md`; registro, M19 e movimento del 5 dicembre). **Per riprendere**:
 > clonare `Pitz72/il-viaggiatore-favella`, `pip install lark==1.3.1`, `npm ci --prefix app`, `npm ci --prefix desktop`, e ricopiare
 > dall'archivio nel clone le cartelle fuori da git che servono (`doppiaggio/master/`, `effetti/master/`, `video/`). **Ancora da fare,
-> col via di Simone**: cancellare la cartella di progetto `C:\Users\Utente\Documents\GitHub\IlViaggiatore` e, dopo, correggere il
+> lo fa Simone a mano, dopo aver chiuso Claude**: cancellare la cartella di progetto `C:\Users\Utente\Documents\GitHub\IlViaggiatore` e, dopo, correggere il
 > registro da un clone temporaneo. Una copia fuori dal computer non c'è (`F:` è nello stesso PC).
 
 > **Rilasciata la 1.46.0 il 3 dicembre 2026**, su richiesta di Simone (commit `13ac9c6`, workflow «Rilascio» run `47135626010`, tag

@@ -33,13 +33,32 @@ cancellazione della cartella di progetto ha chiesto di sentire come avevo capito
 - **Prova del clone fresco**: clonato `main` da GitHub in una cartella temporanea, installate le dipendenze e lanciati tutti i
   collaudi della CI (tranne l'esploratore, che non blocca).
 
+- **La cartella Antigravity nel Cestino**, chiesto da Simone («quella veramente non serve»): prima un nuovo confronto dei 603 file
+  con la copia su F: (tutti uguali), poi il Cestino invece della cancellazione definitiva.
+- **Un intruso negli originali.** Simone temeva che `IlViaggiatore-originali` fosse la cartella di un altro progetto che allora si
+  chiamava «Il Viaggiatore». Controllo file per file: ritratti e oggetti di Flow portano i nomi dei personaggi di questo gioco; sette
+  brani di Lyria su otto hanno l'audio identico (MD5 del flusso) a quelli di `app/public/colonna-sonora/`, l'ottavo (`Il_ferro_freddo`)
+  è stato rifatto a 48 kHz nella 1.46.0; le note di memoria sono della vecchia sessione di questo gioco. Ma **`prototipo-2025-04/`
+  è un altro gioco**: il roguelike in JavaScript dell'aprile 2025 (titolo della pagina «The Safe Place - Minimal Roguelike», commit
+  `04e0a10`), il primo *The Safe Place*. Il `LEGGIMI.txt` della cartella non lo cita. I transcript dicono chi ce l'aveva messo: il
+  21 novembre 2026 una sessione di riordino del Desktop aveva spostato `Desktop\IlViaggiatore` lì dentro, per via del nome. Simone ha
+  scelto, a questionario, di spostarlo fra i backup di The Safe Place: copiato in
+  `F:\Backup\TheSafePlace-storico\prototipo-2025-04-IlViaggiatore\` (74 file, impronte uguali, con `SHA256.txt` e `LEGGIMI.txt`),
+  poi tolto dagli originali e dall'archivio del Viaggiatore (Cestino), con `SHA256.txt` e `LEGGIMI-ARCHIVIO.md` corretti e
+  l'archivio ricontrollato per intero: 3.688 file su 3.688.
+
 ## Decisioni
 - **Una cartella nuova e completa**, non un'aggiunta a quella del 3 dicembre — perché: una sola cartella deve bastare a riprendere,
   come ha chiesto Simone. Le copie del 22 ottobre e del 3 dicembre restano dove sono.
 - **Il bundle del repository nell'archivio** (scelta mia, fuori piano, dichiarata a Simone) — perché: costa 150 MB e protegge dal
   caso in cui GitHub non ci fosse più.
 - **La memoria di Claude solo su F:** — perché: sono appunti privati e il repository è pubblico.
-- **Nessuna cancellazione in questa fase** — perché: Simone ha chiesto di fermarsi prima di cancellare e dare il via lui.
+- **La cartella di progetto la cancella Simone a mano**, dopo aver chiuso Claude — perché: con la sessione aperta dentro quella
+  cartella la cancellazione fallirebbe (lo ha fatto notare lui).
+- **Il Cestino, non la cancellazione definitiva**, per Antigravity e per il prototipo — perché: è la via meno distruttiva, e le copie
+  verificate stanno già su F:.
+- **Il prototipo del 2025 fra i backup di The Safe Place** (scelta di Simone) — perché: è quel gioco, e l'archivio del Viaggiatore deve
+  contenere solo il Viaggiatore. La copia del 3 dicembre lo contiene ancora: lasciata com'era.
 
 ## Verifiche
 - SHA-256 di ogni file copiato contro l'originale: 3.759 su 3.759 uguali.
@@ -52,7 +71,7 @@ cancellazione della cartella di progetto ha chiesto di sentire come avevo capito
 - CI su `main` verde (run `47185701868`, 3 dicembre 2026).
 
 ## Questioni aperte
-- **La cancellazione della cartella di progetto** aspetta il via di Simone. Dopo, il registro va corretto da un clone temporaneo
+- **La cancellazione della cartella di progetto** la fa Simone a mano, dopo aver chiuso Claude. Dopo, il registro va corretto da un clone temporaneo
   (le righe che dicono «nel clone» non saranno più vere).
 - `F:` sta nello stesso computer: una copia fuori casa dei master non c'è ancora. Lo decide Simone.
 - Su GitHub restano tre vecchi rami `claude/…`: lasciati come sono.
