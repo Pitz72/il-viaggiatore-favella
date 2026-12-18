@@ -8,8 +8,10 @@
 
 ## Aperto
 
-- **Dopo la 1.46.1** (18 dicembre 2026), due cose per Simone: ascoltare la voce tagliata del muro di Acquamorta, in italiano e in inglese,
-  e sostituire a mano i pacchetti su itch.io. Diario «I bug della diretta con Pixel Debh e la 1.46.1».
+- **Dopo la 1.46.1** (18 dicembre 2026): **chiuso**. Simone ha ascoltato la voce tagliata del muro, in italiano e in inglese («mi sembrano
+  ok»), e ha sostituito su itch.io il portatile e il `.deb`. L'installer e l'AppImage lì sono ancora quelli della 1.46.0, per scelta:
+  si aggiornano da soli da GitHub (cosa scritta nel codice, mai provata su un gioco installato). Diario «I bug della diretta con Pixel
+  Debh e la 1.46.1».
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 

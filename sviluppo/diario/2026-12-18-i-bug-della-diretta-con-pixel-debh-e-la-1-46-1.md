@@ -56,5 +56,8 @@ non si fa posto nella bisaccia.
   stesura stava su una riga sola e usciva dal riquadro: corretta.
 
 ## Questioni aperte
-- **Le due voci tagliate non le ha ancora ascoltate nessuno**: le deve sentire Simone.
-- **I pacchetti su itch.io** vanno sostituiti a mano con quelli della 1.46.1: lo fa Simone.
+- Le due voci tagliate: ascoltate da Simone lo stesso giorno, «mi sembrano ok».
+- I pacchetti su itch.io: Simone ha sostituito il portatile e il `.deb`; nome e peso letti dalla pagina pubblica sono quelli della
+  release `v1.46.1`. Installer e AppImage restano alla 1.46.0, perché si aggiornano da soli da GitHub.
+- **L'aggiornamento automatico** non è mai stato provato su un gioco installato: con la 1.46.0 su itch.io e la 1.46.1 su GitHub è
+  l'occasione per farlo.

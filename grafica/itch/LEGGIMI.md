@@ -58,8 +58,8 @@ ridotte con Pillow. Le schermate sono quelle di `pagine/schermate/` (1600 × 900
 | `Il-Viaggiatore-1.46.0-linux-amd64.deb` | Linux | Linux (.deb) |
 
 Non vanno caricati il `.blockmap` né i `latest*.yml`, che servono solo all'aggiornamento automatico da GitHub. L'installer
-e l'AppImage scaricati da itch.io si aggiornano comunque da GitHub, come quelli della release. A ogni nuova versione i
-pacchetti su itch.io vanno sostituiti a mano.
+e l'AppImage scaricati da itch.io si aggiornano comunque da GitHub, come quelli della release. A ogni nuova versione vanno
+sostituiti a mano almeno il portatile e il `.deb`, che non si aggiornano da soli (fatto con la 1.46.1, il 18 dicembre 2026).
 
 **Tema** (*Edit theme*), coi colori della pagina su GitHub Pages (`pagine/stile.css`): fondo `#0c0a0e`, fondo dei
 riquadri `#15111a`, testo `#ece5d8`, collegamenti e pulsanti `#f2b46d`.
