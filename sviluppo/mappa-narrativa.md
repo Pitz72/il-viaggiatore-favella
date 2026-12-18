@@ -25,12 +25,12 @@ scelta si spegne lì. Una che si legge più avanti è una **conseguenza a distan
 
 | Variabile | Nasce | Si scrive in | Si legge in | Portata |
 |---|---|---|---|---|
-| acqua | storia | sistemi (5), Z1 (3), Z2 (2), Z3 (4), Z4 (1), Z5 (9), Z6 (2) | sistemi (7), Z1 (3), Z2 (2), Z3 (3), Z4 (1), Z5 (11), Z6 (1) | scorta (ovunque) |
+| acqua | storia | sistemi (5), Z1 (3), Z2 (2), Z3 (6), Z4 (1), Z5 (9), Z6 (2) | sistemi (7), Z1 (3), Z2 (2), Z3 (3), Z4 (1), Z5 (11), Z6 (1) | scorta (ovunque) |
 | cibo | storia | sistemi (3), Z1 (1), Z2 (4), Z3 (1), Z4 (2), Z5 (12), Z6 (1) | sistemi (5), Z1 (1), Z2 (2), Z3 (1), Z4 (3), Z5 (2) | scorta (ovunque) |
 | fame | storia | storia (1), sistemi (4), Z1 (1), Z2 (1), Z5 (5), Z6 (1) | storia (1), sistemi (11), Z4 (1) | scorta (ovunque) |
 | generosità | storia | Z2 (1), Z4 (1), Z5 (2) | Z6 (1), Z7 (3) | **a distanza** |
 | sangue | storia | Z2 (1), Z4 (2) | Z5 (10), Z6 (1), Z7 (8) | **a distanza** |
-| sete | storia | storia (1), sistemi (4), Z2 (1), Z3 (6), Z5 (4), Z6 (1), Z7 (1) | storia (1), sistemi (12) | scorta (ovunque) |
+| sete | storia | storia (1), sistemi (4), Z2 (1), Z3 (8), Z5 (4), Z6 (1), Z7 (1) | storia (1), sistemi (12) | scorta (ovunque) |
 | stato della voce del bluff | storia | Z5 (1) | — | letta dall'interfaccia |
 | stato della voce del sangue | storia | Z5 (3) | — | letta dall'interfaccia |
 | stato della voce della generosità | storia | Z5 (3) | — | letta dall'interfaccia |
@@ -47,7 +47,7 @@ scelta si spegne lì. Una che si legge più avanti è una **conseguenza a distan
 | vita del cane | Z2 | Z2 (2) | Z2 (1) | locale |
 | fiducia di iole | Z3 | Z3 (2) | Z3 (3) | locale |
 | stato della condotta | Z3 | Z3 (1) | Z3 (1) | locale |
-| stato della pompa | Z3 | Z3 (2) | Z3 (6), Z7 (2) | **a distanza** |
+| stato della pompa | Z3 | Z3 (4) | Z3 (6), Z7 (2) | **a distanza** |
 | fiducia di vito | Z4 | Z4 (4) | Z4 (5) | locale |
 | stato del bluff | Z4 | Z4 (1) | Z4 (1), Z5 (1), Z6 (1), Z7 (4) | **a distanza** |
 | stato del casello | Z4 | Z4 (5) | Z4 (9) | locale |
@@ -73,6 +73,7 @@ scelta si spegne lì. Una che si legge più avanti è una **conseguenza a distan
 | fiducia di onofrio | Z6 | Z6 (2) | Z6 (6) | locale |
 | stato del discorso di onofrio | Z6 | Z6 (5) | Z6 (1) | locale |
 | stato del discorso di tore | Z6 | Z6 (4) | Z6 (1) | locale |
+| stato del formaggio | Z6 | Z6 (1) | Z6 (1) | locale |
 | stato del lascito | Z6 | Z6 (2) | Z6 (6) | locale |
 | stato del discorso di cosimo | Z7 | Z7 (3) | Z7 (1) | locale |
 | stato del riconoscimento | Z7 | Z7 (4) | Z7 (2) | locale |
@@ -132,7 +133,7 @@ Le cose sono l'altra memoria del viaggio: si prendono in una zona e contano in u
 
 ## 5. In sintesi
 
-- Variabili dichiarate: 56 (di cui 5 scorte del corpo).
+- Variabili dichiarate: 57 (di cui 5 scorte del corpo).
 - **Conseguenze a distanza** (variabili lette in una zona successiva): 13.
   - `generosità`: si scrive in Z2, Z4, Z5, torna in Z6, Z7.
   - `sangue`: si scrive in Z2, Z4, torna in Z5, Z6, Z7.

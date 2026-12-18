@@ -177,6 +177,7 @@ prova("Cosimo, dopo la verità, non ripete l'accusa", t.count("Lo sapevo, che sa
       and "Hai altro da dirmi" in t, t[-200:])
 p = partita("pianoro", acqua=6)
 t = fai(p, "parla con Tore", "formaggio", "…")
+prova("Tore baratta una volta sola (prima, con la sorgente accanto, il cibo non finiva mai)", "formaggio" not in t.split("Che altro?")[-1], t[-160:])
 prova("Tore, dopo il baratto, ricomincia a contare", t.count("Quassù non sale più nessuno") == 1 and "Che altro?" in t, t[-160:])
 p = partita("grotta")
 t = fai(p, "parla con Onofrio", "Cosa è successo", "…")

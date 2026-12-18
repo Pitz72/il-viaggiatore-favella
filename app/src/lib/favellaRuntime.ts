@@ -169,6 +169,8 @@ export interface Anteprima {
   dopo: Record<string, number>;
   /** quanto di ciò che il gesto dà il tetto rimanda indietro: {acqua: 2} */
   sprecato?: Record<string, number>;
+  /** quanto il luogo si riprende a fine turno, oltre ai tetti: {sete: 2} sotto il sole del tratto */
+  logorio?: Record<string, number>;
   esito: StatoPartita;
   dialogo: boolean;
 }

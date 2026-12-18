@@ -12,9 +12,9 @@
  "totale": {
   "parti": 878,
   "parti_a_parte": 193,
-  "minuti": 64.4,
+  "minuti": 64.3,
   "minuti_a_parte": 13.1,
-  "mb": 14.94,
+  "mb": 14.93,
   "mb_a_parte": 3.09
  },
  "blocchi": {
@@ -27,7 +27,7 @@
    "al_massimo_db_in_meno": 0.0,
    "secondi": 34.4,
    "cartella": "elevenlabs",
-   "lufs_dopo": -23.3,
+   "lufs_dopo": -23.2,
    "picco_vero_dbtp": -4.4,
    "kb": 143
   },
@@ -73,14 +73,14 @@
   "iole": {
    "voce": "Iole",
    "parti": 12,
-   "lufs_prima": -26.0,
-   "guadagno_db": 3.0,
+   "lufs_prima": -26.1,
+   "guadagno_db": 3.1,
    "parti_alzate_di_meno": 0,
    "al_massimo_db_in_meno": 0.0,
    "secondi": 56.6,
    "cartella": "elevenlabs",
-   "lufs_dopo": -23.7,
-   "picco_vero_dbtp": -3.7,
+   "lufs_dopo": -23.6,
+   "picco_vero_dbtp": -3.4,
    "kb": 229
   },
   "narratore-a": {
@@ -199,10 +199,10 @@
    "guadagno_db": -1.2,
    "parti_alzate_di_meno": 0,
    "al_massimo_db_in_meno": 0.0,
-   "secondi": 288.8,
-   "lufs_dopo": -23.6,
+   "secondi": 286.6,
+   "lufs_dopo": -23.5,
    "picco_vero_dbtp": -1.2,
-   "kb": 1081
+   "kb": 1072
   },
   "narratore-k": {
    "voce": "narratore",
@@ -250,7 +250,7 @@
    "al_massimo_db_in_meno": 0.0,
    "secondi": 36.6,
    "cartella": "elevenlabs",
-   "lufs_dopo": -23.6,
+   "lufs_dopo": -23.5,
    "picco_vero_dbtp": -5.8,
    "kb": 141
   },
@@ -263,7 +263,7 @@
    "al_massimo_db_in_meno": 0.0,
    "secondi": 98.6,
    "cartella": "elevenlabs",
-   "lufs_dopo": -23.3,
+   "lufs_dopo": -23.4,
    "picco_vero_dbtp": -4.9,
    "kb": 411
   },
@@ -296,14 +296,14 @@
   "rocco": {
    "voce": "Rocco",
    "parti": 5,
-   "lufs_prima": -20.9,
-   "guadagno_db": -2.1,
+   "lufs_prima": -20.8,
+   "guadagno_db": -2.2,
    "parti_alzate_di_meno": 0,
    "al_massimo_db_in_meno": 0.0,
    "secondi": 15.8,
    "cartella": "elevenlabs",
    "lufs_dopo": -23.3,
-   "picco_vero_dbtp": -3.1,
+   "picco_vero_dbtp": -3.2,
    "kb": 63
   },
   "rosaria": {

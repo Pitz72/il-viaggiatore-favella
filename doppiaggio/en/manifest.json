@@ -329,7 +329,7 @@
    ]
   },
   "narratore-e": {
-   "minuti_stimati": 9.5,
+   "minuti_stimati": 9.4,
    "parti": [
     "862b6899",
     "68fd7abb",
@@ -410,13 +410,13 @@
     "ff2ccbfa",
     "e9329030",
     "81823e66",
-    "0ec48b38",
-    "617fa5d4"
+    "0ec48b38"
    ]
   },
   "narratore-f": {
    "minuti_stimati": 9.5,
    "parti": [
+    "617fa5d4",
     "18b17c78",
     "d5ef02ac",
     "c4e0b29f",
@@ -458,7 +458,7 @@
     "831f2130",
     "338fb1e0",
     "45f21503",
-    "4265c05b",
+    "58512b29",
     "04d12721",
     "cc6504ce",
     "8cef4922",
@@ -1145,7 +1145,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 99,
+     "riga": 101,
      "tipo": "messaggio"
     }
    ],
@@ -1166,7 +1166,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 100,
+     "riga": 102,
      "tipo": "messaggio"
     }
    ],
@@ -1187,7 +1187,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 102,
+     "riga": 104,
      "tipo": "messaggio"
     }
    ],
@@ -1208,12 +1208,12 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 103,
+     "riga": 105,
      "tipo": "messaggio"
     },
     {
      "file": "sistemi.fav",
-     "riga": 114,
+     "riga": 116,
      "tipo": "messaggio"
     }
    ],
@@ -1234,12 +1234,12 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 103,
+     "riga": 105,
      "tipo": "finale"
     },
     {
      "file": "sistemi.fav",
-     "riga": 114,
+     "riga": 116,
      "tipo": "finale"
     }
    ],
@@ -1260,7 +1260,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 105,
+     "riga": 107,
      "tipo": "messaggio"
     }
    ],
@@ -1281,7 +1281,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 106,
+     "riga": 108,
      "tipo": "messaggio"
     }
    ],
@@ -1302,7 +1302,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 108,
+     "riga": 110,
      "tipo": "messaggio"
     }
    ],
@@ -1323,12 +1323,12 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 109,
+     "riga": 111,
      "tipo": "messaggio"
     },
     {
      "file": "sistemi.fav",
-     "riga": 115,
+     "riga": 117,
      "tipo": "messaggio"
     }
    ],
@@ -1349,12 +1349,12 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 109,
+     "riga": 111,
      "tipo": "finale"
     },
     {
      "file": "sistemi.fav",
-     "riga": 115,
+     "riga": 117,
      "tipo": "finale"
     }
    ],
@@ -1375,7 +1375,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 116,
+     "riga": 118,
      "tipo": "messaggio"
     }
    ],
@@ -1396,7 +1396,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 116,
+     "riga": 118,
      "tipo": "finale"
     }
    ],
@@ -1417,7 +1417,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 124,
+     "riga": 126,
      "tipo": "messaggio"
     }
    ],
@@ -1438,7 +1438,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 127,
+     "riga": 129,
      "tipo": "messaggio"
     }
    ],
@@ -1459,7 +1459,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 128,
+     "riga": 130,
      "tipo": "messaggio"
     }
    ],
@@ -1569,7 +1569,7 @@
     },
     {
      "file": "z6-colline.fav",
-     "riga": 32,
+     "riga": 36,
      "tipo": "descrizione"
     }
    ],
@@ -3388,6 +3388,11 @@
      "file": "z3-invaso.fav",
      "riga": 58,
      "tipo": "descrizione"
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 146,
+     "tipo": "messaggio"
     }
    ],
    "italiano_ids": [
@@ -3981,6 +3986,11 @@
      "file": "z3-invaso.fav",
      "riga": 138,
      "tipo": "messaggio"
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 144,
+     "tipo": "messaggio"
     }
    ],
    "italiano_ids": [
@@ -4001,6 +4011,11 @@
     {
      "file": "z3-invaso.fav",
      "riga": 139,
+     "tipo": "messaggio"
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 145,
      "tipo": "messaggio"
     }
    ],
@@ -4063,7 +4078,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 143,
+     "riga": 148,
      "tipo": "messaggio"
     }
    ],
@@ -4084,7 +4099,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 144,
+     "riga": 149,
      "tipo": "messaggio"
     }
    ],
@@ -4105,7 +4120,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 145,
+     "riga": 150,
      "tipo": "messaggio"
     }
    ],
@@ -4126,7 +4141,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 150,
+     "riga": 155,
      "tipo": "descrizione"
     }
    ],
@@ -4147,7 +4162,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 153,
+     "riga": 158,
      "tipo": "dialogo"
     }
    ],
@@ -4168,7 +4183,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 154,
+     "riga": 159,
      "tipo": "opzione"
     }
    ],
@@ -4189,7 +4204,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 155,
+     "riga": 160,
      "tipo": "opzione"
     }
    ],
@@ -4210,7 +4225,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 156,
+     "riga": 161,
      "tipo": "opzione"
     }
    ],
@@ -4231,7 +4246,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 158,
+     "riga": 163,
      "tipo": "dialogo"
     }
    ],
@@ -4252,7 +4267,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 161,
+     "riga": 166,
      "tipo": "dialogo"
     }
    ],
@@ -4273,7 +4288,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 161,
+     "riga": 166,
      "tipo": "dialogo"
     }
    ],
@@ -4294,7 +4309,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 166,
+     "riga": 171,
      "tipo": "messaggio"
     }
    ],
@@ -4315,7 +4330,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 167,
+     "riga": 172,
      "tipo": "messaggio"
     }
    ],
@@ -4336,7 +4351,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 170,
+     "riga": 175,
      "tipo": "messaggio"
     }
    ],
@@ -4357,7 +4372,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 173,
+     "riga": 178,
      "tipo": "messaggio"
     }
    ],
@@ -4378,7 +4393,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 174,
+     "riga": 179,
      "tipo": "messaggio"
     }
    ],
@@ -4399,7 +4414,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 174,
+     "riga": 179,
      "tipo": "messaggio"
     }
    ],
@@ -4420,7 +4435,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 180,
+     "riga": 185,
      "tipo": "messaggio"
     }
    ],
@@ -5154,7 +5169,7 @@
     },
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio"
     }
    ],
@@ -8849,7 +8864,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 23,
+     "riga": 27,
      "tipo": "descrizione"
     }
    ],
@@ -8870,7 +8885,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 26,
+     "riga": 30,
      "tipo": "descrizione"
     }
    ],
@@ -8891,7 +8906,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 26,
+     "riga": 30,
      "tipo": "descrizione"
     }
    ],
@@ -8912,7 +8927,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 29,
+     "riga": 33,
      "tipo": "descrizione"
     }
    ],
@@ -8933,7 +8948,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 29,
+     "riga": 33,
      "tipo": "descrizione"
     }
    ],
@@ -8954,7 +8969,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 32,
+     "riga": 36,
      "tipo": "descrizione"
     }
    ],
@@ -8975,7 +8990,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 35,
+     "riga": 39,
      "tipo": "descrizione"
     }
    ],
@@ -8996,7 +9011,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 38,
+     "riga": 42,
      "tipo": "descrizione"
     }
    ],
@@ -9017,7 +9032,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 38,
+     "riga": 42,
      "tipo": "descrizione"
     }
    ],
@@ -9038,7 +9053,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 52,
+     "riga": 56,
      "tipo": "posto"
     }
    ],
@@ -9059,7 +9074,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 53,
+     "riga": 57,
      "tipo": "descrizione"
     }
    ],
@@ -9080,7 +9095,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 58,
+     "riga": 62,
      "tipo": "posto"
     }
    ],
@@ -9101,7 +9116,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 59,
+     "riga": 63,
      "tipo": "descrizione"
     }
    ],
@@ -9122,7 +9137,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 65,
+     "riga": 69,
      "tipo": "descrizione"
     }
    ],
@@ -9143,7 +9158,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 69,
+     "riga": 73,
      "tipo": "descrizione"
     }
    ],
@@ -9164,7 +9179,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 74,
+     "riga": 78,
      "tipo": "descrizione"
     }
    ],
@@ -9185,7 +9200,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 77,
+     "riga": 81,
      "tipo": "dialogo"
     }
    ],
@@ -9206,7 +9221,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 78,
+     "riga": 82,
      "tipo": "dialogo"
     }
    ],
@@ -9227,7 +9242,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 79,
+     "riga": 83,
      "tipo": "opzione"
     }
    ],
@@ -9248,7 +9263,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 80,
+     "riga": 84,
      "tipo": "opzione"
     }
    ],
@@ -9269,7 +9284,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 81,
+     "riga": 85,
      "tipo": "opzione"
     }
    ],
@@ -9290,7 +9305,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 82,
+     "riga": 86,
      "tipo": "opzione"
     }
    ],
@@ -9311,7 +9326,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 83,
+     "riga": 87,
      "tipo": "opzione"
     }
    ],
@@ -9332,7 +9347,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 84,
+     "riga": 88,
      "tipo": "opzione"
     }
    ],
@@ -9353,12 +9368,12 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 87,
+     "riga": 91,
      "tipo": "dialogo"
     }
    ],
@@ -9379,12 +9394,12 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo"
     }
    ],
@@ -9405,7 +9420,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo"
     }
    ],
@@ -9426,7 +9441,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 88,
+     "riga": 92,
      "tipo": "opzione"
     }
    ],
@@ -9447,7 +9462,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 91,
+     "riga": 95,
      "tipo": "dialogo"
     }
    ],
@@ -9468,7 +9483,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo"
     }
    ],
@@ -9489,12 +9504,12 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo"
     }
    ],
@@ -9515,12 +9530,12 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 95,
+     "riga": 99,
      "tipo": "opzione"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 97,
+     "riga": 101,
      "tipo": "opzione"
     }
    ],
@@ -9541,7 +9556,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo"
     }
    ],
@@ -9562,7 +9577,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo"
     }
    ],
@@ -9583,7 +9598,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 102,
+     "riga": 106,
      "tipo": "dialogo"
     }
    ],
@@ -9604,7 +9619,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 104,
+     "riga": 108,
      "tipo": "opzione"
     }
    ],
@@ -9625,7 +9640,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 105,
+     "riga": 109,
      "tipo": "opzione"
     }
    ],
@@ -9646,7 +9661,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 106,
+     "riga": 110,
      "tipo": "opzione"
     }
    ],
@@ -9667,7 +9682,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo"
     }
    ],
@@ -9688,12 +9703,12 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo"
     }
    ],
@@ -9714,7 +9729,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo"
     }
    ],
@@ -9735,7 +9750,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 115,
+     "riga": 119,
      "tipo": "descrizione"
     }
    ],
@@ -9756,7 +9771,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 118,
+     "riga": 122,
      "tipo": "dialogo"
     }
    ],
@@ -9777,7 +9792,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo"
     }
    ],
@@ -9798,22 +9813,22 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 121,
+     "riga": 125,
      "tipo": "dialogo"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 122,
+     "riga": 126,
      "tipo": "dialogo"
     }
    ],
@@ -9834,7 +9849,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo"
     }
    ],
@@ -9855,7 +9870,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 123,
+     "riga": 127,
      "tipo": "opzione"
     }
    ],
@@ -9876,7 +9891,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 124,
+     "riga": 128,
      "tipo": "opzione"
     }
    ],
@@ -9897,7 +9912,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 125,
+     "riga": 129,
      "tipo": "opzione"
     }
    ],
@@ -9918,7 +9933,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 126,
+     "riga": 130,
      "tipo": "opzione"
     }
    ],
@@ -9939,7 +9954,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 128,
+     "riga": 132,
      "tipo": "dialogo"
     }
    ],
@@ -9960,7 +9975,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 131,
+     "riga": 135,
      "tipo": "dialogo"
     }
    ],
@@ -9981,7 +9996,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 138,
+     "riga": 142,
      "tipo": "messaggio"
     }
    ],
@@ -10002,7 +10017,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 141,
+     "riga": 145,
      "tipo": "messaggio"
     }
    ],
@@ -10023,17 +10038,17 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 142,
+     "riga": 146,
      "tipo": "messaggio"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio"
     },
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio"
     }
    ],
@@ -10054,7 +10069,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 142,
+     "riga": 146,
      "tipo": "messaggio"
     }
    ],
@@ -10075,7 +10090,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio"
     }
    ],
@@ -10096,7 +10111,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio"
     }
    ],
@@ -10117,7 +10132,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio"
     }
    ],
@@ -10138,7 +10153,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 148,
+     "riga": 152,
      "tipo": "messaggio"
     }
    ],
@@ -10685,7 +10700,7 @@
    "voce": "narratore",
    "categoria": "testo",
    "zona": "z7",
-   "blocco": "narratore-e",
+   "blocco": "narratore-f",
    "testo": "The letter is over there among the stones: pick it up first.",
    "parole": 12,
    "italiano": [
@@ -11370,7 +11385,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 114,
+     "riga": 115,
      "tipo": "messaggio"
     }
    ],
@@ -11391,7 +11406,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 117,
+     "riga": 118,
      "tipo": "messaggio"
     }
    ],
@@ -11412,7 +11427,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 118,
+     "riga": 119,
      "tipo": "messaggio"
     }
    ],
@@ -11433,7 +11448,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 119,
+     "riga": 120,
      "tipo": "messaggio"
     }
    ],
@@ -11454,7 +11469,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 120,
+     "riga": 121,
      "tipo": "messaggio"
     }
    ],
@@ -11475,7 +11490,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 123,
+     "riga": 124,
      "tipo": "messaggio"
     }
    ],
@@ -11496,7 +11511,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 124,
+     "riga": 125,
      "tipo": "messaggio"
     }
    ],
@@ -11517,7 +11532,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 125,
+     "riga": 126,
      "tipo": "messaggio"
     }
    ],
@@ -11538,7 +11553,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 128,
+     "riga": 129,
      "tipo": "messaggio"
     }
    ],
@@ -11559,7 +11574,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 128,
+     "riga": 129,
      "tipo": "messaggio"
     }
    ],
@@ -11580,7 +11595,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio"
     }
    ],
@@ -11588,25 +11603,25 @@
     "ba8da1ac"
    ]
   },
-  "4265c05b": {
+  "58512b29": {
    "voce": "narratore",
    "categoria": "testo",
    "zona": "z7",
    "blocco": "narratore-f",
-   "testo": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours, dated three days ago. The charcoal is still on the windowsill.",
-   "parole": 40,
+   "testo": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours. The charcoal is still on the windowsill.",
+   "parole": 36,
    "italiano": [
-    "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale."
+    "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale."
    ],
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 130,
+     "riga": 131,
      "tipo": "messaggio"
     }
    ],
    "italiano_ids": [
-    "d27749b6"
+    "484629e2"
    ]
   },
   "04d12721": {
@@ -11622,7 +11637,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11643,7 +11658,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11664,7 +11679,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11685,7 +11700,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11706,7 +11721,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11727,7 +11742,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11748,7 +11763,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11769,7 +11784,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11790,7 +11805,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11811,7 +11826,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo"
     }
    ],
@@ -11832,7 +11847,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 143,
+     "riga": 144,
      "tipo": "messaggio"
     }
    ],
@@ -11853,7 +11868,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 143,
+     "riga": 144,
      "tipo": "finale"
     }
    ],
@@ -11874,7 +11889,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 145,
+     "riga": 146,
      "tipo": "messaggio"
     }
    ],
@@ -11895,7 +11910,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 145,
+     "riga": 146,
      "tipo": "finale"
     }
    ],
@@ -11916,7 +11931,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 148,
+     "riga": 149,
      "tipo": "messaggio"
     }
    ],
@@ -11937,7 +11952,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 148,
+     "riga": 149,
      "tipo": "finale"
     }
    ],
@@ -11958,7 +11973,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 151,
+     "riga": 152,
      "tipo": "messaggio"
     }
    ],
@@ -11979,7 +11994,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 151,
+     "riga": 152,
      "tipo": "finale"
     }
    ],
@@ -12000,7 +12015,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 154,
+     "riga": 155,
      "tipo": "messaggio"
     }
    ],
@@ -12021,7 +12036,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 154,
+     "riga": 155,
      "tipo": "finale"
     }
    ],
@@ -12042,7 +12057,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 157,
+     "riga": 158,
      "tipo": "messaggio"
     }
    ],
@@ -12063,7 +12078,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 157,
+     "riga": 158,
      "tipo": "finale"
     }
    ],
@@ -13310,7 +13325,7 @@
   "1921e11e": "831f2130",
   "fecb797b": "338fb1e0",
   "ba8da1ac": "45f21503",
-  "d27749b6": "4265c05b",
+  "484629e2": "58512b29",
   "7ee0a37f": "04d12721",
   "caa2be51": "cc6504ce",
   "7ca293dd": "8cef4922",
@@ -13740,7 +13755,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 99,
+   "riga": 101,
    "tipo": "messaggio",
    "it": "La lingua ti si incolla al palato.",
    "en": "Your tongue sticks to the roof of your mouth.",
@@ -13753,7 +13768,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 100,
+   "riga": 102,
    "tipo": "messaggio",
    "it": "Hai la lingua impastata. Devi bere.",
    "en": "Your tongue is furred. You need to drink.",
@@ -13766,7 +13781,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 102,
+   "riga": 104,
    "tipo": "messaggio",
    "it": "Le mani tremano, la vista si stringe ai bordi. (BEVI.)",
    "en": "Your hands shake, your vision narrows at the edges. (DRINK.)",
@@ -13783,7 +13798,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 103,
+   "riga": 105,
    "tipo": "messaggio",
    "it": "Le gambe cedono sul ciglio della strada. Da terra, i sassi scottano più dell'aria.",
    "en": "Your legs give way at the side of the road. From the ground, the stones are hotter than the air.",
@@ -13796,7 +13811,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 103,
+   "riga": 105,
    "tipo": "finale",
    "it": "La sete ti ha avuto prima di casa.",
    "en": "Thirst got you before home did.",
@@ -13809,7 +13824,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 105,
+   "riga": 107,
    "tipo": "messaggio",
    "it": "Lo stomaco brontola. (MANGIA.)",
    "en": "Your stomach growls. (EAT.)",
@@ -13826,7 +13841,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 106,
+   "riga": 108,
    "tipo": "messaggio",
    "it": "Lo stomaco ti si è chiuso. (MANGIA, se hai di che.)",
    "en": "Your stomach has closed up. (EAT, if you have anything.)",
@@ -13843,7 +13858,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 108,
+   "riga": 110,
    "tipo": "messaggio",
    "it": "La debolezza ti rallenta i passi. (MANGIA.)",
    "en": "Weakness slows your steps. (EAT.)",
@@ -13860,7 +13875,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 109,
+   "riga": 111,
    "tipo": "messaggio",
    "it": "Non hai più la forza di rialzarti.",
    "en": "You no longer have the strength to get up.",
@@ -13873,7 +13888,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 109,
+   "riga": 111,
    "tipo": "finale",
    "it": "La fame ti ha fermato lungo la strada.",
    "en": "Hunger stopped you on the road.",
@@ -13886,7 +13901,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 114,
+   "riga": 116,
    "tipo": "messaggio",
    "it": "Le gambe cedono sul ciglio della strada. Da terra, i sassi scottano più dell'aria.",
    "en": "Your legs give way at the side of the road. From the ground, the stones are hotter than the air.",
@@ -13899,7 +13914,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 114,
+   "riga": 116,
    "tipo": "finale",
    "it": "La sete ti ha avuto prima di casa.",
    "en": "Thirst got you before home did.",
@@ -13912,7 +13927,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 115,
+   "riga": 117,
    "tipo": "messaggio",
    "it": "Non hai più la forza di rialzarti.",
    "en": "You no longer have the strength to get up.",
@@ -13925,7 +13940,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 115,
+   "riga": 117,
    "tipo": "finale",
    "it": "La fame ti ha fermato lungo la strada.",
    "en": "Hunger stopped you on the road.",
@@ -13938,7 +13953,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 116,
+   "riga": 118,
    "tipo": "messaggio",
    "it": "Ti accasci, e non riparti più.",
    "en": "You sink down, and you don't set off again.",
@@ -13951,7 +13966,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 116,
+   "riga": 118,
    "tipo": "finale",
    "it": "Il viaggio finisce qui.",
    "en": "The journey ends here.",
@@ -13964,7 +13979,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 124,
+   "riga": 126,
    "tipo": "messaggio",
    "it": "Il corpo, per una volta, non chiede niente. Ti senti un poco più in forze.",
    "en": "Your body, for once, asks for nothing. You feel a little stronger.",
@@ -13977,7 +13992,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 127,
+   "riga": 129,
    "tipo": "messaggio",
    "it": "Tanica e damigiana sono piene fino all'orlo: il resto lo lasci andare.",
    "en": "The jerrycan and the demijohn are full to the brim: you let the rest go.",
@@ -13990,7 +14005,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 128,
+   "riga": 130,
    "tipo": "messaggio",
    "it": "La tanica è piena fino all'orlo: il resto lo lasci andare.",
    "en": "The jerrycan is full to the brim: you let the rest go.",
@@ -14003,7 +14018,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 133,
+   "riga": 135,
    "tipo": "messaggio",
    "it": "Vita [vita]/10 · Sete [sete] · Fame [fame] · Acqua [acqua] · Cibo [cibo]",
    "en": "Life [vita]/10 · Thirst [sete] · Hunger [fame] · Water [acqua] · Food [cibo]",
@@ -15828,7 +15843,46 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 143,
+   "riga": 144,
+   "tipo": "messaggio",
+   "it": "Leghi il filtro alla bocca della pompa e tiri lo stantuffo: viene su un'acqua torbida che si schiarisce nella tela. Ci sciogli una pastiglia, aspetti che il cloro lavori. Poi bevi a lungo, e riempi tanica e damigiana fino all'orlo. Per una volta, hai acqua da non contare.",
+   "en": "You tie the filter over the pump's mouth and pull the plunger: up comes cloudy water that clears in the cloth. You dissolve a tablet in it and wait for the chlorine to work. Then you drink for a long while, and fill the jerrycan and the demijohn to the brim. For once, you have water you don't need to count.",
+   "parti": [
+    {
+     "voce": "narratore",
+     "id": "0753ca6f"
+    }
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 145,
+   "tipo": "messaggio",
+   "it": "Leghi il filtro alla bocca della pompa e tiri lo stantuffo: l'acqua si schiarisce nella tela. Ci sciogli una pastiglia, aspetti. Poi bevi a lungo e riempi la tanica fino all'orlo. Acqua vera, finalmente.",
+   "en": "You tie the filter over the pump's mouth and pull the plunger: the water clears in the cloth. You dissolve a tablet in it, and wait. Then you drink for a long while and fill the jerrycan to the brim. Real water, at last.",
+   "parti": [
+    {
+     "voce": "narratore",
+     "id": "98f5b4b8"
+    }
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 146,
+   "tipo": "messaggio",
+   "it": "Una calza di tela gonfia di carbone tritato e sabbia. Toglie il torbido e parte del sale, ma da sola non basta a togliere il veleno: ci vuole anche il trattamento.",
+   "en": "A cloth sock stuffed with crushed charcoal and sand. It takes out the murk and some of the salt, but on its own it won't take out the poison: the water needs treating as well.",
+   "parti": [
+    {
+     "voce": "narratore",
+     "id": "498d8af6"
+    }
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 148,
    "tipo": "messaggio",
    "it": "Tiri lo stantuffo e lasci colare l'acqua nel filtro, adagio. Senza pastiglie sa di ferro e di sale, ma passa. Iole non alza gli occhi.",
    "en": "You pull the plunger and let the water run through the filter, slowly. Without tablets it tastes of iron and salt, but it goes down. Iole doesn't look up.",
@@ -15841,7 +15895,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 144,
+   "riga": 149,
    "tipo": "messaggio",
    "it": "La tanica è ancora buona. Quest'acqua di ferro la tieni per quando servirà davvero.",
    "en": "The jerrycan still holds enough. You keep this iron water for when it's really needed.",
@@ -15854,7 +15908,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 145,
+   "riga": 150,
    "tipo": "messaggio",
    "it": "Senza filtro né trattamento, la pompa tira su solo veleno salato.",
    "en": "Without a filter or treatment, the pump brings up nothing but salt poison.",
@@ -15867,7 +15921,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 150,
+   "riga": 155,
    "tipo": "descrizione",
    "it": "Un uomo cotto dal sole e dal sale, le labbra spaccate che parlano a fatica. Raccoglie cristalli come se fossero ancora soldi. Beve di nascosto dalle pozze, e si vede.",
    "en": "A man baked by sun and salt, his split lips barely able to talk. He gathers crystals as if they were still money. He drinks from the pools on the sly, and it shows.",
@@ -15880,7 +15934,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 153,
+   "riga": 158,
    "tipo": "dialogo",
    "it": "«Acqua? Qui non si chiede acqua.» Ride, e le croste delle labbra si aprono. «C'è il sale. Quello sì. Quello non finisce mai.»",
    "en": "“Water? Nobody asks for water here.” He laughs, and the crusts on his lips split open. “There's salt. That, yes. That never runs out.”",
@@ -15901,7 +15955,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 154,
+   "riga": 159,
    "tipo": "opzione",
    "it": "Quella pozza in fondo sembra più chiara: si beve?",
    "en": "That pool at the far end looks clearer: can you drink it?",
@@ -15914,7 +15968,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 155,
+   "riga": 160,
    "tipo": "opzione",
    "it": "Stai bevendo dalle pozze, vero?",
    "en": "You've been drinking from the pools, haven't you?",
@@ -15927,7 +15981,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 156,
+   "riga": 161,
    "tipo": "opzione",
    "it": "Tieniti il sale.",
    "en": "Keep your salt.",
@@ -15940,7 +15994,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 158,
+   "riga": 163,
    "tipo": "dialogo",
    "it": "«Quella? Quella è buona.» Ti guarda di sottecchi, troppo svelto. «Più in là è meno salata, fidati. Bevi e cammini meglio.»",
    "en": "“That one? That one's good.” He glances at you sideways, too quick. “Further out it's less salty, trust me. Drink and you'll walk better.”",
@@ -15961,7 +16015,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 159,
+   "riga": 164,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -15969,7 +16023,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 161,
+   "riga": 166,
    "tipo": "dialogo",
    "it": "Si passa la lingua sulle croste. «Una volta che cominci, non smetti. La sete dopo è peggio. Ma intanto è acqua, no?» Non aspetta risposta.",
    "en": "He runs his tongue over the crusts. “Once you start, you don't stop. The thirst afterwards is worse. But for now it's water, isn't it?” He doesn't wait for an answer.",
@@ -15990,7 +16044,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 162,
+   "riga": 167,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -15998,7 +16052,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 166,
+   "riga": 171,
    "tipo": "messaggio",
    "it": "Ti inginocchi e bevi a mani giunte dalla pozza. Per un attimo è sollievo. Poi il sale ti chiude la gola peggio di prima, e lo stomaco si torce in un crampo.",
    "en": "You kneel and drink from the pool with cupped hands. For a moment it's relief. Then the salt closes your throat worse than before, and your stomach twists into a cramp.",
@@ -16011,7 +16065,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 167,
+   "riga": 172,
    "tipo": "messaggio",
    "it": "Non c'è acqua salmastra qui a portata di mano.",
    "en": "There's no brackish water to hand here.",
@@ -16024,7 +16078,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 170,
+   "riga": 175,
    "tipo": "messaggio",
    "it": "Il riverbero del sale ti cuoce gli occhi; la gola si secca solo a stare qui.",
    "en": "The glare off the salt burns your eyes; your throat dries out just from standing here.",
@@ -16037,7 +16091,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 173,
+   "riga": 178,
    "tipo": "messaggio",
    "it": "La condotta scende verso la statale, ma di là c'è una traversata peggiore di quella alle spalle. Con la tanica com'è adesso, non arrivi a metà. Fa' prima funzionare la pompa.",
    "en": "The culvert runs down towards the main road, but beyond it lies a crossing worse than the one behind you. With the jerrycan as it is now, you won't make it halfway. Get the pump working first.",
@@ -16050,7 +16104,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 174,
+   "riga": 179,
    "tipo": "messaggio",
    "it": "Hai fatto funzionare la pompa, ma ti sei già bevuto mezza tanica. Riempila alla pompa (ATTINGI), prima di scendere.",
    "en": "You've got the pump working, but you've already drunk half the jerrycan. Fill it at the pump (DRAW WATER) before you go down.",
@@ -16071,7 +16125,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 180,
+   "riga": 185,
    "tipo": "messaggio",
    "it": "Ti cali nella condotta con la tanica piena e pesante d'acqua vera. L'invaso morto resta dietro, bianco e fermo. Davanti, la statale, e chi la tiene.",
    "en": "You lower yourself into the culvert with the jerrycan full and heavy with real water. The dead reservoir stays behind, white and still. Ahead, the main road, and whoever holds it.",
@@ -19303,7 +19357,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 23,
+   "riga": 27,
    "tipo": "descrizione",
    "it": "La mulattiera si fa ripida tra muretti a secco crollati. Il fiato si accorcia, la pietra rimanda il caldo del giorno e già promette il freddo della notte. A NORD si sale a un pianoro; a EST una cappella diroccata; a SUD si ridiscende al paese.",
    "en": "The mule track turns steep between collapsed dry-stone walls. Your breath shortens; the stone gives back the heat of the day and already promises the cold of the night. NORTH, up to a plateau; EAST, a ruined chapel; SOUTH, back down to the village.",
@@ -19316,7 +19370,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 26,
+   "riga": 30,
    "tipo": "descrizione",
    "it": "Un pianoro di ginestra e roccia, il vento che non smette. TORE muove poche pecore tra le pietre, l'ultimo che lavora la terra alta. (PARLA CON Tore.) A OVEST una grotta abitata; a EST una sorgente; a NORD il valico verso il guado; a SUD il sentiero.",
    "en": "A plateau of broom and rock, and a wind that never stops. TORE moves a few sheep among the stones, the last one working the high ground. (TALK TO Tore.) WEST, a cave someone lives in; EAST, a spring; NORTH, the pass towards the ford; SOUTH, the path.",
@@ -19337,7 +19391,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 29,
+   "riga": 33,
    "tipo": "descrizione",
    "it": "Una grotta chiusa da un muro a secco e una porta di tavole. Dentro, al buio, ONOFRIO: barba lunga, occhi fermi, un coltellino che lavora un pezzo di legno. (PARLA CON Onofrio.) Si esce a EST.",
    "en": "A cave closed off by a dry-stone wall and a plank door. Inside, in the dark, ONOFRIO: long beard, steady eyes, a penknife working a piece of wood. (TALK TO Onofrio.) Out EAST.",
@@ -19358,7 +19412,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 32,
+   "riga": 36,
    "tipo": "descrizione",
    "it": "Una vena d'acqua che esce dalla roccia e sparisce tra i sassi, fredda, viva, dimenticata da tutti tranne le bestie. (ATTINGI per riempire la tanica.) Si torna a OVEST.",
    "en": "A vein of water that comes out of the rock and disappears among the stones, cold, alive, forgotten by everyone but the animals. (DRAW WATER to fill the jerrycan.) Back WEST.",
@@ -19379,7 +19433,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 35,
+   "riga": 39,
    "tipo": "descrizione",
    "it": "Una cappella senza tetto, l'altare spaccato, le panche ribaltate. Si torna a OVEST.",
    "en": "A chapel with no roof, the altar split, the pews overturned. Back WEST.",
@@ -19392,7 +19446,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 38,
+   "riga": 42,
    "tipo": "descrizione",
    "it": "Il punto più alto della salita. Di qua le colline finiscono e il terreno ricomincia a scendere, verso un greto e un guado. Oltre, lo sai, c'è Acquamorta. (Al guado: USA LA LETTERA SU Cosimo; col fucile, ATTACCA Cosimo o LASCIA IL FUCILE.) A NORD si scende al guado; a SUD il pianoro.",
    "en": "The highest point of the climb. Here the hills end and the ground starts to fall again, towards a riverbed and a ford. Beyond it, you know, is Acquamorta. (At the ford: USE the LETTER ON Cosimo; with the shotgun, ATTACK Cosimo or DROP the SHOTGUN.) NORTH, down to the ford; SOUTH, the plateau.",
@@ -19413,7 +19467,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 52,
+   "riga": 56,
    "tipo": "posto",
    "it": "In una fessura del muro, un SANTINO consunto.",
    "en": "In a crack in the wall, a worn HOLY CARD.",
@@ -19426,7 +19480,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 53,
+   "riga": 57,
    "tipo": "descrizione",
    "it": "Un santino di carta, la figura sbiadita fino a non riconoscersi. Dietro, a matita, un nome da bambino, il tuo cognome e due date troppo vicine.",
    "en": "A paper holy card, the figure faded beyond recognition. On the back, in pencil, a child's name, your surname and two dates too close together.",
@@ -19439,7 +19493,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 58,
+   "riga": 62,
    "tipo": "posto",
    "it": "Sull'unica panca rimasta in piedi, una COPERTA di lana piegata da qualcuno che non è più tornato a prenderla.",
    "en": "On the only pew still standing, a wool BLANKET, folded by someone who never came back for it.",
@@ -19452,7 +19506,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 59,
+   "riga": 63,
    "tipo": "descrizione",
    "it": "Una coperta di lana grezza, che sa di fumo. Lassù, di notte, vale più del pane.",
    "en": "A blanket of coarse wool that smells of smoke. Up there, at night, it's worth more than bread.",
@@ -19465,7 +19519,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 65,
+   "riga": 69,
    "tipo": "descrizione",
    "it": "La lettera che Cosimo scrisse e non spedì mai. La grafia parte ferma e si sfalda riga dopo riga. Non l'hai ancora letta tutta: certe cose si leggono una volta sola, e davanti a chi le ha scritte. (Al guado: USA LA LETTERA SU Cosimo.)",
    "en": "The letter Cosimo wrote and never sent. The handwriting starts out steady and comes apart line by line. You haven't read it all yet: some things you read only once, and in front of the one who wrote them. (At the ford: USE the LETTER ON Cosimo.)",
@@ -19482,7 +19536,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 69,
+   "riga": 73,
    "tipo": "descrizione",
    "it": "Un fucile da caccia a due colpi, oliato di fresco da mani che non cacciano più niente. Carico. Onofrio non ti ha detto per chi lo teneva pronto. (Al guado: ATTACCA Cosimo. Oppure posalo: LASCIA IL FUCILE.)",
    "en": "A double-barrelled hunting shotgun, freshly oiled by hands that no longer hunt anything. Loaded. Onofrio didn't tell you who he was keeping it ready for. (At the ford: ATTACK Cosimo. Or put it down: DROP the SHOTGUN.)",
@@ -19499,7 +19553,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 74,
+   "riga": 78,
    "tipo": "descrizione",
    "it": "Vecchio quanto i muri a secco là fuori. Ha smesso di scendere a valle quando laggiù non c'era più niente che gli servisse. Intaglia anche al buio, a memoria, e non posa il legno nemmeno per parlare.",
    "en": "As old as the dry-stone walls outside. He stopped going down to the valley when there was nothing left down there that he needed. He carves in the dark too, from memory, and won't put the wood down even to talk.",
@@ -19512,7 +19566,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 77,
+   "riga": 81,
    "tipo": "dialogo",
    "it": "Il coltellino ha ripreso a lavorare il legno. «Chiedi, finché ho voglia di rispondere.»",
    "en": "The penknife is back at work on the wood. “Ask, while I feel like answering.”",
@@ -19529,7 +19583,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 78,
+   "riga": 82,
    "tipo": "dialogo",
    "it": "«Non scendo, non parlo, non prego più. Cosa vuoi da un vecchio rimasto.» Poi ti mette a fuoco, e il coltellino si ferma. «Ma tu… io ti conosco. Tu sei di quella casa.»",
    "en": "“I don't go down, I don't talk, I don't pray any more. What do you want from an old man who stayed.” Then he brings you into focus, and the penknife stops. “But you… I know you. You're from that house.”",
@@ -19550,7 +19604,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 79,
+   "riga": 83,
    "tipo": "opzione",
    "it": "Cosa è successo, ad Acquamorta?",
    "en": "What happened in Acquamorta?",
@@ -19563,7 +19617,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 80,
+   "riga": 84,
    "tipo": "opzione",
    "it": "Ti mostro questo cavallo di legno.",
    "en": "Let me show you this wooden horse.",
@@ -19576,7 +19630,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 81,
+   "riga": 85,
    "tipo": "opzione",
    "it": "Ti mostro questo santino.",
    "en": "Let me show you this holy card.",
@@ -19589,7 +19643,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 82,
+   "riga": 86,
    "tipo": "opzione",
    "it": "Devo passare il guado.",
    "en": "I have to cross the ford.",
@@ -19602,7 +19656,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 83,
+   "riga": 87,
    "tipo": "opzione",
    "it": "Mi serve il tuo aiuto, per il guado.",
    "en": "I need your help with the ford.",
@@ -19615,7 +19669,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 84,
+   "riga": 88,
    "tipo": "opzione",
    "it": "Lasciami stare anche tu.",
    "en": "Leave me alone too.",
@@ -19628,7 +19682,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 86,
+   "riga": 90,
    "tipo": "dialogo",
    "it": "«Sei andato via per mandare i soldi. Per un po' sono arrivati, i soldi. Poi l'acqua se n'è andata, e i soldi non si bevono.» Tace, sceglie le parole come sassi. «Il piccolo per primo, l'estate della febbre. Lei un mese dopo. Cosimo li ha messi sotto terra da solo, dietro la casa, e non ha voluto nessuno ad aiutarlo.» Soffia via un truciolo. «Giù al paese hai rimesso in piedi uno con la febbre, mi hanno detto.» Un'altra passata di lama. «Quell'estate, qui, le medicine non le aveva nessuno.»",
    "en": "“You went away to send money back. For a while it came, the money. Then the water went, and you can't drink money.” He falls silent, choosing his words like stones. “The little one first, the summer of the fever. Her a month later. Cosimo put them in the ground by himself, behind the house, and wouldn't have anyone help him.” He blows a shaving away. “Down in the village you put a man with the fever back on his feet, I'm told.” Another pass of the blade. “That summer, here, nobody had medicine.”",
@@ -19665,7 +19719,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 87,
+   "riga": 91,
    "tipo": "dialogo",
    "it": "«Sei andato via per mandare i soldi. Per un po' sono arrivati, i soldi. Poi l'acqua se n'è andata, e i soldi non si bevono.» Tace, sceglie le parole come sassi. «Il piccolo per primo, l'estate della febbre. Lei un mese dopo. Cosimo li ha messi sotto terra da solo, dietro la casa, e non ha voluto nessuno ad aiutarlo.»",
    "en": "“You went away to send money back. For a while it came, the money. Then the water went, and you can't drink money.” He falls silent, choosing his words like stones. “The little one first, the summer of the fever. Her a month later. Cosimo put them in the ground by himself, behind the house, and wouldn't have anyone help him.”",
@@ -19686,7 +19740,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 88,
+   "riga": 92,
    "tipo": "opzione",
    "it": "E il biglietto che diceva di non tornare?",
    "en": "And the note that said not to come back?",
@@ -19699,7 +19753,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 89,
+   "riga": 93,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -19707,7 +19761,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 91,
+   "riga": 95,
    "tipo": "dialogo",
    "it": "«Quella riga l'ha scritta Cosimo. Il perché chiedilo a lui.» Si gratta la barba. «Poi ne scrisse un'altra, di notte, e non la spedì. Ce l'ho io. Lui non sa che ce l'ho.»",
    "en": "“Cosimo wrote that line. As for why, ask him.” He scratches his beard. “Then he wrote another one, at night, and didn't send it. I've got it. He doesn't know I've got it.”",
@@ -19728,7 +19782,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 92,
+   "riga": 96,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -19736,7 +19790,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 94,
+   "riga": 98,
    "tipo": "dialogo",
    "it": "Prende il cavallo di legno con due dita, lo gira. Per un attimo il vecchio non c'è più, c'è un uomo. «Era del piccolo. Lo so perché glielo intagliai io.» Te lo rende. «Adesso ascolta.»",
    "en": "He takes the wooden horse between two fingers and turns it over. For a moment the old man is gone; there is a man. “It was the little one's. I know because I carved it for him.” He gives it back. “Now listen.”",
@@ -19761,7 +19815,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 95,
+   "riga": 99,
    "tipo": "opzione",
    "it": "Cosa mi dai?",
    "en": "What will you give me?",
@@ -19774,7 +19828,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 96,
+   "riga": 100,
    "tipo": "dialogo",
    "it": "Lo prende e gira il retro verso la poca luce. Legge i nomi senza muovere le labbra. «L'ho messo io, nella cappella. Qualcuno doveva.» Te lo rende. «Adesso ascolta.»",
    "en": "He takes it and turns the back towards what little light there is. He reads the names without moving his lips. “I put it there, in the chapel. Someone had to.” He gives it back. “Now listen.”",
@@ -19799,7 +19853,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 97,
+   "riga": 101,
    "tipo": "opzione",
    "it": "Cosa mi dai?",
    "en": "What will you give me?",
@@ -19812,7 +19866,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 99,
+   "riga": 103,
    "tipo": "dialogo",
    "it": "«Il guado.» Il coltellino riprende a grattare il legno. «Ne sono passati, di quelli che chiedevano. Io non do niente a chi non so chi è.» Soffia via un truciolo. «Portami qualcosa di quella casa. Allora parliamo.»",
    "en": "“The ford.” The penknife goes back to scraping the wood. “Plenty have come through here asking. I don't give anything to someone I don't know.” He blows a shaving away. “Bring me something from that house. Then we'll talk.”",
@@ -19841,7 +19895,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 100,
+   "riga": 104,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -19849,7 +19903,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 102,
+   "riga": 106,
    "tipo": "dialogo",
    "it": "«Al guado c'è Cosimo, e non ti lascia passare. Posso darti una cosa sola.» Indica il buio della grotta. «La lettera che non spedì: portagliela, e mettilo davanti a quello che ha scritto. O il fucile: e fattela tu, la strada. Scegli, e va'.»",
    "en": "“Cosimo is at the ford, and he won't let you through. I can give you one thing only.” He points into the dark of the cave. “The letter he never sent: take it to him, and put him in front of what he wrote. Or the shotgun: and clear the road yourself. Choose, and go.”",
@@ -19870,7 +19924,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 103,
+   "riga": 107,
    "tipo": "dialogo",
    "it": "«Ho già dato. Quello che hai in mano è la tua scelta, ormai.»",
    "en": "“I've already given. What you're holding is your choice, now.”",
@@ -19883,7 +19937,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 104,
+   "riga": 108,
    "tipo": "opzione",
    "it": "Dammi la lettera.",
    "en": "Give me the letter.",
@@ -19896,7 +19950,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 105,
+   "riga": 109,
    "tipo": "opzione",
    "it": "Dammi il fucile.",
    "en": "Give me the shotgun.",
@@ -19909,7 +19963,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 106,
+   "riga": 110,
    "tipo": "opzione",
    "it": "Devo pensarci.",
    "en": "I need to think about it.",
@@ -19922,7 +19976,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 108,
+   "riga": 112,
    "tipo": "dialogo",
    "it": "Indica una mensola in fondo, nel buio. «È là, piegata dentro il messale. Prendila tu: io non la tocco più.» Poi, piano: «Va'. E qualunque cosa fai al guado, falla guardandolo in faccia.»",
    "en": "He points to a shelf at the back, in the dark. “It's there, folded inside the missal. You take it: I won't touch it again.” Then, quietly: “Go. And whatever you do at the ford, do it looking him in the face.”",
@@ -19947,7 +20001,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 109,
+   "riga": 113,
    "tipo": "dialogo",
    "it": "Indica il chiodo sopra la porta. «È là, carico. Prendilo tu: io non lo tocco più.» Poi, piano: «Va'. E qualunque cosa fai al guado, falla guardandolo in faccia.»",
    "en": "He points to the nail above the door. “It's there, loaded. You take it: I won't touch it again.” Then, quietly: “Go. And whatever you do at the ford, do it looking him in the face.”",
@@ -19972,7 +20026,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 110,
+   "riga": 114,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -19980,7 +20034,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 115,
+   "riga": 119,
    "tipo": "descrizione",
    "it": "Asciutto, la faccia screpolata dal vento. Conta le pecore a mezza voce anche mentre ti parla.",
    "en": "Lean, his face chapped by the wind. He counts his sheep under his breath even while he talks to you.",
@@ -19993,7 +20047,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 118,
+   "riga": 122,
    "tipo": "dialogo",
    "it": "Ricomincia a contare da capo, a mezza voce. «Che altro?»",
    "en": "He starts counting again from the beginning, under his breath. “What else?”",
@@ -20010,7 +20064,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 119,
+   "riga": 123,
    "tipo": "dialogo",
    "it": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire di lasciarti passare.» Conta una pecora. «Ha mandato a dire anche il resto.» Studia da che parte vieni. «Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
    "en": "“Nobody comes up here any more, and yet you do. Rosaria sent word to let you through.” He counts a sheep. “She sent word of the rest as well.” He studies the direction you've come from. “I've got cheese, if you've got anything to trade. Water, maybe: up here there's little of that to drink.”",
@@ -20039,7 +20093,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 120,
+   "riga": 124,
    "tipo": "dialogo",
    "it": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire di lasciarti passare.» Conta una pecora, e quasi sorride. «Ha mandato a dire anche che al casello hai tirato fuori un ferro vuoto, e che l'altro ha fatto calma, calma.» Studia da che parte vieni. «Quassù i ferri vuoti non li tiriamo fuori. Ma ho formaggio, se hai da scambiare. Acqua, magari.»",
    "en": "“Nobody comes up here any more, and yet you do. Rosaria sent word to let you through.” He counts a sheep, and almost smiles. “She also sent word that at the tollbooth you pulled out an empty gun, and the other man said easy, easy.” He studies the direction you've come from. “Up here we don't pull out empty guns. But I've got cheese, if you've got anything to trade. Water, maybe.”",
@@ -20068,7 +20122,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 121,
+   "riga": 125,
    "tipo": "dialogo",
    "it": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire che lasci qualcosa a chi resta.» Studia da che parte vieni. «Gente così, quassù, si ferma poco. Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
    "en": "“Nobody comes up here any more, and yet you do. Rosaria sent word that you leave something for those who stay.” He studies the direction you've come from. “People like that seldom stop up here. I've got cheese, if you've got anything to trade. Water, maybe: up here there's little of that to drink.”",
@@ -20089,7 +20143,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 122,
+   "riga": 126,
    "tipo": "dialogo",
    "it": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire che sei uno a posto.» Studia da che parte vieni. «Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
    "en": "“Nobody comes up here any more, and yet you do. Rosaria sent word that you're all right.” He studies the direction you've come from. “I've got cheese, if you've got anything to trade. Water, maybe: up here there's little of that to drink.”",
@@ -20110,7 +20164,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 123,
+   "riga": 127,
    "tipo": "opzione",
    "it": "Ti do un po' d'acqua per del formaggio.",
    "en": "I'll give you some water for cheese.",
@@ -20123,7 +20177,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 124,
+   "riga": 128,
    "tipo": "opzione",
    "it": "Chi c'è, al guado?",
    "en": "Who's at the ford?",
@@ -20136,7 +20190,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 125,
+   "riga": 129,
    "tipo": "opzione",
    "it": "Il vecchio nella grotta?",
    "en": "The old man in the cave?",
@@ -20149,7 +20203,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 126,
+   "riga": 130,
    "tipo": "opzione",
    "it": "Tiro avanti.",
    "en": "I'll keep going.",
@@ -20162,7 +20216,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 128,
+   "riga": 132,
    "tipo": "dialogo",
    "it": "Taglia una fetta di pecorino duro e te la passa. «Roba che cammina con te per giorni.»",
    "en": "He cuts a slice of hard pecorino and hands it to you. “That'll walk with you for days.”",
@@ -20179,7 +20233,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 129,
+   "riga": 133,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -20187,7 +20241,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 131,
+   "riga": 135,
    "tipo": "dialogo",
    "it": "«Uno che non lascia passare. Sta là da quando il paese è morto, a guardia di niente.» Conta una pecora, poi un'altra. «Tuo fratello, dicono giù al paese. Io non chiedo.»",
    "en": "“A man who lets nobody through. He's been there since the village died, guarding nothing.” He counts a sheep, then another. “Your brother, they say down in the village. I don't ask.”",
@@ -20208,7 +20262,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 132,
+   "riga": 136,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -20216,7 +20270,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 134,
+   "riga": 138,
    "tipo": "dialogo",
    "it": "«Onofrio non parla con anima viva. Con te, forse, se gli porti qualcosa di casa tua. È l'unico che sappia com'è andata davvero, laggiù.»",
    "en": "“Onofrio doesn't talk to a living soul. To you, maybe, if you bring him something from your house. He's the only one who knows what really happened, down there.”",
@@ -20229,7 +20283,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 135,
+   "riga": 139,
    "tipo": "opzione",
    "it": "…",
    "en": "…",
@@ -20237,7 +20291,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 138,
+   "riga": 142,
    "tipo": "messaggio",
    "it": "Metti la tanica sotto la vena. Viene su un'acqua che sa di pietra e di freddo, la prima acqua buona che non devi a nessuno. La vena è sottile: per riempire ci vuole tempo.",
    "en": "You set the jerrycan under the vein. Up comes water that tastes of stone and cold, the first good water you owe nobody for. The vein is thin: filling up takes time.",
@@ -20250,7 +20304,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 141,
+   "riga": 145,
    "tipo": "messaggio",
    "it": "Quassù il vento passa attraverso la camicia. Tremi, e tremare prosciuga.",
    "en": "Up here the wind goes right through your shirt. You shiver, and shivering dries you out.",
@@ -20263,7 +20317,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 142,
+   "riga": 146,
    "tipo": "messaggio",
    "it": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi, e lui non chiede più.",
    "en": "Peppe stops to catch his breath and looks down, towards the riverbed. “Is that your house, down there?” You don't answer, and he doesn't ask again.",
@@ -20284,7 +20338,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 143,
+   "riga": 147,
    "tipo": "messaggio",
    "it": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi. «Mi hai detto del male che hai fatto.» Lo dice piano, senza accusa. «Se là devi farne ancora, dimmelo prima. Io resto indietro, ma voglio saperlo.»",
    "en": "Peppe stops to catch his breath and looks down, towards the riverbed. “Is that your house, down there?” You don't answer. “You told me about the harm you've done.” He says it softly, without accusation. “If there's more of it to do down there, tell me first. I'll stay back, but I want to know.”",
@@ -20317,7 +20371,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 144,
+   "riga": 148,
    "tipo": "messaggio",
    "it": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi, e lui non chiede più. Poi, senza voltarsi: «Giù, ti ho chiesto una cosa, e mi hai detto di no. Io i conti li tengo.»",
    "en": "Peppe stops to catch his breath and looks down, towards the riverbed. “Is that your house, down there?” You don't answer, and he doesn't ask again. Then, without turning round: “Back down there, I asked you something, and you told me no. I keep count.”",
@@ -20342,7 +20396,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 148,
+   "riga": 152,
    "tipo": "messaggio",
    "it": "Guardi giù, verso il greto. Onofrio è stato chiaro: a Cosimo, a mani vuote, non ci si arriva. Torna da lui, e scegli cosa portargli.",
    "en": "You look down, towards the riverbed. Onofrio was clear: you don't get to Cosimo empty-handed. Go back to him, and choose what to bring.",
@@ -21228,7 +21282,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 114,
+   "riga": 115,
    "tipo": "messaggio",
    "it": "Cosimo ti guarda raccoglierlo. Annuisce appena, come chi aveva scommesso proprio su questo.",
    "en": "Cosimo watches you pick it up. He nods, barely, like a man who had bet on exactly this.",
@@ -21241,7 +21295,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 117,
+   "riga": 118,
    "tipo": "messaggio",
    "it": "Cosimo è tra te e l'altra riva. Non si guada, finché è lì in piedi a guardarti.",
    "en": "Cosimo is between you and the far bank. There's no crossing while he stands there watching you.",
@@ -21254,7 +21308,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 118,
+   "riga": 119,
    "tipo": "messaggio",
    "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo.",
    "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did.",
@@ -21267,7 +21321,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 119,
+   "riga": 120,
    "tipo": "messaggio",
    "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e ti guarda le mani. Non per paura: per sapere.",
    "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he watches your hands. Not out of fear: to know.",
@@ -21280,7 +21334,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 120,
+   "riga": 121,
    "tipo": "messaggio",
    "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e tiene gli occhi sulle tue mani come su una cosa che gli hanno già raccontato.",
    "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he keeps his eyes on your hands, like something he has already been told about.",
@@ -21293,7 +21347,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 123,
+   "riga": 124,
    "tipo": "messaggio",
    "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi.",
    "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back.",
@@ -21306,7 +21360,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 124,
+   "riga": 125,
    "tipo": "messaggio",
    "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gliel'avevi detto. Adesso l'ha visto.",
    "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you told him. Now he has seen it.",
@@ -21319,7 +21373,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 125,
+   "riga": 126,
    "tipo": "messaggio",
    "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gli avevi detto di no. Adesso non ha più niente da chiederti.",
    "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you denied it. Now he has nothing left to ask you.",
@@ -21332,7 +21386,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 128,
+   "riga": 129,
    "tipo": "messaggio",
    "it": "Alla fontana secca Cosimo ti raggiunge. Si ferma un passo indietro. «Di come sei passato, si è saputo anche qui.» Non aggiunge altro, e non ti passa avanti.",
    "en": "At the dry fountain Cosimo catches up with you. He stops a pace behind. “Word of how you came through got here too.” He says nothing more, and doesn't walk ahead of you.",
@@ -21353,7 +21407,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 129,
+   "riga": 130,
    "tipo": "messaggio",
    "it": "Alla fontana secca Cosimo ti raggiunge, e cammina un passo dietro di te. Parla senza fretta, come chi riprende un discorso. «Rosaria ha mandato un ragazzo su dai pastori, e i pastori scendono al greto per le bestie. Così si sa.» Una pausa. «Lo so da tre giorni, che arrivavi. So anche dove hai lasciato l'acqua.»",
    "en": "At the dry fountain Cosimo catches up with you, and walks a pace behind you. He speaks without hurry, like a man picking up a conversation. “Rosaria sent a boy up to the shepherds, and the shepherds bring their animals down to the riverbed. That's how word gets round.” A pause. “I've known for three days that you were coming. I know where you left the water, too.”",
@@ -21378,20 +21432,20 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 130,
+   "riga": 131,
    "tipo": "messaggio",
-   "it": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale.",
-   "en": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours, dated three days ago. The charcoal is still on the windowsill.",
+   "it": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale.",
+   "en": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours. The charcoal is still on the windowsill.",
    "parti": [
     {
      "voce": "narratore",
-     "id": "4265c05b"
+     "id": "58512b29"
     }
    ]
   },
   {
    "file": "z7-guado.fav",
-   "riga": 134,
+   "riga": 135,
    "tipo": "testo",
    "it": "[se la fiducia di Saverio è almeno 3 oppure lo stato del cane è abbattuto oppure lo stato della pompa è attiva oppure lo stato del bluff è fatto oppure la vita di Vito è al massimo 0 oppure lo stato di Imma non è digiuna oppure lo stato della brocca è piena oppure lo stato di Pasquale è curato oppure l'anello è nel nulla]Dietro di te, la strada. [fine][se la fiducia di Saverio è almeno 3]Saverio ha preso il cibo e non ha detto grazie. [fine][se lo stato del cane è abbattuto]Nella serra il cane è rimasto giù, tra le casse. [fine][se lo stato della pompa è attiva]La pompa della diga tira acqua da bere. Il filtro è il tuo. [fine][se lo stato del bluff è fatto]Vito, al casello, ti ha fissato in faccia per ricordarsela. [fine][se la vita di Vito è al massimo 0]Contro la sbarra del casello Vito è rimasto seduto. [fine][se lo stato di Imma non è digiuna]Imma, sulla discesa, ha avuto da mangiare. [fine][se lo stato della brocca è piena]Dietro il banco di Rosaria c'è una brocca piena: l'acqua è la tua. [fine][se lo stato di Pasquale è curato]Pasquale, nel vicolo, ha la febbre rotta. L'orgoglio, quello no. [fine][se l'anello è nel nulla]La fede di lei Ciro l'ha rigirata controluce, al mercato, e non ha fatto domande. [fine]",
    "en": "[se la fiducia di Saverio è almeno 3 oppure lo stato del cane è abbattuto oppure lo stato della pompa è attiva oppure lo stato del bluff è fatto oppure la vita di Vito è al massimo 0 oppure lo stato di Imma non è digiuna oppure lo stato della brocca è piena oppure lo stato di Pasquale è curato oppure l'anello è nel nulla]Behind you, the road. [fine][se la fiducia di Saverio è almeno 3]Saverio took the food and didn't say thank you. [fine][se lo stato del cane è abbattuto]In the greenhouse the dog stayed down, among the crates. [fine][se lo stato della pompa è attiva]The pump at the dam draws water you can drink. The filter is yours. [fine][se lo stato del bluff è fatto]Vito, at the tollbooth, stared at your face to remember it. [fine][se la vita di Vito è al massimo 0]Against the tollbooth barrier, Vito stayed sitting. [fine][se lo stato di Imma non è digiuna]Imma, on the descent, got something to eat. [fine][se lo stato della brocca è piena]Behind Rosaria's counter there's a full jug: the water is yours. [fine][se lo stato di Pasquale è curato]In the alley, Pasquale's fever has broken. His pride hasn't. [fine][se l'anello è nel nulla]At the market, Ciro turned her wedding ring to the light and asked no questions. [fine]",
@@ -21440,7 +21494,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 143,
+   "riga": 144,
    "tipo": "messaggio",
    "it": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno e la vanga appoggiata al muro. Ti volti per chiamare Peppe, per abitudine, e ti ricordi che non c'è più nessuno da chiamare.\\n[i fili del viaggio]",
    "en": "You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses and the spade leaning against the wall. You turn to call Peppe, out of habit, and remember there's no one left to call.\\n[i fili del viaggio]",
@@ -21457,7 +21511,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 143,
+   "riga": 144,
    "tipo": "finale",
    "it": "FINALE — La casa è tua. Il ragazzo che ti seguiva ha visto cosa sei disposto a fare per averla.",
    "en": "FINALE — The house is yours. The boy who followed you has seen what you are prepared to do to have it.",
@@ -21470,7 +21524,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 145,
+   "riga": 146,
    "tipo": "messaggio",
    "it": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno. Accanto, appoggiata al muro dove l'ha lasciata lui, la vanga.\\n[i fili del viaggio]",
    "en": "You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses. Beside them, leaning against the wall where he left it, the spade.\\n[i fili del viaggio]",
@@ -21487,7 +21541,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 145,
+   "riga": 146,
    "tipo": "finale",
    "it": "FINALE — Sei entrato ad Acquamorta sopra il corpo di tuo fratello. La casa è tua, e non c'è più nessuno a cui dirlo.",
    "en": "FINALE — You came into Acquamorta over your brother's body. The house is yours, and there is no one left to tell.",
@@ -21500,7 +21554,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 148,
+   "riga": 149,
    "tipo": "messaggio",
    "it": "Entri, ma solo con gli occhi: due piatti, la sedia rovesciata, le due croci dietro. Poi ti volti. Peppe è fermo al cancello col suo fagotto e non entra: aspetta te. Saluti Cosimo senza una parola che basti e riprendi la strada dalla parte opposta, col ragazzo accanto che parla già di dove andrete.\\n[i fili del viaggio]",
    "en": "You go in, but only with your eyes: two plates, the overturned chair, the two crosses behind. Then you turn. Peppe is standing at the gate with his bundle and doesn't come in: he's waiting for you. You say goodbye to Cosimo without a word that would be enough, and take the road again the other way, the boy beside you already talking about where you'll go.\\n[i fili del viaggio]",
@@ -21517,7 +21571,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 148,
+   "riga": 149,
    "tipo": "finale",
    "it": "FINALE — Hai trovato la casa, e hai scelto di non restarci. Qualcuno, almeno, lo porti via vivo.",
    "en": "FINALE — You found the house, and chose not to stay. Someone, at least, you take away alive.",
@@ -21530,7 +21584,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 151,
+   "riga": 152,
    "tipo": "messaggio",
    "it": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra: non ne è più capace. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Posi il cavallo di legno sulla più piccola. Non vi dite niente. Resti. La sera apparecchi per due; Cosimo mangia fuori, sul gradino, col piatto sulle ginocchia, e tu non gli chiedi di entrare.\\n[i fili del viaggio]",
    "en": "You go in. Cosimo stays on the doorstep, behind you, and doesn't come in: he no longer has it in him. Behind the house, two crosses, the grass kept short for years by a patient hand. You set the wooden horse on the smaller one. Neither of you says anything. You stay. In the evening you lay the table for two; Cosimo eats outside, on the step, his plate on his knees, and you don't ask him to come in.\\n[i fili del viaggio]",
@@ -21547,7 +21601,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 151,
+   "riga": 152,
    "tipo": "finale",
    "it": "FINALE — Sei tornato, e hai riportato a casa l'ultima cosa che restava da riportare.",
    "en": "FINALE — You've come back, and brought home the last thing left to bring home.",
@@ -21560,7 +21614,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 154,
+   "riga": 155,
    "tipo": "messaggio",
    "it": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Tiri fuori la fede di lei e la infili nel nodo di corda che tiene insieme i legni della croce più grande. Cosimo guarda la fede, poi te, e per la prima volta è lui ad abbassare gli occhi. Resti.\\n[i fili del viaggio]",
    "en": "You go in. Cosimo stays on the doorstep, behind you, and doesn't come in. Behind the house, two crosses, the grass kept short for years by a patient hand. You take out her wedding ring and slip it into the knot of rope that holds the larger cross together. Cosimo looks at the ring, then at you, and for the first time he is the one who lowers his eyes. You stay.\\n[i fili del viaggio]",
@@ -21577,7 +21631,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 154,
+   "riga": 155,
    "tipo": "finale",
    "it": "FINALE — Sei tornato, e le hai riportato quello che era suo.",
    "en": "FINALE — You've come back, and brought back to her what was hers.",
@@ -21590,7 +21644,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 157,
+   "riga": 158,
    "tipo": "messaggio",
    "it": "Spingi la porta. La casa è vuota di tutto, anche di te. Dietro, due croci con i nomi ormai illeggibili. Vorresti posarci qualcosa di loro. Di loro non hai niente: l'hai barattato per strada, o non l'hai raccolto quando potevi. Cosimo resta al cancello, tu sulla soglia. Nessuno dei due entra.\\n[i fili del viaggio]",
    "en": "You push the door. The house is empty of everything, even of you. Behind it, two crosses with names you can no longer read. You'd like to lay something of theirs there. Of theirs you have nothing: you bartered it away on the road, or didn't pick it up when you could. Cosimo stays at the gate, you on the doorstep. Neither of you goes in.\\n[i fili del viaggio]",
@@ -21607,7 +21661,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 157,
+   "riga": 158,
    "tipo": "finale",
    "it": "FINALE — Sei arrivato a casa con le mani vuote, e la casa se n'è accorta.",
    "en": "FINALE — You came home empty-handed, and the house noticed.",
@@ -21772,7 +21826,7 @@
     "fonti": [
      {
       "file": "sistemi.fav",
-      "riga": 102,
+      "riga": 104,
       "tipo": "messaggio"
      }
     ],
@@ -21793,12 +21847,12 @@
     "fonti": [
      {
       "file": "sistemi.fav",
-      "riga": 105,
+      "riga": 107,
       "tipo": "messaggio"
      },
      {
       "file": "sistemi.fav",
-      "riga": 108,
+      "riga": 110,
       "tipo": "messaggio"
      }
     ],
@@ -21819,7 +21873,7 @@
     "fonti": [
      {
       "file": "sistemi.fav",
-      "riga": 106,
+      "riga": 108,
       "tipo": "messaggio"
      }
     ],
@@ -24448,7 +24502,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 174,
+      "riga": 179,
       "tipo": "messaggio"
      }
     ],
@@ -25251,7 +25305,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 26,
+      "riga": 30,
       "tipo": "descrizione"
      }
     ],
@@ -25272,7 +25326,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 29,
+      "riga": 33,
       "tipo": "descrizione"
      }
     ],
@@ -25293,7 +25347,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 32,
+      "riga": 36,
       "tipo": "descrizione"
      }
     ],
@@ -25314,7 +25368,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 38,
+      "riga": 42,
       "tipo": "descrizione"
      }
     ],
@@ -25335,7 +25389,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 65,
+      "riga": 69,
       "tipo": "descrizione"
      }
     ],
@@ -25356,7 +25410,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 69,
+      "riga": 73,
       "tipo": "descrizione"
      }
     ],
@@ -26735,7 +26789,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 118,
+      "riga": 122,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -26758,13 +26812,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 119,
+      "riga": 123,
       "tipo": "dialogo",
       "parte": 0
      },
      {
       "file": "z6-colline.fav",
-      "riga": 120,
+      "riga": 124,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -26787,7 +26841,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 119,
+      "riga": 123,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -26810,13 +26864,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 119,
+      "riga": 123,
       "tipo": "dialogo",
       "parte": 4
      },
      {
       "file": "z6-colline.fav",
-      "riga": 122,
+      "riga": 126,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -26839,7 +26893,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 120,
+      "riga": 124,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -26862,7 +26916,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 120,
+      "riga": 124,
       "tipo": "dialogo",
       "parte": 4
      }
@@ -26885,7 +26939,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 121,
+      "riga": 125,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -26908,7 +26962,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 121,
+      "riga": 125,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -26931,7 +26985,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 122,
+      "riga": 126,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -26954,7 +27008,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 128,
+      "riga": 132,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -26977,7 +27031,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 131,
+      "riga": 135,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -27000,7 +27054,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 131,
+      "riga": 135,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -27023,7 +27077,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 134,
+      "riga": 138,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -27955,7 +28009,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 77,
+      "riga": 81,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -27978,7 +28032,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 78,
+      "riga": 82,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28001,7 +28055,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 78,
+      "riga": 82,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -28024,13 +28078,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 86,
+      "riga": 90,
       "tipo": "dialogo",
       "parte": 0
      },
      {
       "file": "z6-colline.fav",
-      "riga": 87,
+      "riga": 91,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28053,13 +28107,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 86,
+      "riga": 90,
       "tipo": "dialogo",
       "parte": 2
      },
      {
       "file": "z6-colline.fav",
-      "riga": 87,
+      "riga": 91,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -28082,7 +28136,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 86,
+      "riga": 90,
       "tipo": "dialogo",
       "parte": 4
      }
@@ -28105,7 +28159,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 86,
+      "riga": 90,
       "tipo": "dialogo",
       "parte": 6
      }
@@ -28128,7 +28182,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 91,
+      "riga": 95,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28151,7 +28205,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 91,
+      "riga": 95,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -28174,7 +28228,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 94,
+      "riga": 98,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -28197,13 +28251,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 94,
+      "riga": 98,
       "tipo": "dialogo",
       "parte": 3
      },
      {
       "file": "z6-colline.fav",
-      "riga": 96,
+      "riga": 100,
       "tipo": "dialogo",
       "parte": 3
      }
@@ -28226,7 +28280,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 96,
+      "riga": 100,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -28249,7 +28303,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 99,
+      "riga": 103,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28272,7 +28326,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 99,
+      "riga": 103,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -28295,7 +28349,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 99,
+      "riga": 103,
       "tipo": "dialogo",
       "parte": 4
      }
@@ -28318,7 +28372,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 102,
+      "riga": 106,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28341,7 +28395,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 102,
+      "riga": 106,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -28364,7 +28418,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 103,
+      "riga": 107,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -28387,7 +28441,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 108,
+      "riga": 112,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -28410,13 +28464,13 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 108,
+      "riga": 112,
       "tipo": "dialogo",
       "parte": 3
      },
      {
       "file": "z6-colline.fav",
-      "riga": 109,
+      "riga": 113,
       "tipo": "dialogo",
       "parte": 3
      }
@@ -28439,7 +28493,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 109,
+      "riga": 113,
       "tipo": "dialogo",
       "parte": 1
      }
@@ -29014,19 +29068,19 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 142,
+      "riga": 146,
       "tipo": "messaggio",
       "parte": 1
      },
      {
       "file": "z6-colline.fav",
-      "riga": 143,
+      "riga": 147,
       "tipo": "messaggio",
       "parte": 1
      },
      {
       "file": "z6-colline.fav",
-      "riga": 144,
+      "riga": 148,
       "tipo": "messaggio",
       "parte": 1
      }
@@ -29049,7 +29103,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 143,
+      "riga": 147,
       "tipo": "messaggio",
       "parte": 3
      }
@@ -29072,7 +29126,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 143,
+      "riga": 147,
       "tipo": "messaggio",
       "parte": 5
      }
@@ -29095,7 +29149,7 @@
     "fonti": [
      {
       "file": "z6-colline.fav",
-      "riga": 144,
+      "riga": 148,
       "tipo": "messaggio",
       "parte": 3
      }
@@ -29798,7 +29852,7 @@
     "fonti": [
      {
       "file": "z7-guado.fav",
-      "riga": 128,
+      "riga": 129,
       "tipo": "messaggio",
       "parte": 1
      }
@@ -29821,7 +29875,7 @@
     "fonti": [
      {
       "file": "z7-guado.fav",
-      "riga": 129,
+      "riga": 130,
       "tipo": "messaggio",
       "parte": 1
      }
@@ -29844,7 +29898,7 @@
     "fonti": [
      {
       "file": "z7-guado.fav",
-      "riga": 129,
+      "riga": 130,
       "tipo": "messaggio",
       "parte": 3
      }
@@ -30218,7 +30272,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 153,
+      "riga": 158,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -30241,7 +30295,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 153,
+      "riga": 158,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -30264,7 +30318,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 158,
+      "riga": 163,
       "tipo": "dialogo",
       "parte": 0
      }
@@ -30287,7 +30341,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 158,
+      "riga": 163,
       "tipo": "dialogo",
       "parte": 2
      }
@@ -30310,7 +30364,7 @@
     "fonti": [
      {
       "file": "z3-invaso.fav",
-      "riga": 161,
+      "riga": 166,
       "tipo": "dialogo",
       "parte": 1
      }

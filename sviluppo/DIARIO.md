@@ -9,6 +9,7 @@ Questo indice si rigenera da sé (`node strumenti/diario.mjs indice`).
 
 | Data | Tipo | Versione | Voce |
 |---|---|---|---|
+| 2026-12-18 | sessione | 1.46.1 | [I bug della diretta con Pixel Debh e la 1.46.1](diario/2026-12-18-i-bug-della-diretta-con-pixel-debh-e-la-1-46-1.md) — Nella diretta di Pixel Debh del 16 dicembre il gioco è stato giocato in pubblico fino a un finale e ha mostrato alcuni difetti: quattro |
 | 2026-12-05 | sessione | 1.46.0 | [L'archivio finale su F: e la chiusura del progetto](diario/2026-12-05-l-archivio-finale-su-f-e-la-chiusura-del-progetto.md) — Tutto ciò che GitHub non contiene sta ora in una sola cartella, `F:\Backup\Il Viaggiatore - archivio finale - 2026-12-05\`, con |
 | 2026-12-03 | sessione | 1.46.0 | [Distribuzione chiusa: README, Pagine, favella.eu e il computer pulito](diario/2026-12-03-distribuzione-chiusa-readme-pagine-favella-eu-e-il-computer-.md) — README, pagina di presentazione e sito di FAVELLA 1 (con una notizia in evidenza) puntano ora a itch.io e a IFDB; il gioco è stato tolto dal computer di Simone, che lo vuole reinstallare da zero per farlo giocare a sua moglie. |
 | 2026-12-03 | sessione | 1.46.0 | [La scheda su IFDB pubblicata](diario/2026-12-03-la-scheda-su-ifdb-pubblicata.md) — Il gioco ha la sua scheda su IFDB, il catalogo delle avventure testuali, con FAVELLA 1 come sistema di sviluppo: https://ifdb.org/viewgame?id=j9rxw3th4wbsca8v. |

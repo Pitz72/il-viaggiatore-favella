@@ -222,6 +222,16 @@ prendi_a_mano(p, "pastiglie", "filtro")
 a = json.loads(p.fav_anteprima("usa pastiglie su pompa"))
 prova("anteprima: «usa pastiglie su pompa» dà 8 d'acqua e consuma pastiglie e filtro",
       a["delta"].get("acqua") == 8 and {o["id"] for o in a["perde"]} == {"pastiglie", "filtro"}, str(a["delta"]))
+# dal 18/12/2026 il gesto vale anche cominciato dal filtro (diretta di Pixel Debh)
+a = json.loads(p.fav_anteprima("usa filtro su pompa"))
+prova("anteprima: «usa filtro su pompa», con le pastiglie in tasca, fa lo stesso",
+      a["delta"].get("acqua") == 8 and {o["id"] for o in a["perde"]} == {"pastiglie", "filtro"}, str(a["delta"]))
+q = nuovo_ponte()
+q._mondo.posizione_giocatore = "diga"
+prendi_a_mano(q, "filtro")
+a = json.loads(q.fav_anteprima("usa filtro su pompa"))
+prova("…e col solo filtro dice che cosa manca, senza consumare niente",
+      "ci vuole anche il trattamento" in a["testo"] and not a["delta"] and not a["perde"], str(a))
 a = json.loads(p.fav_anteprima("usa filtro su pastiglie"))
 prova("una coppia sbagliata riceve la risposta del motore, senza finzioni e senza guasti",
       a["ok"] and "non ha alcun effetto particolare" in a["testo"] and not a["delta"] and not a["perde"], str(a))
@@ -232,6 +242,20 @@ passi(p, ["nord", "nord"])
 caso = p._mondo.rng.getstate()
 azioni(p); azioni(p)
 prova("chiedere le azioni non consuma il caso", p._mondo.rng.getstate() == caso)
+
+# il sole si riprende una parte del sorso: l'anteprima lo dice, e dice il vero
+p = nuovo_ponte()
+p._mondo.posizione_giocatore = "tratto"
+p._mondo.variabili.update(sete=7, acqua=5)
+a = json.loads(p.fav_anteprima("bevi"))
+prova("anteprima: nel tratto un sorso porta la sete da 7 a 3, e il sole la rialza di 2",
+      a["dopo"]["sete"] == 3 and a["logorio"] == {"sete": 2}, str(a))
+p.fav_step("bevi")
+prova("…e bevendo davvero la sete è 5", p._mondo.variabili["sete"] == 5, str(p._mondo.variabili["sete"]))
+p = nuovo_ponte()
+p._mondo.variabili.update(sete=7, acqua=5)
+a = json.loads(p.fav_anteprima("bevi"))
+prova("…all'ombra della stazione non risale niente", a["dopo"]["sete"] == 3 and a["logorio"] == {}, str(a["logorio"]))
 
 # ---------------------------------------------------------------------------
 # 4. lo stato per l'interfaccia

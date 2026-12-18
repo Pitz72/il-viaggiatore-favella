@@ -11,11 +11,11 @@
     "7ad2b6bd",
     "4f559a95",
     "c910b9c2",
+    "41d4553d",
+    "23d9a4bd",
     "dacfff14",
     "8bb792e8",
-    "41d4553d",
-    "43263455",
-    "23d9a4bd"
+    "43263455"
    ],
    "fuori_uso": []
   },
@@ -26,8 +26,8 @@
    "parti": [
     "8229108e",
     "44c56127",
-    "3e5c2e65",
     "02259fa6",
+    "3e5c2e65",
     "87001611",
     "f53de897",
     "cc0ea5ff",
@@ -41,36 +41,36 @@
    "minuti_stimati": 4.7,
    "parti": [
     "8dff9ef8",
-    "9f7f7b29",
-    "11bbe6b8",
-    "074faba7",
-    "bf6c75ee",
     "5cfc0f22",
-    "836b6a8c",
     "7074a217",
-    "1da0e305",
-    "fc175199",
-    "f4b5fa84",
-    "1eb2f558",
     "0168462f",
-    "273d33ed",
-    "5ead9887",
-    "28148f3f",
-    "8dbfa723",
     "c99ae148",
+    "273d33ed",
     "edbe2361",
-    "45f1fc97",
     "f2f27119",
+    "45f1fc97",
     "871a69ba",
     "bb2a0ebf",
-    "a78cba18",
     "966838c7",
     "67612a68",
     "aa359148",
+    "836b6a8c",
+    "a78cba18",
+    "5ead9887",
     "1e82d93d",
+    "1da0e305",
+    "fc175199",
+    "f4b5fa84",
+    "28148f3f",
+    "9f7f7b29",
     "002e5d8f",
     "6036b514",
-    "eb229220"
+    "eb229220",
+    "8dbfa723",
+    "11bbe6b8",
+    "1eb2f558",
+    "074faba7",
+    "bf6c75ee"
    ],
    "fuori_uso": []
   },
@@ -110,16 +110,16 @@
    "minuti_stimati": 1.9,
    "parti": [
     "f6f15ca5",
-    "1b4f6625",
     "7f9bcecb",
     "6dff4e38",
     "826e9e51",
     "071b80b7",
     "0e09ff23",
     "a232b87a",
+    "1b4f6625",
+    "23ea08c7",
     "44b665d8",
     "77465e37",
-    "23ea08c7",
     "37f8a6b7"
    ],
    "fuori_uso": []
@@ -628,7 +628,7 @@
     "1921e11e",
     "fecb797b",
     "ba8da1ac",
-    "d27749b6",
+    "484629e2",
     "7ee0a37f",
     "caa2be51",
     "7ca293dd",
@@ -799,10 +799,10 @@
    "minuti_stimati": 1.0,
    "parti": [
     "af7219f5",
-    "6f3440d8",
     "369411dd",
     "87b0b6d4",
     "96a4b7a7",
+    "6f3440d8",
     "0e0ab5ba",
     "483588b6"
    ],
@@ -814,26 +814,26 @@
    "minuti_stimati": 3.1,
    "parti": [
     "535dce07",
-    "6ce63943",
-    "00c6adc1",
-    "f563170e",
     "619da0fb",
-    "79e3c0f5",
     "0f8a2b97",
+    "79e3c0f5",
     "2e37e5ce",
-    "4196b26c",
-    "9df13399",
     "c704b5b4",
+    "4196b26c",
+    "6ce63943",
     "03e9d1c8",
-    "0d1a59d2",
-    "994bc332",
-    "9ac16dd7",
-    "2596d613",
-    "28514652",
     "cbfbda7e",
     "cbe79769",
+    "9df13399",
+    "00c6adc1",
+    "2c74c560",
     "f59f4fbd",
-    "2c74c560"
+    "0d1a59d2",
+    "994bc332",
+    "f563170e",
+    "9ac16dd7",
+    "2596d613",
+    "28514652"
    ],
    "fuori_uso": []
   },
@@ -855,21 +855,21 @@
    "minuti_stimati": 2.0,
    "parti": [
     "f88bc4ce",
-    "a75694d0",
     "8ed1c71a",
-    "4a6e68e2",
     "7bb49317",
     "6ae4d014",
     "bc016b42",
-    "a0a7f7d9",
     "d41b19ee",
-    "64d5d182",
     "3c783442",
     "5336eebf",
-    "c6afb935",
     "792aa5ff",
     "3a796f0a",
     "3c8ba63f",
+    "a0a7f7d9",
+    "64d5d182",
+    "a75694d0",
+    "c6afb935",
+    "4a6e68e2",
     "92741a25"
    ],
    "fuori_uso": []
@@ -881,9 +881,9 @@
    "parti": [
     "85877725",
     "faab0326",
-    "3c3e2e61",
     "783b1e18",
-    "1ad54bd2"
+    "1ad54bd2",
+    "3c3e2e61"
    ],
    "fuori_uso": []
   },
@@ -916,9 +916,9 @@
    "minuti_stimati": 0.7,
    "parti": [
     "d3692b8d",
-    "26856ef7",
     "42d876e0",
     "16deb83a",
+    "26856ef7",
     "9b81944a",
     "27a7864e",
     "29a47a12",
@@ -1610,7 +1610,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 99,
+     "riga": 101,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1626,7 +1626,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 100,
+     "riga": 102,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1642,7 +1642,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 102,
+     "riga": 104,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1658,7 +1658,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 102,
+     "riga": 104,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -1674,13 +1674,13 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 103,
+     "riga": 105,
      "tipo": "messaggio",
      "parte": 0
     },
     {
      "file": "sistemi.fav",
-     "riga": 114,
+     "riga": 116,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1696,13 +1696,13 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 103,
+     "riga": 105,
      "tipo": "finale",
      "parte": 0
     },
     {
      "file": "sistemi.fav",
-     "riga": 114,
+     "riga": 116,
      "tipo": "finale",
      "parte": 0
     }
@@ -1718,7 +1718,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 105,
+     "riga": 107,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1734,13 +1734,13 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 105,
+     "riga": 107,
      "tipo": "messaggio",
      "parte": 1
     },
     {
      "file": "sistemi.fav",
-     "riga": 108,
+     "riga": 110,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -1756,7 +1756,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 106,
+     "riga": 108,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1772,7 +1772,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 106,
+     "riga": 108,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -1788,7 +1788,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 108,
+     "riga": 110,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1804,13 +1804,13 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 109,
+     "riga": 111,
      "tipo": "messaggio",
      "parte": 0
     },
     {
      "file": "sistemi.fav",
-     "riga": 115,
+     "riga": 117,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1826,13 +1826,13 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 109,
+     "riga": 111,
      "tipo": "finale",
      "parte": 0
     },
     {
      "file": "sistemi.fav",
-     "riga": 115,
+     "riga": 117,
      "tipo": "finale",
      "parte": 0
     }
@@ -1848,7 +1848,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 116,
+     "riga": 118,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1864,7 +1864,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 116,
+     "riga": 118,
      "tipo": "finale",
      "parte": 0
     }
@@ -1880,7 +1880,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 124,
+     "riga": 126,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1896,7 +1896,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 127,
+     "riga": 129,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -1912,7 +1912,7 @@
    "fonti": [
     {
      "file": "sistemi.fav",
-     "riga": 128,
+     "riga": 130,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -2046,7 +2046,7 @@
     },
     {
      "file": "z6-colline.fav",
-     "riga": 32,
+     "riga": 36,
      "tipo": "descrizione",
      "parte": 2
     }
@@ -6014,6 +6014,12 @@
      "riga": 58,
      "tipo": "descrizione",
      "parte": 0
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 146,
+     "tipo": "messaggio",
+     "parte": 0
     }
    ],
    "categoria": "testo",
@@ -6672,6 +6678,12 @@
      "riga": 138,
      "tipo": "messaggio",
      "parte": 0
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 144,
+     "tipo": "messaggio",
+     "parte": 0
     }
    ],
    "categoria": "testo",
@@ -6686,6 +6698,12 @@
     {
      "file": "z3-invaso.fav",
      "riga": 139,
+     "tipo": "messaggio",
+     "parte": 0
+    },
+    {
+     "file": "z3-invaso.fav",
+     "riga": 145,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -6733,7 +6751,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 143,
+     "riga": 148,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -6749,7 +6767,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 144,
+     "riga": 149,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -6765,7 +6783,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 145,
+     "riga": 150,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -6781,7 +6799,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 150,
+     "riga": 155,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -6797,7 +6815,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 153,
+     "riga": 158,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -6814,7 +6832,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 153,
+     "riga": 158,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -6830,7 +6848,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 153,
+     "riga": 158,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -6847,7 +6865,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 154,
+     "riga": 159,
      "tipo": "opzione",
      "parte": 0
     }
@@ -6863,7 +6881,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 155,
+     "riga": 160,
      "tipo": "opzione",
      "parte": 0
     }
@@ -6879,7 +6897,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 156,
+     "riga": 161,
      "tipo": "opzione",
      "parte": 0
     }
@@ -6895,7 +6913,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 158,
+     "riga": 163,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -6912,7 +6930,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 158,
+     "riga": 163,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -6928,7 +6946,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 158,
+     "riga": 163,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -6945,7 +6963,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 161,
+     "riga": 166,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -6961,7 +6979,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 161,
+     "riga": 166,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -6978,7 +6996,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 161,
+     "riga": 166,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -6994,7 +7012,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 166,
+     "riga": 171,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7010,7 +7028,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 167,
+     "riga": 172,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7026,7 +7044,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 170,
+     "riga": 175,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7042,7 +7060,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 173,
+     "riga": 178,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7058,7 +7076,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 174,
+     "riga": 179,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7074,7 +7092,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 174,
+     "riga": 179,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -7090,7 +7108,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 174,
+     "riga": 179,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -7106,7 +7124,7 @@
    "fonti": [
     {
      "file": "z3-invaso.fav",
-     "riga": 180,
+     "riga": 185,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -7812,7 +7830,7 @@
     },
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -12725,7 +12743,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 23,
+     "riga": 27,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12741,7 +12759,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 26,
+     "riga": 30,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12757,7 +12775,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 26,
+     "riga": 30,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -12773,7 +12791,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 26,
+     "riga": 30,
      "tipo": "descrizione",
      "parte": 2
     }
@@ -12789,7 +12807,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 29,
+     "riga": 33,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12805,7 +12823,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 29,
+     "riga": 33,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -12821,7 +12839,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 29,
+     "riga": 33,
      "tipo": "descrizione",
      "parte": 2
     }
@@ -12837,7 +12855,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 32,
+     "riga": 36,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12853,7 +12871,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 32,
+     "riga": 36,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -12869,7 +12887,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 35,
+     "riga": 39,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12885,7 +12903,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 38,
+     "riga": 42,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12901,7 +12919,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 38,
+     "riga": 42,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -12917,7 +12935,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 38,
+     "riga": 42,
      "tipo": "descrizione",
      "parte": 2
     }
@@ -12933,7 +12951,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 52,
+     "riga": 56,
      "tipo": "posto",
      "parte": 0
     }
@@ -12949,7 +12967,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 53,
+     "riga": 57,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12965,7 +12983,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 58,
+     "riga": 62,
      "tipo": "posto",
      "parte": 0
     }
@@ -12981,7 +12999,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 59,
+     "riga": 63,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -12997,7 +13015,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 65,
+     "riga": 69,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -13013,7 +13031,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 65,
+     "riga": 69,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -13029,7 +13047,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 69,
+     "riga": 73,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -13045,7 +13063,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 69,
+     "riga": 73,
      "tipo": "descrizione",
      "parte": 1
     }
@@ -13061,7 +13079,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 74,
+     "riga": 78,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -13077,7 +13095,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 77,
+     "riga": 81,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13093,7 +13111,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 77,
+     "riga": 81,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13110,7 +13128,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 78,
+     "riga": 82,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13127,7 +13145,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 78,
+     "riga": 82,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13143,7 +13161,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 78,
+     "riga": 82,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13160,7 +13178,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 79,
+     "riga": 83,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13176,7 +13194,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 80,
+     "riga": 84,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13192,7 +13210,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 81,
+     "riga": 85,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13208,7 +13226,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 82,
+     "riga": 86,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13224,7 +13242,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 83,
+     "riga": 87,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13240,7 +13258,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 84,
+     "riga": 88,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13256,13 +13274,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 0
     },
     {
      "file": "z6-colline.fav",
-     "riga": 87,
+     "riga": 91,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13279,13 +13297,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 1
     },
     {
      "file": "z6-colline.fav",
-     "riga": 87,
+     "riga": 91,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13301,13 +13319,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 2
     },
     {
      "file": "z6-colline.fav",
-     "riga": 87,
+     "riga": 91,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13324,13 +13342,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 3
     },
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo",
      "parte": 3
     }
@@ -13346,7 +13364,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 4
     }
@@ -13363,7 +13381,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 5
     }
@@ -13379,7 +13397,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 86,
+     "riga": 90,
      "tipo": "dialogo",
      "parte": 6
     }
@@ -13396,7 +13414,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 88,
+     "riga": 92,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13412,7 +13430,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 91,
+     "riga": 95,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13429,7 +13447,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 91,
+     "riga": 95,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13445,7 +13463,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 91,
+     "riga": 95,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13462,7 +13480,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13478,7 +13496,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13495,13 +13513,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo",
      "parte": 2
     },
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13517,13 +13535,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 94,
+     "riga": 98,
      "tipo": "dialogo",
      "parte": 3
     },
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo",
      "parte": 3
     }
@@ -13540,13 +13558,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 95,
+     "riga": 99,
      "tipo": "opzione",
      "parte": 0
     },
     {
      "file": "z6-colline.fav",
-     "riga": 97,
+     "riga": 101,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13562,7 +13580,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13578,7 +13596,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 96,
+     "riga": 100,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13595,7 +13613,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13612,7 +13630,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13628,7 +13646,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13645,7 +13663,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 99,
+     "riga": 103,
      "tipo": "dialogo",
      "parte": 4
     }
@@ -13662,7 +13680,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 102,
+     "riga": 106,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13679,7 +13697,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 102,
+     "riga": 106,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13695,7 +13713,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 102,
+     "riga": 106,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13712,7 +13730,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 103,
+     "riga": 107,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13729,7 +13747,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 104,
+     "riga": 108,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13745,7 +13763,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 105,
+     "riga": 109,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13761,7 +13779,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 106,
+     "riga": 110,
      "tipo": "opzione",
      "parte": 0
     }
@@ -13777,7 +13795,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13793,7 +13811,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13810,13 +13828,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo",
      "parte": 2
     },
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13832,13 +13850,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 108,
+     "riga": 112,
      "tipo": "dialogo",
      "parte": 3
     },
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo",
      "parte": 3
     }
@@ -13855,7 +13873,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13871,7 +13889,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 109,
+     "riga": 113,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13888,7 +13906,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 115,
+     "riga": 119,
      "tipo": "descrizione",
      "parte": 0
     }
@@ -13904,7 +13922,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 118,
+     "riga": 122,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13920,7 +13938,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 118,
+     "riga": 122,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13937,13 +13955,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo",
      "parte": 0
     },
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -13960,7 +13978,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -13976,7 +13994,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -13993,25 +14011,25 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo",
      "parte": 3
     },
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo",
      "parte": 3
     },
     {
      "file": "z6-colline.fav",
-     "riga": 121,
+     "riga": 125,
      "tipo": "dialogo",
      "parte": 1
     },
     {
      "file": "z6-colline.fav",
-     "riga": 122,
+     "riga": 126,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -14027,13 +14045,13 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 119,
+     "riga": 123,
      "tipo": "dialogo",
      "parte": 4
     },
     {
      "file": "z6-colline.fav",
-     "riga": 122,
+     "riga": 126,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -14050,7 +14068,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -14066,7 +14084,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -14083,7 +14101,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 120,
+     "riga": 124,
      "tipo": "dialogo",
      "parte": 4
     }
@@ -14100,7 +14118,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 121,
+     "riga": 125,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -14117,7 +14135,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 121,
+     "riga": 125,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -14134,7 +14152,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 122,
+     "riga": 126,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -14151,7 +14169,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 123,
+     "riga": 127,
      "tipo": "opzione",
      "parte": 0
     }
@@ -14167,7 +14185,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 124,
+     "riga": 128,
      "tipo": "opzione",
      "parte": 0
     }
@@ -14183,7 +14201,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 125,
+     "riga": 129,
      "tipo": "opzione",
      "parte": 0
     }
@@ -14199,7 +14217,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 126,
+     "riga": 130,
      "tipo": "opzione",
      "parte": 0
     }
@@ -14215,7 +14233,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 128,
+     "riga": 132,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -14231,7 +14249,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 128,
+     "riga": 132,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -14248,7 +14266,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 131,
+     "riga": 135,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -14265,7 +14283,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 131,
+     "riga": 135,
      "tipo": "dialogo",
      "parte": 1
     }
@@ -14281,7 +14299,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 131,
+     "riga": 135,
      "tipo": "dialogo",
      "parte": 2
     }
@@ -14298,7 +14316,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 134,
+     "riga": 138,
      "tipo": "dialogo",
      "parte": 0
     }
@@ -14315,7 +14333,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 138,
+     "riga": 142,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -14331,7 +14349,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 141,
+     "riga": 145,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -14347,19 +14365,19 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 142,
+     "riga": 146,
      "tipo": "messaggio",
      "parte": 0
     },
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 0
     },
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -14375,19 +14393,19 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 142,
+     "riga": 146,
      "tipo": "messaggio",
      "parte": 1
     },
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 1
     },
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -14404,7 +14422,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 142,
+     "riga": 146,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -14420,7 +14438,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -14436,7 +14454,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 3
     }
@@ -14453,7 +14471,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 4
     }
@@ -14469,7 +14487,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 143,
+     "riga": 147,
      "tipo": "messaggio",
      "parte": 5
     }
@@ -14486,7 +14504,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -14502,7 +14520,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 144,
+     "riga": 148,
      "tipo": "messaggio",
      "parte": 3
     }
@@ -14519,7 +14537,7 @@
    "fonti": [
     {
      "file": "z6-colline.fav",
-     "riga": 148,
+     "riga": 152,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16039,7 +16057,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 114,
+     "riga": 115,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16055,7 +16073,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 117,
+     "riga": 118,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16071,7 +16089,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 118,
+     "riga": 119,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16087,7 +16105,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 119,
+     "riga": 120,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16103,7 +16121,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 120,
+     "riga": 121,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16119,7 +16137,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 123,
+     "riga": 124,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16135,7 +16153,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 124,
+     "riga": 125,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16151,7 +16169,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 125,
+     "riga": 126,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16167,7 +16185,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 128,
+     "riga": 129,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16183,7 +16201,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 128,
+     "riga": 129,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -16200,7 +16218,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 128,
+     "riga": 129,
      "tipo": "messaggio",
      "parte": 2
     }
@@ -16216,7 +16234,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16232,7 +16250,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio",
      "parte": 1
     }
@@ -16249,7 +16267,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 129,
+     "riga": 130,
      "tipo": "messaggio",
      "parte": 3
     }
@@ -16258,15 +16276,15 @@
    "tono": "calmo",
    "blocco": "cosimo"
   },
-  "d27749b6": {
+  "484629e2": {
    "voce": "narratore",
    "zona": "z7",
-   "testo": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale.",
-   "parole": 39,
+   "testo": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale.",
+   "parole": 32,
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 130,
+     "riga": 131,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16282,7 +16300,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 0
     }
@@ -16298,7 +16316,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 1
     }
@@ -16314,7 +16332,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 2
     }
@@ -16330,7 +16348,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 3
     }
@@ -16346,7 +16364,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 4
     }
@@ -16362,7 +16380,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 5
     }
@@ -16378,7 +16396,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 6
     }
@@ -16394,7 +16412,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 7
     }
@@ -16410,7 +16428,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 8
     }
@@ -16426,7 +16444,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 134,
+     "riga": 135,
      "tipo": "testo",
      "parte": 9
     }
@@ -16442,7 +16460,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 143,
+     "riga": 144,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16458,7 +16476,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 143,
+     "riga": 144,
      "tipo": "finale",
      "parte": 0
     }
@@ -16474,7 +16492,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 145,
+     "riga": 146,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16490,7 +16508,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 145,
+     "riga": 146,
      "tipo": "finale",
      "parte": 0
     }
@@ -16506,7 +16524,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 148,
+     "riga": 149,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16522,7 +16540,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 148,
+     "riga": 149,
      "tipo": "finale",
      "parte": 0
     }
@@ -16538,7 +16556,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 151,
+     "riga": 152,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16554,7 +16572,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 151,
+     "riga": 152,
      "tipo": "finale",
      "parte": 0
     }
@@ -16570,7 +16588,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 154,
+     "riga": 155,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16586,7 +16604,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 154,
+     "riga": 155,
      "tipo": "finale",
      "parte": 0
     }
@@ -16602,7 +16620,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 157,
+     "riga": 158,
      "tipo": "messaggio",
      "parte": 0
     }
@@ -16618,7 +16636,7 @@
    "fonti": [
     {
      "file": "z7-guado.fav",
-     "riga": 157,
+     "riga": 158,
      "tipo": "finale",
      "parte": 0
     }
@@ -17501,7 +17519,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 99,
+   "riga": 101,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "La lingua ti si incolla al palato.",
@@ -17511,7 +17529,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 100,
+   "riga": 102,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Hai la lingua impastata. Devi bere.",
@@ -17521,7 +17539,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 102,
+   "riga": 104,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Le mani tremano, la vista si stringe ai bordi. (BEVI.)",
@@ -17532,7 +17550,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 103,
+   "riga": 105,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Le gambe cedono sul ciglio della strada. Da terra, i sassi scottano più dell'aria.",
@@ -17542,7 +17560,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 103,
+   "riga": 105,
    "tipo": "finale",
    "parlante": null,
    "origine": "La sete ti ha avuto prima di casa.",
@@ -17552,7 +17570,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 105,
+   "riga": 107,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Lo stomaco brontola. (MANGIA.)",
@@ -17563,7 +17581,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 106,
+   "riga": 108,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Lo stomaco ti si è chiuso. (MANGIA, se hai di che.)",
@@ -17574,7 +17592,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 108,
+   "riga": 110,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "La debolezza ti rallenta i passi. (MANGIA.)",
@@ -17585,7 +17603,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 109,
+   "riga": 111,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Non hai più la forza di rialzarti.",
@@ -17595,7 +17613,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 109,
+   "riga": 111,
    "tipo": "finale",
    "parlante": null,
    "origine": "La fame ti ha fermato lungo la strada.",
@@ -17605,7 +17623,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 114,
+   "riga": 116,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Le gambe cedono sul ciglio della strada. Da terra, i sassi scottano più dell'aria.",
@@ -17615,7 +17633,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 114,
+   "riga": 116,
    "tipo": "finale",
    "parlante": null,
    "origine": "La sete ti ha avuto prima di casa.",
@@ -17625,7 +17643,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 115,
+   "riga": 117,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Non hai più la forza di rialzarti.",
@@ -17635,7 +17653,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 115,
+   "riga": 117,
    "tipo": "finale",
    "parlante": null,
    "origine": "La fame ti ha fermato lungo la strada.",
@@ -17645,7 +17663,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 116,
+   "riga": 118,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Ti accasci, e non riparti più.",
@@ -17655,7 +17673,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 116,
+   "riga": 118,
    "tipo": "finale",
    "parlante": null,
    "origine": "Il viaggio finisce qui.",
@@ -17665,7 +17683,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 124,
+   "riga": 126,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Il corpo, per una volta, non chiede niente. Ti senti un poco più in forze.",
@@ -17675,7 +17693,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 127,
+   "riga": 129,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Tanica e damigiana sono piene fino all'orlo: il resto lo lasci andare.",
@@ -17685,7 +17703,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 128,
+   "riga": 130,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "La tanica è piena fino all'orlo: il resto lo lasci andare.",
@@ -17695,7 +17713,7 @@
   },
   {
    "file": "sistemi.fav",
-   "riga": 133,
+   "riga": 135,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Vita [vita]/10 · Sete [sete] · Fame [fame] · Acqua [acqua] · Cibo [cibo]",
@@ -19188,7 +19206,37 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 143,
+   "riga": 144,
+   "tipo": "messaggio",
+   "parlante": null,
+   "origine": "Leghi il filtro alla bocca della pompa e tiri lo stantuffo: viene su un'acqua torbida che si schiarisce nella tela. Ci sciogli una pastiglia, aspetti che il cloro lavori. Poi bevi a lungo, e riempi tanica e damigiana fino all'orlo. Per una volta, hai acqua da non contare.",
+   "parti": [
+    "15fcebad"
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 145,
+   "tipo": "messaggio",
+   "parlante": null,
+   "origine": "Leghi il filtro alla bocca della pompa e tiri lo stantuffo: l'acqua si schiarisce nella tela. Ci sciogli una pastiglia, aspetti. Poi bevi a lungo e riempi la tanica fino all'orlo. Acqua vera, finalmente.",
+   "parti": [
+    "bbbf8112"
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 146,
+   "tipo": "messaggio",
+   "parlante": null,
+   "origine": "Una calza di tela gonfia di carbone tritato e sabbia. Toglie il torbido e parte del sale, ma da sola non basta a togliere il veleno: ci vuole anche il trattamento.",
+   "parti": [
+    "1c2498ee"
+   ]
+  },
+  {
+   "file": "z3-invaso.fav",
+   "riga": 148,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Tiri lo stantuffo e lasci colare l'acqua nel filtro, adagio. Senza pastiglie sa di ferro e di sale, ma passa. Iole non alza gli occhi.",
@@ -19198,7 +19246,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 144,
+   "riga": 149,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "La tanica è ancora buona. Quest'acqua di ferro la tieni per quando servirà davvero.",
@@ -19208,7 +19256,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 145,
+   "riga": 150,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Senza filtro né trattamento, la pompa tira su solo veleno salato.",
@@ -19218,7 +19266,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 150,
+   "riga": 155,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Un uomo cotto dal sole e dal sale, le labbra spaccate che parlano a fatica. Raccoglie cristalli come se fossero ancora soldi. Beve di nascosto dalle pozze, e si vede.",
@@ -19228,7 +19276,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 153,
+   "riga": 158,
    "tipo": "dialogo",
    "parlante": "Rocco",
    "origine": "«Acqua? Qui non si chiede acqua.» Ride, e le croste delle labbra si aprono. «C'è il sale. Quello sì. Quello non finisce mai.»",
@@ -19240,7 +19288,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 154,
+   "riga": 159,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Quella pozza in fondo sembra più chiara: si beve?",
@@ -19250,7 +19298,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 155,
+   "riga": 160,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Stai bevendo dalle pozze, vero?",
@@ -19260,7 +19308,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 156,
+   "riga": 161,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Tieniti il sale.",
@@ -19270,7 +19318,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 158,
+   "riga": 163,
    "tipo": "dialogo",
    "parlante": "Rocco",
    "origine": "«Quella? Quella è buona.» Ti guarda di sottecchi, troppo svelto. «Più in là è meno salata, fidati. Bevi e cammini meglio.»",
@@ -19282,7 +19330,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 159,
+   "riga": 164,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -19290,7 +19338,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 161,
+   "riga": 166,
    "tipo": "dialogo",
    "parlante": "Rocco",
    "origine": "Si passa la lingua sulle croste. «Una volta che cominci, non smetti. La sete dopo è peggio. Ma intanto è acqua, no?» Non aspetta risposta.",
@@ -19302,7 +19350,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 162,
+   "riga": 167,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -19310,7 +19358,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 166,
+   "riga": 171,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Ti inginocchi e bevi a mani giunte dalla pozza. Per un attimo è sollievo. Poi il sale ti chiude la gola peggio di prima, e lo stomaco si torce in un crampo.",
@@ -19320,7 +19368,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 167,
+   "riga": 172,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Non c'è acqua salmastra qui a portata di mano.",
@@ -19330,7 +19378,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 170,
+   "riga": 175,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Il riverbero del sale ti cuoce gli occhi; la gola si secca solo a stare qui.",
@@ -19340,7 +19388,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 173,
+   "riga": 178,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "La condotta scende verso la statale, ma di là c'è una traversata peggiore di quella alle spalle. Con la tanica com'è adesso, non arrivi a metà. Fa' prima funzionare la pompa.",
@@ -19350,7 +19398,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 174,
+   "riga": 179,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Hai fatto funzionare la pompa, ma ti sei già bevuto mezza tanica. Riempila alla pompa (ATTINGI), prima di scendere.",
@@ -19362,7 +19410,7 @@
   },
   {
    "file": "z3-invaso.fav",
-   "riga": 180,
+   "riga": 185,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Ti cali nella condotta con la tanica piena e pesante d'acqua vera. L'invaso morto resta dietro, bianco e fermo. Davanti, la statale, e chi la tiene.",
@@ -21812,7 +21860,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 23,
+   "riga": 27,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "La mulattiera si fa ripida tra muretti a secco crollati. Il fiato si accorcia, la pietra rimanda il caldo del giorno e già promette il freddo della notte. A NORD si sale a un pianoro; a EST una cappella diroccata; a SUD si ridiscende al paese.",
@@ -21822,7 +21870,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 26,
+   "riga": 30,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Un pianoro di ginestra e roccia, il vento che non smette. TORE muove poche pecore tra le pietre, l'ultimo che lavora la terra alta. (PARLA CON Tore.) A OVEST una grotta abitata; a EST una sorgente; a NORD il valico verso il guado; a SUD il sentiero.",
@@ -21834,7 +21882,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 29,
+   "riga": 33,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Una grotta chiusa da un muro a secco e una porta di tavole. Dentro, al buio, ONOFRIO: barba lunga, occhi fermi, un coltellino che lavora un pezzo di legno. (PARLA CON Onofrio.) Si esce a EST.",
@@ -21846,7 +21894,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 32,
+   "riga": 36,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Una vena d'acqua che esce dalla roccia e sparisce tra i sassi, fredda, viva, dimenticata da tutti tranne le bestie. (ATTINGI per riempire la tanica.) Si torna a OVEST.",
@@ -21858,7 +21906,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 35,
+   "riga": 39,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Una cappella senza tetto, l'altare spaccato, le panche ribaltate. Si torna a OVEST.",
@@ -21868,7 +21916,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 38,
+   "riga": 42,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Il punto più alto della salita. Di qua le colline finiscono e il terreno ricomincia a scendere, verso un greto e un guado. Oltre, lo sai, c'è Acquamorta. (Al guado: USA LA LETTERA SU Cosimo; col fucile, ATTACCA Cosimo o LASCIA IL FUCILE.) A NORD si scende al guado; a SUD il pianoro.",
@@ -21880,7 +21928,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 52,
+   "riga": 56,
    "tipo": "posto",
    "parlante": null,
    "origine": "In una fessura del muro, un SANTINO consunto.",
@@ -21890,7 +21938,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 53,
+   "riga": 57,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Un santino di carta, la figura sbiadita fino a non riconoscersi. Dietro, a matita, un nome da bambino, il tuo cognome e due date troppo vicine.",
@@ -21900,7 +21948,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 58,
+   "riga": 62,
    "tipo": "posto",
    "parlante": null,
    "origine": "Sull'unica panca rimasta in piedi, una COPERTA di lana piegata da qualcuno che non è più tornato a prenderla.",
@@ -21910,7 +21958,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 59,
+   "riga": 63,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Una coperta di lana grezza, che sa di fumo. Lassù, di notte, vale più del pane.",
@@ -21920,7 +21968,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 65,
+   "riga": 69,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "La lettera che Cosimo scrisse e non spedì mai. La grafia parte ferma e si sfalda riga dopo riga. Non l'hai ancora letta tutta: certe cose si leggono una volta sola, e davanti a chi le ha scritte. (Al guado: USA LA LETTERA SU Cosimo.)",
@@ -21931,7 +21979,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 69,
+   "riga": 73,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Un fucile da caccia a due colpi, oliato di fresco da mani che non cacciano più niente. Carico. Onofrio non ti ha detto per chi lo teneva pronto. (Al guado: ATTACCA Cosimo. Oppure posalo: LASCIA IL FUCILE.)",
@@ -21942,7 +21990,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 74,
+   "riga": 78,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Vecchio quanto i muri a secco là fuori. Ha smesso di scendere a valle quando laggiù non c'era più niente che gli servisse. Intaglia anche al buio, a memoria, e non posa il legno nemmeno per parlare.",
@@ -21952,7 +22000,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 77,
+   "riga": 81,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "Il coltellino ha ripreso a lavorare il legno. «Chiedi, finché ho voglia di rispondere.»",
@@ -21963,7 +22011,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 78,
+   "riga": 82,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Non scendo, non parlo, non prego più. Cosa vuoi da un vecchio rimasto.» Poi ti mette a fuoco, e il coltellino si ferma. «Ma tu… io ti conosco. Tu sei di quella casa.»",
@@ -21975,7 +22023,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 79,
+   "riga": 83,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Cosa è successo, ad Acquamorta?",
@@ -21985,7 +22033,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 80,
+   "riga": 84,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Ti mostro questo cavallo di legno.",
@@ -21995,7 +22043,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 81,
+   "riga": 85,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Ti mostro questo santino.",
@@ -22005,7 +22053,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 82,
+   "riga": 86,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Devo passare il guado.",
@@ -22015,7 +22063,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 83,
+   "riga": 87,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Mi serve il tuo aiuto, per il guado.",
@@ -22025,7 +22073,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 84,
+   "riga": 88,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Lasciami stare anche tu.",
@@ -22035,7 +22083,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 86,
+   "riga": 90,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Sei andato via per mandare i soldi. Per un po' sono arrivati, i soldi. Poi l'acqua se n'è andata, e i soldi non si bevono.» Tace, sceglie le parole come sassi. «Il piccolo per primo, l'estate della febbre. Lei un mese dopo. Cosimo li ha messi sotto terra da solo, dietro la casa, e non ha voluto nessuno ad aiutarlo.» Soffia via un truciolo. «Giù al paese hai rimesso in piedi uno con la febbre, mi hanno detto.» Un'altra passata di lama. «Quell'estate, qui, le medicine non le aveva nessuno.»",
@@ -22051,7 +22099,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 87,
+   "riga": 91,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Sei andato via per mandare i soldi. Per un po' sono arrivati, i soldi. Poi l'acqua se n'è andata, e i soldi non si bevono.» Tace, sceglie le parole come sassi. «Il piccolo per primo, l'estate della febbre. Lei un mese dopo. Cosimo li ha messi sotto terra da solo, dietro la casa, e non ha voluto nessuno ad aiutarlo.»",
@@ -22063,7 +22111,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 88,
+   "riga": 92,
    "tipo": "opzione",
    "parlante": null,
    "origine": "E il biglietto che diceva di non tornare?",
@@ -22073,7 +22121,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 89,
+   "riga": 93,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22081,7 +22129,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 91,
+   "riga": 95,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Quella riga l'ha scritta Cosimo. Il perché chiedilo a lui.» Si gratta la barba. «Poi ne scrisse un'altra, di notte, e non la spedì. Ce l'ho io. Lui non sa che ce l'ho.»",
@@ -22093,7 +22141,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 92,
+   "riga": 96,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22101,7 +22149,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 94,
+   "riga": 98,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "Prende il cavallo di legno con due dita, lo gira. Per un attimo il vecchio non c'è più, c'è un uomo. «Era del piccolo. Lo so perché glielo intagliai io.» Te lo rende. «Adesso ascolta.»",
@@ -22114,7 +22162,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 95,
+   "riga": 99,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Cosa mi dai?",
@@ -22124,7 +22172,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 96,
+   "riga": 100,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "Lo prende e gira il retro verso la poca luce. Legge i nomi senza muovere le labbra. «L'ho messo io, nella cappella. Qualcuno doveva.» Te lo rende. «Adesso ascolta.»",
@@ -22137,7 +22185,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 97,
+   "riga": 101,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Cosa mi dai?",
@@ -22147,7 +22195,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 99,
+   "riga": 103,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Il guado.» Il coltellino riprende a grattare il legno. «Ne sono passati, di quelli che chiedevano. Io non do niente a chi non so chi è.» Soffia via un truciolo. «Portami qualcosa di quella casa. Allora parliamo.»",
@@ -22161,7 +22209,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 100,
+   "riga": 104,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22169,7 +22217,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 102,
+   "riga": 106,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Al guado c'è Cosimo, e non ti lascia passare. Posso darti una cosa sola.» Indica il buio della grotta. «La lettera che non spedì: portagliela, e mettilo davanti a quello che ha scritto. O il fucile: e fattela tu, la strada. Scegli, e va'.»",
@@ -22181,7 +22229,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 103,
+   "riga": 107,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "«Ho già dato. Quello che hai in mano è la tua scelta, ormai.»",
@@ -22191,7 +22239,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 104,
+   "riga": 108,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Dammi la lettera.",
@@ -22201,7 +22249,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 105,
+   "riga": 109,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Dammi il fucile.",
@@ -22211,7 +22259,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 106,
+   "riga": 110,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Devo pensarci.",
@@ -22221,7 +22269,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 108,
+   "riga": 112,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "Indica una mensola in fondo, nel buio. «È là, piegata dentro il messale. Prendila tu: io non la tocco più.» Poi, piano: «Va'. E qualunque cosa fai al guado, falla guardandolo in faccia.»",
@@ -22234,7 +22282,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 109,
+   "riga": 113,
    "tipo": "dialogo",
    "parlante": "Onofrio",
    "origine": "Indica il chiodo sopra la porta. «È là, carico. Prendilo tu: io non lo tocco più.» Poi, piano: «Va'. E qualunque cosa fai al guado, falla guardandolo in faccia.»",
@@ -22247,7 +22295,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 110,
+   "riga": 114,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22255,7 +22303,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 115,
+   "riga": 119,
    "tipo": "descrizione",
    "parlante": null,
    "origine": "Asciutto, la faccia screpolata dal vento. Conta le pecore a mezza voce anche mentre ti parla.",
@@ -22265,7 +22313,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 118,
+   "riga": 122,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "Ricomincia a contare da capo, a mezza voce. «Che altro?»",
@@ -22276,7 +22324,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 119,
+   "riga": 123,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire di lasciarti passare.» Conta una pecora. «Ha mandato a dire anche il resto.» Studia da che parte vieni. «Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
@@ -22290,7 +22338,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 120,
+   "riga": 124,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire di lasciarti passare.» Conta una pecora, e quasi sorride. «Ha mandato a dire anche che al casello hai tirato fuori un ferro vuoto, e che l'altro ha fatto calma, calma.» Studia da che parte vieni. «Quassù i ferri vuoti non li tiriamo fuori. Ma ho formaggio, se hai da scambiare. Acqua, magari.»",
@@ -22304,7 +22352,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 121,
+   "riga": 125,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire che lasci qualcosa a chi resta.» Studia da che parte vieni. «Gente così, quassù, si ferma poco. Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
@@ -22316,7 +22364,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 122,
+   "riga": 126,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Quassù non sale più nessuno, e tu invece sali. Rosaria ha mandato a dire che sei uno a posto.» Studia da che parte vieni. «Ho formaggio, se hai da scambiare. Acqua, magari: di quella, quassù, se ne beve poca.»",
@@ -22328,7 +22376,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 123,
+   "riga": 127,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Ti do un po' d'acqua per del formaggio.",
@@ -22338,7 +22386,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 124,
+   "riga": 128,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Chi c'è, al guado?",
@@ -22348,7 +22396,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 125,
+   "riga": 129,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Il vecchio nella grotta?",
@@ -22358,7 +22406,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 126,
+   "riga": 130,
    "tipo": "opzione",
    "parlante": null,
    "origine": "Tiro avanti.",
@@ -22368,7 +22416,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 128,
+   "riga": 132,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "Taglia una fetta di pecorino duro e te la passa. «Roba che cammina con te per giorni.»",
@@ -22379,7 +22427,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 129,
+   "riga": 133,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22387,7 +22435,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 131,
+   "riga": 135,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Uno che non lascia passare. Sta là da quando il paese è morto, a guardia di niente.» Conta una pecora, poi un'altra. «Tuo fratello, dicono giù al paese. Io non chiedo.»",
@@ -22399,7 +22447,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 132,
+   "riga": 136,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22407,7 +22455,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 134,
+   "riga": 138,
    "tipo": "dialogo",
    "parlante": "Tore",
    "origine": "«Onofrio non parla con anima viva. Con te, forse, se gli porti qualcosa di casa tua. È l'unico che sappia com'è andata davvero, laggiù.»",
@@ -22417,7 +22465,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 135,
+   "riga": 139,
    "tipo": "opzione",
    "parlante": null,
    "origine": "…",
@@ -22425,7 +22473,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 138,
+   "riga": 142,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Metti la tanica sotto la vena. Viene su un'acqua che sa di pietra e di freddo, la prima acqua buona che non devi a nessuno. La vena è sottile: per riempire ci vuole tempo.",
@@ -22435,7 +22483,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 141,
+   "riga": 145,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Quassù il vento passa attraverso la camicia. Tremi, e tremare prosciuga.",
@@ -22445,7 +22493,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 142,
+   "riga": 146,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi, e lui non chiede più.",
@@ -22457,7 +22505,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 143,
+   "riga": 147,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi. «Mi hai detto del male che hai fatto.» Lo dice piano, senza accusa. «Se là devi farne ancora, dimmelo prima. Io resto indietro, ma voglio saperlo.»",
@@ -22472,7 +22520,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 144,
+   "riga": 148,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe si ferma a riprendere fiato e guarda giù, verso il greto. «È là, casa tua?» Non rispondi, e lui non chiede più. Poi, senza voltarsi: «Giù, ti ho chiesto una cosa, e mi hai detto di no. Io i conti li tengo.»",
@@ -22485,7 +22533,7 @@
   },
   {
    "file": "z6-colline.fav",
-   "riga": 148,
+   "riga": 152,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Guardi giù, verso il greto. Onofrio è stato chiaro: a Cosimo, a mani vuote, non ci si arriva. Torna da lui, e scegli cosa portargli.",
@@ -23062,7 +23110,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 114,
+   "riga": 115,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Cosimo ti guarda raccoglierlo. Annuisce appena, come chi aveva scommesso proprio su questo.",
@@ -23072,7 +23120,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 117,
+   "riga": 118,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Cosimo è tra te e l'altra riva. Non si guada, finché è lì in piedi a guardarti.",
@@ -23082,7 +23130,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 118,
+   "riga": 119,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo.",
@@ -23092,7 +23140,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 119,
+   "riga": 120,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e ti guarda le mani. Non per paura: per sapere.",
@@ -23102,7 +23150,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 120,
+   "riga": 121,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e tiene gli occhi sulle tue mani come su una cosa che gli hanno già raccontato.",
@@ -23112,7 +23160,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 123,
+   "riga": 124,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi.",
@@ -23122,7 +23170,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 124,
+   "riga": 125,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gliel'avevi detto. Adesso l'ha visto.",
@@ -23132,7 +23180,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 125,
+   "riga": 126,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gli avevi detto di no. Adesso non ha più niente da chiederti.",
@@ -23142,7 +23190,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 128,
+   "riga": 129,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Alla fontana secca Cosimo ti raggiunge. Si ferma un passo indietro. «Di come sei passato, si è saputo anche qui.» Non aggiunge altro, e non ti passa avanti.",
@@ -23154,7 +23202,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 129,
+   "riga": 130,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Alla fontana secca Cosimo ti raggiunge, e cammina un passo dietro di te. Parla senza fretta, come chi riprende un discorso. «Rosaria ha mandato un ragazzo su dai pastori, e i pastori scendono al greto per le bestie. Così si sa.» Una pausa. «Lo so da tre giorni, che arrivavi. So anche dove hai lasciato l'acqua.»",
@@ -23167,17 +23215,17 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 130,
+   "riga": 131,
    "tipo": "messaggio",
    "parlante": null,
-   "origine": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale.",
+   "origine": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale.",
    "parti": [
-    "d27749b6"
+    "484629e2"
    ]
   },
   {
    "file": "z7-guado.fav",
-   "riga": 134,
+   "riga": 135,
    "tipo": "testo",
    "parlante": null,
    "origine": "[se la fiducia di Saverio è almeno 3 oppure lo stato del cane è abbattuto oppure lo stato della pompa è attiva oppure lo stato del bluff è fatto oppure la vita di Vito è al massimo 0 oppure lo stato di Imma non è digiuna oppure lo stato della brocca è piena oppure lo stato di Pasquale è curato oppure l'anello è nel nulla]Dietro di te, la strada. [fine][se la fiducia di Saverio è almeno 3]Saverio ha preso il cibo e non ha detto grazie. [fine][se lo stato del cane è abbattuto]Nella serra il cane è rimasto giù, tra le casse. [fine][se lo stato della pompa è attiva]La pompa della diga tira acqua da bere. Il filtro è il tuo. [fine][se lo stato del bluff è fatto]Vito, al casello, ti ha fissato in faccia per ricordarsela. [fine][se la vita di Vito è al massimo 0]Contro la sbarra del casello Vito è rimasto seduto. [fine][se lo stato di Imma non è digiuna]Imma, sulla discesa, ha avuto da mangiare. [fine][se lo stato della brocca è piena]Dietro il banco di Rosaria c'è una brocca piena: l'acqua è la tua. [fine][se lo stato di Pasquale è curato]Pasquale, nel vicolo, ha la febbre rotta. L'orgoglio, quello no. [fine][se l'anello è nel nulla]La fede di lei Ciro l'ha rigirata controluce, al mercato, e non ha fatto domande. [fine]",
@@ -23196,7 +23244,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 143,
+   "riga": 144,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno e la vanga appoggiata al muro. Ti volti per chiamare Peppe, per abitudine, e ti ricordi che non c'è più nessuno da chiamare.\\n[i fili del viaggio]",
@@ -23214,7 +23262,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 143,
+   "riga": 144,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — La casa è tua. Il ragazzo che ti seguiva ha visto cosa sei disposto a fare per averla.",
@@ -23224,7 +23272,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 145,
+   "riga": 146,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno. Accanto, appoggiata al muro dove l'ha lasciata lui, la vanga.\\n[i fili del viaggio]",
@@ -23242,7 +23290,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 145,
+   "riga": 146,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — Sei entrato ad Acquamorta sopra il corpo di tuo fratello. La casa è tua, e non c'è più nessuno a cui dirlo.",
@@ -23252,7 +23300,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 148,
+   "riga": 149,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Entri, ma solo con gli occhi: due piatti, la sedia rovesciata, le due croci dietro. Poi ti volti. Peppe è fermo al cancello col suo fagotto e non entra: aspetta te. Saluti Cosimo senza una parola che basti e riprendi la strada dalla parte opposta, col ragazzo accanto che parla già di dove andrete.\\n[i fili del viaggio]",
@@ -23270,7 +23318,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 148,
+   "riga": 149,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — Hai trovato la casa, e hai scelto di non restarci. Qualcuno, almeno, lo porti via vivo.",
@@ -23280,7 +23328,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 151,
+   "riga": 152,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra: non ne è più capace. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Posi il cavallo di legno sulla più piccola. Non vi dite niente. Resti. La sera apparecchi per due; Cosimo mangia fuori, sul gradino, col piatto sulle ginocchia, e tu non gli chiedi di entrare.\\n[i fili del viaggio]",
@@ -23298,7 +23346,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 151,
+   "riga": 152,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — Sei tornato, e hai riportato a casa l'ultima cosa che restava da riportare.",
@@ -23308,7 +23356,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 154,
+   "riga": 155,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Tiri fuori la fede di lei e la infili nel nodo di corda che tiene insieme i legni della croce più grande. Cosimo guarda la fede, poi te, e per la prima volta è lui ad abbassare gli occhi. Resti.\\n[i fili del viaggio]",
@@ -23326,7 +23374,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 154,
+   "riga": 155,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — Sei tornato, e le hai riportato quello che era suo.",
@@ -23336,7 +23384,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 157,
+   "riga": 158,
    "tipo": "messaggio",
    "parlante": null,
    "origine": "Spingi la porta. La casa è vuota di tutto, anche di te. Dietro, due croci con i nomi ormai illeggibili. Vorresti posarci qualcosa di loro. Di loro non hai niente: l'hai barattato per strada, o non l'hai raccolto quando potevi. Cosimo resta al cancello, tu sulla soglia. Nessuno dei due entra.\\n[i fili del viaggio]",
@@ -23354,7 +23402,7 @@
   },
   {
    "file": "z7-guado.fav",
-   "riga": 157,
+   "riga": 158,
    "tipo": "finale",
    "parlante": null,
    "origine": "FINALE — Sei arrivato a casa con le mani vuote, e la casa se n'è accorta.",
@@ -23647,7 +23695,7 @@
  ],
  "da_attribuire": [],
  "dinamici_non_scomposti": {
-  "Vita [vita]/10 · Sete [sete] · Fame [fame] · Acqua [acqua] · Cibo [cibo]": "sistemi.fav:133",
-  "[i fili del viaggio]": "z7-guado.fav:157"
+  "Vita [vita]/10 · Sete [sete] · Fame [fame] · Acqua [acqua] · Cibo [cibo]": "sistemi.fav:135",
+  "[i fili del viaggio]": "z7-guado.fav:158"
  }
 }

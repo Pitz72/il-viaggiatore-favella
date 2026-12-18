@@ -263,6 +263,30 @@ def _applica_i_limiti(copia):
             d.esegui_conseguenze(copia)
 
 
+def _logorio_del_turno(copia):
+    """Quanto il luogo si riprende alla fine di questo stesso turno: il sole del tratto, il riverbero
+    del fondale, il vento del valico («Ogni turno se il giocatore è in …: aumenta la sete di 2»).
+    Nell'anteprima di un sorso non c'era, e il pulsante prometteva una sete che un attimo dopo
+    risaliva. {contatore: differenza}, solo ciò che si aggiunge ai tetti e ai pavimenti di
+    _applica_i_limiti. Il logorio lento («Ogni 3 turni») resta fuori: non dipende dal luogo.
+    I contatori della copia tornano com'erano."""
+    prima = dict(copia.variabili)
+    _applica_i_limiti(copia)
+    senza = dict(copia.variabili)
+    copia.variabili.clear()
+    copia.variabili.update(prima)
+    for d in copia.demoni:
+        if d.tipo != "ogni_turno" or not d.conseguenze:
+            continue
+        if all(isinstance(c, (ConseguenzaLimita, ConseguenzaContatore)) for c in d.conseguenze) and _vera(copia, d.condizione):
+            d.esegui_conseguenze(copia)
+    con = dict(copia.variabili)
+    copia.variabili.clear()
+    copia.variabili.update(prima)
+    return {k: v - senza[k] for k, v in con.items()
+            if isinstance(v, int) and not isinstance(v, bool) and v != senza.get(k)}
+
+
 def _anteprima_di(mondo, copia, cmd):
     """Il comando gira su `copia` (uguale a `mondo`): si confronta il prima e il dopo."""
     prima = _fotografia(mondo)
@@ -276,6 +300,7 @@ def _anteprima_di(mondo, copia, cmd):
     grezzo = _fotografia(copia)
     delta = {k: v - prima["contatori"].get(k, 0) for k, v in grezzo["contatori"].items()
              if v != prima["contatori"].get(k, 0)}
+    logorio = {} if errore else _logorio_del_turno(copia)
     _applica_i_limiti(copia)
     dopo = _fotografia(copia)
     # ciò che il gesto dà e il tetto rimanda indietro: «acqua 9 + 3 = 12, la tanica tiene 10»
@@ -299,7 +324,7 @@ def _anteprima_di(mondo, copia, cmd):
         "capito": not getattr(copia, "_turno_libero", False),
         "testo": uscita.getvalue(),
         "delta": delta, "stati": stati, "perde": perde, "ottiene": ottiene,
-        "dopo": dopo["contatori"], "sprecato": sprecato, "esito": dopo["esito"],
+        "dopo": dopo["contatori"], "sprecato": sprecato, "logorio": logorio, "esito": dopo["esito"],
         "dialogo": bool(copia.in_dialogo()),
     }
 

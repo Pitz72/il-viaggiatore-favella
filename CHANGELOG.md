@@ -8,6 +8,24 @@ passo stanno nel [diario di sviluppo](sviluppo/DIARIO.md).
 
 ## [Non rilasciato]
 
+## [1.46.1] - 2026-12-18
+
+Quattro correzioni nate dalla diretta di Pixel Debh del 16 dicembre 2026, in cui il gioco è stato giocato fino a un finale.
+
+### Corretto
+- **Tore baratta il formaggio una volta sola.** Con la sorgente a due passi, lo scambio «acqua per formaggio» si poteva ripetere
+  all'infinito e il cibo non finiva più.
+- **Il filtro sulla pompa della diga risponde.** «Usa il filtro sulla pompa» diceva soltanto che non aveva effetto. Adesso, con le
+  pastiglie in tasca, vale quanto usare le pastiglie; col solo filtro, dice che cosa manca.
+- **Bere sotto il sole: il pulsante dice la verità.** Prometteva «sete 7 → 3» e un attimo dopo la sete era a 5, perché nello stesso
+  turno il sole se ne riprende una parte. Ora sotto i numeri c'è scritto «qui la sete risale di 2». Vale dovunque il luogo asciuga:
+  il tratto al sole, il fondale senza occhiali, il valico senza niente addosso. Le regole della sete non cambiano.
+- **La scritta sul muro di Acquamorta** non dice più «con la data di tre giorni fa», che sembrava la data della partenza. La voce del
+  narratore, in italiano e in inglese, è quella di prima, senza quelle parole.
+
+Le partite salvate si caricano: il gioco le rigioca sulla storia corretta e avvisa. Una partita in cui si era barattato più volte con
+Tore può arrivare a un punto diverso.
+
 ## [1.46.0] - 2026-12-03
 
 ### Aggiunto

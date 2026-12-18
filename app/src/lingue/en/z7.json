@@ -292,145 +292,145 @@
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:114",
+  "dove": "z7-guado.fav:115",
   "it": "Cosimo ti guarda raccoglierlo. Annuisce appena, come chi aveva scommesso proprio su questo.",
   "en": "Cosimo watches you pick it up. He nods, barely, like a man who had bet on exactly this."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:117",
+  "dove": "z7-guado.fav:118",
   "it": "Cosimo è tra te e l'altra riva. Non si guada, finché è lì in piedi a guardarti.",
   "en": "Cosimo is between you and the far bank. There's no crossing while he stands there watching you."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:118",
+  "dove": "z7-guado.fav:119",
   "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo.",
   "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:119",
+  "dove": "z7-guado.fav:120",
   "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e ti guarda le mani. Non per paura: per sapere.",
   "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he watches your hands. Not out of fear: to know."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:120",
+  "dove": "z7-guado.fav:121",
   "it": "Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e tiene gli occhi sulle tue mani come su una cosa che gli hanno già raccontato.",
   "en": "Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he keeps his eyes on your hands, like something he has already been told about."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:123",
+  "dove": "z7-guado.fav:124",
   "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi.",
   "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:124",
+  "dove": "z7-guado.fav:125",
   "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gliel'avevi detto. Adesso l'ha visto.",
   "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you told him. Now he has seen it."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:125",
+  "dove": "z7-guado.fav:126",
   "it": "Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gli avevi detto di no. Adesso non ha più niente da chiederti.",
   "en": "When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you denied it. Now he has nothing left to ask you."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:128",
+  "dove": "z7-guado.fav:129",
   "it": "Alla fontana secca Cosimo ti raggiunge. Si ferma un passo indietro. «Di come sei passato, si è saputo anche qui.» Non aggiunge altro, e non ti passa avanti.",
   "en": "At the dry fountain Cosimo catches up with you. He stops a pace behind. “Word of how you came through got here too.” He says nothing more, and doesn't walk ahead of you."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:129",
+  "dove": "z7-guado.fav:130",
   "it": "Alla fontana secca Cosimo ti raggiunge, e cammina un passo dietro di te. Parla senza fretta, come chi riprende un discorso. «Rosaria ha mandato un ragazzo su dai pastori, e i pastori scendono al greto per le bestie. Così si sa.» Una pausa. «Lo so da tre giorni, che arrivavi. So anche dove hai lasciato l'acqua.»",
   "en": "At the dry fountain Cosimo catches up with you, and walks a pace behind you. He speaks without hurry, like a man picking up a conversation. “Rosaria sent a boy up to the shepherds, and the shepherds bring their animals down to the riverbed. That's how word gets round.” A pause. “I've known for three days that you were coming. I know where you left the water, too.”"
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:130",
-  "it": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale.",
-  "en": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours, dated three days ago. The charcoal is still on the windowsill."
+  "dove": "z7-guado.fav:131",
+  "it": "Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale.",
+  "en": "On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours. The charcoal is still on the windowsill."
  },
  {
   "tipo": "testo",
-  "dove": "z7-guado.fav:134",
+  "dove": "z7-guado.fav:135",
   "it": "[se la fiducia di Saverio è almeno 3 oppure lo stato del cane è abbattuto oppure lo stato della pompa è attiva oppure lo stato del bluff è fatto oppure la vita di Vito è al massimo 0 oppure lo stato di Imma non è digiuna oppure lo stato della brocca è piena oppure lo stato di Pasquale è curato oppure l'anello è nel nulla]Dietro di te, la strada. [fine][se la fiducia di Saverio è almeno 3]Saverio ha preso il cibo e non ha detto grazie. [fine][se lo stato del cane è abbattuto]Nella serra il cane è rimasto giù, tra le casse. [fine][se lo stato della pompa è attiva]La pompa della diga tira acqua da bere. Il filtro è il tuo. [fine][se lo stato del bluff è fatto]Vito, al casello, ti ha fissato in faccia per ricordarsela. [fine][se la vita di Vito è al massimo 0]Contro la sbarra del casello Vito è rimasto seduto. [fine][se lo stato di Imma non è digiuna]Imma, sulla discesa, ha avuto da mangiare. [fine][se lo stato della brocca è piena]Dietro il banco di Rosaria c'è una brocca piena: l'acqua è la tua. [fine][se lo stato di Pasquale è curato]Pasquale, nel vicolo, ha la febbre rotta. L'orgoglio, quello no. [fine][se l'anello è nel nulla]La fede di lei Ciro l'ha rigirata controluce, al mercato, e non ha fatto domande. [fine]",
   "en": "[se la fiducia di Saverio è almeno 3 oppure lo stato del cane è abbattuto oppure lo stato della pompa è attiva oppure lo stato del bluff è fatto oppure la vita di Vito è al massimo 0 oppure lo stato di Imma non è digiuna oppure lo stato della brocca è piena oppure lo stato di Pasquale è curato oppure l'anello è nel nulla]Behind you, the road. [fine][se la fiducia di Saverio è almeno 3]Saverio took the food and didn't say thank you. [fine][se lo stato del cane è abbattuto]In the greenhouse the dog stayed down, among the crates. [fine][se lo stato della pompa è attiva]The pump at the dam draws water you can drink. The filter is yours. [fine][se lo stato del bluff è fatto]Vito, at the tollbooth, stared at your face to remember it. [fine][se la vita di Vito è al massimo 0]Against the tollbooth barrier, Vito stayed sitting. [fine][se lo stato di Imma non è digiuna]Imma, on the descent, got something to eat. [fine][se lo stato della brocca è piena]Behind Rosaria's counter there's a full jug: the water is yours. [fine][se lo stato di Pasquale è curato]In the alley, Pasquale's fever has broken. His pride hasn't. [fine][se l'anello è nel nulla]At the market, Ciro turned her wedding ring to the light and asked no questions. [fine]"
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:143",
+  "dove": "z7-guado.fav:144",
   "it": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno e la vanga appoggiata al muro. Ti volti per chiamare Peppe, per abitudine, e ti ricordi che non c'è più nessuno da chiamare.\\n[i fili del viaggio]",
   "en": "You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses and the spade leaning against the wall. You turn to call Peppe, out of habit, and remember there's no one left to call.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:143",
+  "dove": "z7-guado.fav:144",
   "it": "FINALE — La casa è tua. Il ragazzo che ti seguiva ha visto cosa sei disposto a fare per averla.",
   "en": "FINALE — The house is yours. The boy who followed you has seen what you are prepared to do to have it."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:145",
+  "dove": "z7-guado.fav:146",
   "it": "Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno. Accanto, appoggiata al muro dove l'ha lasciata lui, la vanga.\\n[i fili del viaggio]",
   "en": "You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses. Beside them, leaning against the wall where he left it, the spade.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:145",
+  "dove": "z7-guado.fav:146",
   "it": "FINALE — Sei entrato ad Acquamorta sopra il corpo di tuo fratello. La casa è tua, e non c'è più nessuno a cui dirlo.",
   "en": "FINALE — You came into Acquamorta over your brother's body. The house is yours, and there is no one left to tell."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:148",
+  "dove": "z7-guado.fav:149",
   "it": "Entri, ma solo con gli occhi: due piatti, la sedia rovesciata, le due croci dietro. Poi ti volti. Peppe è fermo al cancello col suo fagotto e non entra: aspetta te. Saluti Cosimo senza una parola che basti e riprendi la strada dalla parte opposta, col ragazzo accanto che parla già di dove andrete.\\n[i fili del viaggio]",
   "en": "You go in, but only with your eyes: two plates, the overturned chair, the two crosses behind. Then you turn. Peppe is standing at the gate with his bundle and doesn't come in: he's waiting for you. You say goodbye to Cosimo without a word that would be enough, and take the road again the other way, the boy beside you already talking about where you'll go.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:148",
+  "dove": "z7-guado.fav:149",
   "it": "FINALE — Hai trovato la casa, e hai scelto di non restarci. Qualcuno, almeno, lo porti via vivo.",
   "en": "FINALE — You found the house, and chose not to stay. Someone, at least, you take away alive."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:151",
+  "dove": "z7-guado.fav:152",
   "it": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra: non ne è più capace. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Posi il cavallo di legno sulla più piccola. Non vi dite niente. Resti. La sera apparecchi per due; Cosimo mangia fuori, sul gradino, col piatto sulle ginocchia, e tu non gli chiedi di entrare.\\n[i fili del viaggio]",
   "en": "You go in. Cosimo stays on the doorstep, behind you, and doesn't come in: he no longer has it in him. Behind the house, two crosses, the grass kept short for years by a patient hand. You set the wooden horse on the smaller one. Neither of you says anything. You stay. In the evening you lay the table for two; Cosimo eats outside, on the step, his plate on his knees, and you don't ask him to come in.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:151",
+  "dove": "z7-guado.fav:152",
   "it": "FINALE — Sei tornato, e hai riportato a casa l'ultima cosa che restava da riportare.",
   "en": "FINALE — You've come back, and brought home the last thing left to bring home."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:154",
+  "dove": "z7-guado.fav:155",
   "it": "Entri. Cosimo resta sulla soglia, dietro di te, e non entra. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Tiri fuori la fede di lei e la infili nel nodo di corda che tiene insieme i legni della croce più grande. Cosimo guarda la fede, poi te, e per la prima volta è lui ad abbassare gli occhi. Resti.\\n[i fili del viaggio]",
   "en": "You go in. Cosimo stays on the doorstep, behind you, and doesn't come in. Behind the house, two crosses, the grass kept short for years by a patient hand. You take out her wedding ring and slip it into the knot of rope that holds the larger cross together. Cosimo looks at the ring, then at you, and for the first time he is the one who lowers his eyes. You stay.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:154",
+  "dove": "z7-guado.fav:155",
   "it": "FINALE — Sei tornato, e le hai riportato quello che era suo.",
   "en": "FINALE — You've come back, and brought back to her what was hers."
  },
  {
   "tipo": "messaggio",
-  "dove": "z7-guado.fav:157",
+  "dove": "z7-guado.fav:158",
   "it": "Spingi la porta. La casa è vuota di tutto, anche di te. Dietro, due croci con i nomi ormai illeggibili. Vorresti posarci qualcosa di loro. Di loro non hai niente: l'hai barattato per strada, o non l'hai raccolto quando potevi. Cosimo resta al cancello, tu sulla soglia. Nessuno dei due entra.\\n[i fili del viaggio]",
   "en": "You push the door. The house is empty of everything, even of you. Behind it, two crosses with names you can no longer read. You'd like to lay something of theirs there. Of theirs you have nothing: you bartered it away on the road, or didn't pick it up when you could. Cosimo stays at the gate, you on the doorstep. Neither of you goes in.\\n[i fili del viaggio]"
  },
  {
   "tipo": "finale",
-  "dove": "z7-guado.fav:157",
+  "dove": "z7-guado.fav:158",
   "it": "FINALE — Sei arrivato a casa con le mani vuote, e la casa se n'è accorta.",
   "en": "FINALE — You came home empty-handed, and the house noticed."
  }

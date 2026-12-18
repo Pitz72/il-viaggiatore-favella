@@ -5,7 +5,7 @@
 
 ## Verifiche
 
-- **OK**: ogni testo del gioco ha la sua traduzione, le sue parti rifanno il testo e la sequenza delle voci è identica a quella dell'italiano (544 testi)
+- **OK**: ogni testo del gioco ha la sua traduzione, le sue parti rifanno il testo e la sequenza delle voci è identica a quella dell'italiano (547 testi)
 - **OK**: ogni testo italiano ha una sola traduzione nei cataloghi
 - **OK**: gli spezzoni fra virgolette sono gli stessi dell'italiano: 218 caporali, 218 virgolette
 - **OK**: i suggerimenti fra parentesi sono gli stessi dell'italiano: 45 e 45
@@ -25,7 +25,7 @@
 
 | Che cosa | Parti | Parole | Minuti stimati |
 |---|---:|---:|---:|
-| Narrazione (descrizioni, posti, messaggi, finali, biglietto e targhe) | 451 | 7904 | 57.0 |
+| Narrazione (descrizioni, posti, messaggi, finali, biglietto e targhe) | 451 | 7900 | 57.0 |
 | Scelte di dialogo del giocatore (le legge Enzo) | 81 | 441 | 4.5 |
 | Trailer (narrativo ed enfatico, in quattro toni) | 33 | 127 | 1.5 |
 
@@ -37,8 +37,8 @@
 | narratore-b | 69 | 1363 | 9.6 | z2, z3 |
 | narratore-c | 83 | 1320 | 9.7 | z3, z4 |
 | narratore-d | 74 | 1273 | 9.2 | z5 |
-| narratore-e | 81 | 1299 | 9.5 | z5, z6, z7 |
-| narratore-f | 64 | 1354 | 9.5 | z7 |
+| narratore-e | 80 | 1287 | 9.4 | z5, z6, z7 |
+| narratore-f | 65 | 1362 | 9.5 | z7 |
 | scelte | 81 | 441 | 4.5 | z1, z2, z3, z4, z5, z6, z7 |
 | trailer | 33 | 127 | 1.5 | trailer |
 
@@ -784,76 +784,76 @@ Una riga per parte, nell'ordine in cui Enzo la legge. Se in «Italiano» c'è qu
 | 78 | z7 | Tiri fuori la lettera che lui credeva persa e gliela tieni davanti agli occhi. Cosimo riconosce la grafia, la sua. Allunga la mano e la ritira a metà strada. | You take out the letter he thought was lost and hold it up before his eyes. Cosimo knows the handwriting: his own. He reaches out, and draws his hand back halfway. |
 | 79 | z7 | L'ho letta. | I've read it. |
 | 80 | z7 | Restate così, due uomini su un greto. Poi Cosimo si sposta di un passo, quanto basta, senza dire niente. | You stand there like that, two men on a riverbed. Then Cosimo moves a pace aside, just enough, without a word. |
-| 81 | z7 | La lettera è lì tra i sassi: raccoglila, prima. | The letter is over there among the stones: pick it up first. |
 
 ### narratore-f
 
 | n. | Zona | Italiano | Inglese (quello che legge Enzo) |
 |---:|---|---|---|
-| 1 | z7 | È già detto tutto, qui. | It's all been said already. |
-| 2 | z7 | Gli tendi il biglietto. Cosimo riconosce il suo stampatello e guarda altrove. | You hold out the note. Cosimo recognises his own block capitals and looks away. |
-| 3 | z7 | Non si sposta. | He doesn't step aside. |
-| 4 | z7 | Lo rimetti in tasca. Adesso non serve più. | You put it back in your pocket. It's no use now. |
-| 5 | z7 | Alzi il fucile. Cosimo non scappa, non implora: fa un passo avanti, come per aiutarti a mirare. | You raise the shotgun. Cosimo doesn't run, doesn't beg: he takes a step forward, as if to help you aim. |
-| 6 | z7 | Il colpo parte e copre il rumore del greto. Poi solo il vento, e l'acqua morta, e tu di qua, ancora in piedi. | The shot goes off and drowns out the sound of the riverbed. Then only the wind, and the dead water, and you on this side, still standing. |
-| 7 | z7 | A mani nude non concludi niente, e lui non alza un dito per difendersi. Ti lascia provare. Alla fine sei tu a fermarti, col fiato rotto, e lui non si è mosso. | Bare-handed you get nowhere, and he doesn't lift a finger to defend himself. He lets you try. In the end you're the one who stops, breath ragged, and he hasn't moved. |
-| 8 | z7 | È già fatta. Non c'è altro da togliergli. | It's done. There's nothing more to take from him. |
-| 9 | z7 | Gli punti contro la pistola e premi il grilletto. Un clic secco, e niente. Cosimo non ha battuto ciglio. | You point the pistol at him and pull the trigger. A dry click, and nothing. Cosimo hasn't batted an eyelid. |
-| 10 | z7 | Il fucile è tra i sassi, ai tuoi piedi. | The shotgun is among the stones, at your feet. |
-| 11 | z7 | Non c'è più niente da fare, con quel fucile. | There's nothing more to be done with that shotgun. |
-| 12 | z7 | Gli punti il fucile al petto. Cosimo non alza le mani. | You aim the shotgun at his chest. Cosimo doesn't raise his hands. |
-| 13 | z7 | Tiri fuori la pistola. Cosimo non la guarda nemmeno. | You draw the pistol. Cosimo doesn't even look at it. |
-| 14 | z7 | Lo dice come si dice un nome. | He says it the way you'd say a name. |
-| 15 | z7 | Tiri fuori la pistola. Cosimo la guarda appena. | You draw the pistol. Cosimo barely glances at it. |
-| 16 | z7 | Cosimo ti lascia finire. | Cosimo lets you finish. |
-| 17 | z7 | Lasci perdere. Tra te e lui, ormai, le minacce non servono più. | You let it go. Between you and him, threats are no use now. |
-| 18 | z7 | Cosimo guarda il fucile prima di guardare te. Non fa un passo indietro. | Cosimo looks at the shotgun before he looks at you. He doesn't take a step back. |
-| 19 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo lo guarda a lungo, poi guarda te. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo looks at it a long while, then at you. |
-| 20 | z7 | Non è una domanda. Si china, raccoglie il fucile, lo apre e si mette le due cartucce in tasca. Poi si sposta di un passo. Quanto basta. | It isn't a question. He bends down, picks up the shotgun, breaks it open and puts the two cartridges in his pocket. Then he moves a pace aside. Just enough. |
-| 21 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo non lo guarda nemmeno. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo doesn't even look at it. |
-| 22 | z7 | Resta dov'è, tra te e l'altra riva. Il fucile è ai tuoi piedi. | He stays where he is, between you and the far bank. The shotgun is at your feet. |
-| 23 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo guarda il fucile, poi te, e non si sposta. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo looks at the shotgun, then at you, and doesn't step aside. |
-| 24 | z7 | Aspetti. Cosimo guarda il fucile tra i sassi, poi l'acqua. Non parla, e non se ne va. | You wait. Cosimo looks at the shotgun among the stones, then at the water. He doesn't speak, and he doesn't leave. |
-| 25 | z7 | Cosimo si siede su una pietra, dall'altra parte del fucile. | Cosimo sits down on a stone, on the other side of the shotgun. |
-| 26 | z7 | Poi si alza, raccoglie il fucile, lo apre e si mette le cartucce in tasca. Si sposta di un passo. Quanto basta. | Then he gets up, picks up the shotgun, breaks it open and puts the cartridges in his pocket. He moves a pace aside. Just enough. |
-| 27 | z7 | Lo dice all'acqua, non a te. | He says it to the water, not to you. |
-| 28 | z7 | Il sole si è spostato sul greto. Hai la gola di sabbia. Cosimo non si è mosso, e nemmeno tu. | The sun has moved across the riverbed. Your throat is sand. Cosimo hasn't moved, and nor have you. |
-| 29 | z7 | Cosimo si china sul fucile, lo raccoglie e lo apre. Si mette le due cartucce in tasca, una alla volta. | Cosimo bends over the shotgun, picks it up and breaks it open. He puts the two cartridges in his pocket, one at a time. |
-| 30 | z7 | Si sposta di un passo, quanto basta, e non ti guarda passare. | He moves a pace aside, just enough, and doesn't watch you go by. |
-| 31 | z7 | Cosimo ti guarda raccoglierlo. Annuisce appena, come chi aveva scommesso proprio su questo. | Cosimo watches you pick it up. He nods, barely, like a man who had bet on exactly this. |
-| 32 | z7 | Cosimo è tra te e l'altra riva. Non si guada, finché è lì in piedi a guardarti. | Cosimo is between you and the far bank. There's no crossing while he stands there watching you. |
-| 33 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did. |
-| 34 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e ti guarda le mani. Non per paura: per sapere. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he watches your hands. Not out of fear: to know. |
-| 35 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e tiene gli occhi sulle tue mani come su una cosa che gli hanno già raccontato. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he keeps his eyes on your hands, like something he has already been told about. |
-| 36 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. |
-| 37 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gliel'avevi detto. Adesso l'ha visto. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you told him. Now he has seen it. |
-| 38 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gli avevi detto di no. Adesso non ha più niente da chiederti. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you denied it. Now he has nothing left to ask you. |
-| 39 | z7 | Alla fontana secca Cosimo ti raggiunge. Si ferma un passo indietro. | At the dry fountain Cosimo catches up with you. He stops a pace behind. |
-| 40 | z7 | Non aggiunge altro, e non ti passa avanti. | He says nothing more, and doesn't walk ahead of you. |
-| 41 | z7 | Alla fontana secca Cosimo ti raggiunge, e cammina un passo dietro di te. Parla senza fretta, come chi riprende un discorso. | At the dry fountain Cosimo catches up with you, and walks a pace behind you. He speaks without hurry, like a man picking up a conversation. |
-| 42 | z7 | Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo, con la data di tre giorni fa. Il carbone è ancora sul davanzale. | On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours, dated three days ago. The charcoal is still on the windowsill. |
-| 43 | z7 | Dietro di te, la strada. | Behind you, the road. |
-| 44 | z7 | Saverio ha preso il cibo e non ha detto grazie. | Saverio took the food and didn't say thank you. |
-| 45 | z7 | Nella serra il cane è rimasto giù, tra le casse. | In the greenhouse the dog stayed down, among the crates. |
-| 46 | z7 | La pompa della diga tira acqua da bere. Il filtro è il tuo. | The pump at the dam draws water you can drink. The filter is yours. |
-| 47 | z7 | Vito, al casello, ti ha fissato in faccia per ricordarsela. | Vito, at the tollbooth, stared at your face to remember it. |
-| 48 | z7 | Contro la sbarra del casello Vito è rimasto seduto. | Against the tollbooth barrier, Vito stayed sitting. |
-| 49 | z7 | Imma, sulla discesa, ha avuto da mangiare. | Imma, on the descent, got something to eat. |
-| 50 | z7 | Dietro il banco di Rosaria c'è una brocca piena: l'acqua è la tua. | Behind Rosaria's counter there's a full jug: the water is yours. |
-| 51 | z7 | Pasquale, nel vicolo, ha la febbre rotta. L'orgoglio, quello no. | In the alley, Pasquale's fever has broken. His pride hasn't. |
-| 52 | z7 | La fede di lei Ciro l'ha rigirata controluce, al mercato, e non ha fatto domande. | At the market, Ciro turned her wedding ring to the light and asked no questions. |
-| 53 | z7 | Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno e la vanga appoggiata al muro. Ti volti per chiamare Peppe, per abitudine, e ti ricordi che non c'è più nessuno da chiamare. | You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses and the spade leaning against the wall. You turn to call Peppe, out of habit, and remember there's no one left to call. |
-| 54 | z7 | Finale — La casa è tua. Il ragazzo che ti seguiva ha visto cosa sei disposto a fare per averla. | Finale — The house is yours. The boy who followed you has seen what you are prepared to do to have it. |
-| 55 | z7 | Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno. Accanto, appoggiata al muro dove l'ha lasciata lui, la vanga. | You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses. Beside them, leaning against the wall where he left it, the spade. |
-| 56 | z7 | Finale — Sei entrato ad Acquamorta sopra il corpo di tuo fratello. La casa è tua, e non c'è più nessuno a cui dirlo. | Finale — You came into Acquamorta over your brother's body. The house is yours, and there is no one left to tell. |
-| 57 | z7 | Entri, ma solo con gli occhi: due piatti, la sedia rovesciata, le due croci dietro. Poi ti volti. Peppe è fermo al cancello col suo fagotto e non entra: aspetta te. Saluti Cosimo senza una parola che basti e riprendi la strada dalla parte opposta, col ragazzo accanto che parla già di dove andrete. | You go in, but only with your eyes: two plates, the overturned chair, the two crosses behind. Then you turn. Peppe is standing at the gate with his bundle and doesn't come in: he's waiting for you. You say goodbye to Cosimo without a word that would be enough, and take the road again the other way, the boy beside you already talking about where you'll go. |
-| 58 | z7 | Finale — Hai trovato la casa, e hai scelto di non restarci. Qualcuno, almeno, lo porti via vivo. | Finale — You found the house, and chose not to stay. Someone, at least, you take away alive. |
-| 59 | z7 | Entri. Cosimo resta sulla soglia, dietro di te, e non entra: non ne è più capace. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Posi il cavallo di legno sulla più piccola. Non vi dite niente. Resti. La sera apparecchi per due; Cosimo mangia fuori, sul gradino, col piatto sulle ginocchia, e tu non gli chiedi di entrare. | You go in. Cosimo stays on the doorstep, behind you, and doesn't come in: he no longer has it in him. Behind the house, two crosses, the grass kept short for years by a patient hand. You set the wooden horse on the smaller one. Neither of you says anything. You stay. In the evening you lay the table for two; Cosimo eats outside, on the step, his plate on his knees, and you don't ask him to come in. |
-| 60 | z7 | Finale — Sei tornato, e hai riportato a casa l'ultima cosa che restava da riportare. | Finale — You've come back, and brought home the last thing left to bring home. |
-| 61 | z7 | Entri. Cosimo resta sulla soglia, dietro di te, e non entra. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Tiri fuori la fede di lei e la infili nel nodo di corda che tiene insieme i legni della croce più grande. Cosimo guarda la fede, poi te, e per la prima volta è lui ad abbassare gli occhi. Resti. | You go in. Cosimo stays on the doorstep, behind you, and doesn't come in. Behind the house, two crosses, the grass kept short for years by a patient hand. You take out her wedding ring and slip it into the knot of rope that holds the larger cross together. Cosimo looks at the ring, then at you, and for the first time he is the one who lowers his eyes. You stay. |
-| 62 | z7 | Finale — Sei tornato, e le hai riportato quello che era suo. | Finale — You've come back, and brought back to her what was hers. |
-| 63 | z7 | Spingi la porta. La casa è vuota di tutto, anche di te. Dietro, due croci con i nomi ormai illeggibili. Vorresti posarci qualcosa di loro. Di loro non hai niente: l'hai barattato per strada, o non l'hai raccolto quando potevi. Cosimo resta al cancello, tu sulla soglia. Nessuno dei due entra. | You push the door. The house is empty of everything, even of you. Behind it, two crosses with names you can no longer read. You'd like to lay something of theirs there. Of theirs you have nothing: you bartered it away on the road, or didn't pick it up when you could. Cosimo stays at the gate, you on the doorstep. Neither of you goes in. |
-| 64 | z7 | Finale — Sei arrivato a casa con le mani vuote, e la casa se n'è accorta. | Finale — You came home empty-handed, and the house noticed. |
+| 1 | z7 | La lettera è lì tra i sassi: raccoglila, prima. | The letter is over there among the stones: pick it up first. |
+| 2 | z7 | È già detto tutto, qui. | It's all been said already. |
+| 3 | z7 | Gli tendi il biglietto. Cosimo riconosce il suo stampatello e guarda altrove. | You hold out the note. Cosimo recognises his own block capitals and looks away. |
+| 4 | z7 | Non si sposta. | He doesn't step aside. |
+| 5 | z7 | Lo rimetti in tasca. Adesso non serve più. | You put it back in your pocket. It's no use now. |
+| 6 | z7 | Alzi il fucile. Cosimo non scappa, non implora: fa un passo avanti, come per aiutarti a mirare. | You raise the shotgun. Cosimo doesn't run, doesn't beg: he takes a step forward, as if to help you aim. |
+| 7 | z7 | Il colpo parte e copre il rumore del greto. Poi solo il vento, e l'acqua morta, e tu di qua, ancora in piedi. | The shot goes off and drowns out the sound of the riverbed. Then only the wind, and the dead water, and you on this side, still standing. |
+| 8 | z7 | A mani nude non concludi niente, e lui non alza un dito per difendersi. Ti lascia provare. Alla fine sei tu a fermarti, col fiato rotto, e lui non si è mosso. | Bare-handed you get nowhere, and he doesn't lift a finger to defend himself. He lets you try. In the end you're the one who stops, breath ragged, and he hasn't moved. |
+| 9 | z7 | È già fatta. Non c'è altro da togliergli. | It's done. There's nothing more to take from him. |
+| 10 | z7 | Gli punti contro la pistola e premi il grilletto. Un clic secco, e niente. Cosimo non ha battuto ciglio. | You point the pistol at him and pull the trigger. A dry click, and nothing. Cosimo hasn't batted an eyelid. |
+| 11 | z7 | Il fucile è tra i sassi, ai tuoi piedi. | The shotgun is among the stones, at your feet. |
+| 12 | z7 | Non c'è più niente da fare, con quel fucile. | There's nothing more to be done with that shotgun. |
+| 13 | z7 | Gli punti il fucile al petto. Cosimo non alza le mani. | You aim the shotgun at his chest. Cosimo doesn't raise his hands. |
+| 14 | z7 | Tiri fuori la pistola. Cosimo non la guarda nemmeno. | You draw the pistol. Cosimo doesn't even look at it. |
+| 15 | z7 | Lo dice come si dice un nome. | He says it the way you'd say a name. |
+| 16 | z7 | Tiri fuori la pistola. Cosimo la guarda appena. | You draw the pistol. Cosimo barely glances at it. |
+| 17 | z7 | Cosimo ti lascia finire. | Cosimo lets you finish. |
+| 18 | z7 | Lasci perdere. Tra te e lui, ormai, le minacce non servono più. | You let it go. Between you and him, threats are no use now. |
+| 19 | z7 | Cosimo guarda il fucile prima di guardare te. Non fa un passo indietro. | Cosimo looks at the shotgun before he looks at you. He doesn't take a step back. |
+| 20 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo lo guarda a lungo, poi guarda te. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo looks at it a long while, then at you. |
+| 21 | z7 | Non è una domanda. Si china, raccoglie il fucile, lo apre e si mette le due cartucce in tasca. Poi si sposta di un passo. Quanto basta. | It isn't a question. He bends down, picks up the shotgun, breaks it open and puts the two cartridges in his pocket. Then he moves a pace aside. Just enough. |
+| 22 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo non lo guarda nemmeno. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo doesn't even look at it. |
+| 23 | z7 | Resta dov'è, tra te e l'altra riva. Il fucile è ai tuoi piedi. | He stays where he is, between you and the far bank. The shotgun is at your feet. |
+| 24 | z7 | Posi il fucile sul greto, la canna verso l'acqua. Cosimo guarda il fucile, poi te, e non si sposta. | You lay the shotgun down on the riverbed, the barrels towards the water. Cosimo looks at the shotgun, then at you, and doesn't step aside. |
+| 25 | z7 | Aspetti. Cosimo guarda il fucile tra i sassi, poi l'acqua. Non parla, e non se ne va. | You wait. Cosimo looks at the shotgun among the stones, then at the water. He doesn't speak, and he doesn't leave. |
+| 26 | z7 | Cosimo si siede su una pietra, dall'altra parte del fucile. | Cosimo sits down on a stone, on the other side of the shotgun. |
+| 27 | z7 | Poi si alza, raccoglie il fucile, lo apre e si mette le cartucce in tasca. Si sposta di un passo. Quanto basta. | Then he gets up, picks up the shotgun, breaks it open and puts the cartridges in his pocket. He moves a pace aside. Just enough. |
+| 28 | z7 | Lo dice all'acqua, non a te. | He says it to the water, not to you. |
+| 29 | z7 | Il sole si è spostato sul greto. Hai la gola di sabbia. Cosimo non si è mosso, e nemmeno tu. | The sun has moved across the riverbed. Your throat is sand. Cosimo hasn't moved, and nor have you. |
+| 30 | z7 | Cosimo si china sul fucile, lo raccoglie e lo apre. Si mette le due cartucce in tasca, una alla volta. | Cosimo bends over the shotgun, picks it up and breaks it open. He puts the two cartridges in his pocket, one at a time. |
+| 31 | z7 | Si sposta di un passo, quanto basta, e non ti guarda passare. | He moves a pace aside, just enough, and doesn't watch you go by. |
+| 32 | z7 | Cosimo ti guarda raccoglierlo. Annuisce appena, come chi aveva scommesso proprio su questo. | Cosimo watches you pick it up. He nods, barely, like a man who had bet on exactly this. |
+| 33 | z7 | Cosimo è tra te e l'altra riva. Non si guada, finché è lì in piedi a guardarti. | Cosimo is between you and the far bank. There's no crossing while he stands there watching you. |
+| 34 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did. |
+| 35 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e ti guarda le mani. Non per paura: per sapere. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he watches your hands. Not out of fear: to know. |
+| 36 | z7 | Peppe resta qualche passo indietro, sui sassi. Ha capito prima di te chi è quell'uomo, e tiene gli occhi sulle tue mani come su una cosa che gli hanno già raccontato. | Peppe stays a few paces back, on the stones. He worked out who that man is before you did, and he keeps his eyes on your hands, like something he has already been told about. |
+| 37 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. |
+| 38 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gliel'avevi detto. Adesso l'ha visto. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you told him. Now he has seen it. |
+| 39 | z7 | Quando ti volti, Peppe non c'è più. Sul greto, i sassi smossi di qualcuno che è corso via senza voltarsi. In paese ti aveva chiesto che uomo fossi, e tu gli avevi detto di no. Adesso non ha più niente da chiederti. | When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by someone who ran off without looking back. Back in the village he asked you what kind of man you were, and you denied it. Now he has nothing left to ask you. |
+| 40 | z7 | Alla fontana secca Cosimo ti raggiunge. Si ferma un passo indietro. | At the dry fountain Cosimo catches up with you. He stops a pace behind. |
+| 41 | z7 | Non aggiunge altro, e non ti passa avanti. | He says nothing more, and doesn't walk ahead of you. |
+| 42 | z7 | Alla fontana secca Cosimo ti raggiunge, e cammina un passo dietro di te. Parla senza fretta, come chi riprende un discorso. | At the dry fountain Cosimo catches up with you, and walks a pace behind you. He speaks without hurry, like a man picking up a conversation. |
+| 43 | z7 | Sul muro della prima casa, a carbone, qualcuno ha segnato le partenze: nomi e date, una colonna lunga fino a terra. L'ultimo nome è il tuo. Il carbone è ancora sul davanzale. | On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours. The charcoal is still on the windowsill. |
+| 44 | z7 | Dietro di te, la strada. | Behind you, the road. |
+| 45 | z7 | Saverio ha preso il cibo e non ha detto grazie. | Saverio took the food and didn't say thank you. |
+| 46 | z7 | Nella serra il cane è rimasto giù, tra le casse. | In the greenhouse the dog stayed down, among the crates. |
+| 47 | z7 | La pompa della diga tira acqua da bere. Il filtro è il tuo. | The pump at the dam draws water you can drink. The filter is yours. |
+| 48 | z7 | Vito, al casello, ti ha fissato in faccia per ricordarsela. | Vito, at the tollbooth, stared at your face to remember it. |
+| 49 | z7 | Contro la sbarra del casello Vito è rimasto seduto. | Against the tollbooth barrier, Vito stayed sitting. |
+| 50 | z7 | Imma, sulla discesa, ha avuto da mangiare. | Imma, on the descent, got something to eat. |
+| 51 | z7 | Dietro il banco di Rosaria c'è una brocca piena: l'acqua è la tua. | Behind Rosaria's counter there's a full jug: the water is yours. |
+| 52 | z7 | Pasquale, nel vicolo, ha la febbre rotta. L'orgoglio, quello no. | In the alley, Pasquale's fever has broken. His pride hasn't. |
+| 53 | z7 | La fede di lei Ciro l'ha rigirata controluce, al mercato, e non ha fatto domande. | At the market, Ciro turned her wedding ring to the light and asked no questions. |
+| 54 | z7 | Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno e la vanga appoggiata al muro. Ti volti per chiamare Peppe, per abitudine, e ti ricordi che non c'è più nessuno da chiamare. | You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses and the spade leaning against the wall. You turn to call Peppe, out of habit, and remember there's no one left to call. |
+| 55 | z7 | Finale — La casa è tua. Il ragazzo che ti seguiva ha visto cosa sei disposto a fare per averla. | Finale — The house is yours. The boy who followed you has seen what you are prepared to do to have it. |
+| 56 | z7 | Spingi la porta, cede. Dentro è tutto fermo all'ultimo giorno: due piatti, una sedia rovesciata. Dietro la casa, due croci di legno. Accanto, appoggiata al muro dove l'ha lasciata lui, la vanga. | You push the door; it gives. Inside, everything stopped on the last day: two plates, an overturned chair. Behind the house, two wooden crosses. Beside them, leaning against the wall where he left it, the spade. |
+| 57 | z7 | Finale — Sei entrato ad Acquamorta sopra il corpo di tuo fratello. La casa è tua, e non c'è più nessuno a cui dirlo. | Finale — You came into Acquamorta over your brother's body. The house is yours, and there is no one left to tell. |
+| 58 | z7 | Entri, ma solo con gli occhi: due piatti, la sedia rovesciata, le due croci dietro. Poi ti volti. Peppe è fermo al cancello col suo fagotto e non entra: aspetta te. Saluti Cosimo senza una parola che basti e riprendi la strada dalla parte opposta, col ragazzo accanto che parla già di dove andrete. | You go in, but only with your eyes: two plates, the overturned chair, the two crosses behind. Then you turn. Peppe is standing at the gate with his bundle and doesn't come in: he's waiting for you. You say goodbye to Cosimo without a word that would be enough, and take the road again the other way, the boy beside you already talking about where you'll go. |
+| 59 | z7 | Finale — Hai trovato la casa, e hai scelto di non restarci. Qualcuno, almeno, lo porti via vivo. | Finale — You found the house, and chose not to stay. Someone, at least, you take away alive. |
+| 60 | z7 | Entri. Cosimo resta sulla soglia, dietro di te, e non entra: non ne è più capace. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Posi il cavallo di legno sulla più piccola. Non vi dite niente. Resti. La sera apparecchi per due; Cosimo mangia fuori, sul gradino, col piatto sulle ginocchia, e tu non gli chiedi di entrare. | You go in. Cosimo stays on the doorstep, behind you, and doesn't come in: he no longer has it in him. Behind the house, two crosses, the grass kept short for years by a patient hand. You set the wooden horse on the smaller one. Neither of you says anything. You stay. In the evening you lay the table for two; Cosimo eats outside, on the step, his plate on his knees, and you don't ask him to come in. |
+| 61 | z7 | Finale — Sei tornato, e hai riportato a casa l'ultima cosa che restava da riportare. | Finale — You've come back, and brought home the last thing left to bring home. |
+| 62 | z7 | Entri. Cosimo resta sulla soglia, dietro di te, e non entra. Dietro la casa, due croci, l'erba tenuta corta da una mano paziente per anni. Tiri fuori la fede di lei e la infili nel nodo di corda che tiene insieme i legni della croce più grande. Cosimo guarda la fede, poi te, e per la prima volta è lui ad abbassare gli occhi. Resti. | You go in. Cosimo stays on the doorstep, behind you, and doesn't come in. Behind the house, two crosses, the grass kept short for years by a patient hand. You take out her wedding ring and slip it into the knot of rope that holds the larger cross together. Cosimo looks at the ring, then at you, and for the first time he is the one who lowers his eyes. You stay. |
+| 63 | z7 | Finale — Sei tornato, e le hai riportato quello che era suo. | Finale — You've come back, and brought back to her what was hers. |
+| 64 | z7 | Spingi la porta. La casa è vuota di tutto, anche di te. Dietro, due croci con i nomi ormai illeggibili. Vorresti posarci qualcosa di loro. Di loro non hai niente: l'hai barattato per strada, o non l'hai raccolto quando potevi. Cosimo resta al cancello, tu sulla soglia. Nessuno dei due entra. | You push the door. The house is empty of everything, even of you. Behind it, two crosses with names you can no longer read. You'd like to lay something of theirs there. Of theirs you have nothing: you bartered it away on the road, or didn't pick it up when you could. Cosimo stays at the gate, you on the doorstep. Neither of you goes in. |
+| 65 | z7 | Finale — Sei arrivato a casa con le mani vuote, e la casa se n'è accorta. | Finale — You came home empty-handed, and the house noticed. |
 
 ### scelte
 

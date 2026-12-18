@@ -201,6 +201,7 @@ export interface Previsione {
   dose: Dose;
   buona: boolean;             // il comando consuma davvero la scorta
   quanto: string;             // «sete 8 → 0 · acqua 3 → 1»
+  avviso: string;             // dove il luogo si riprende una parte del sorso: «qui la sete risale di 2»
   motivo: string;             // se no, la frase del gioco
 }
 
@@ -216,14 +217,17 @@ export function previsioni(p: Pasto, mondo: StatoMondo, anteprima: (cmd: string)
     const frase = (a.testo || "").split("\n").map((r) => r.trim()).find(Boolean) ?? "";
     if (!consumo) {
       if (!dosi.length) { motivo = frase; break; }              // nemmeno la prima: niente da offrire
-      dosi.push({ dose, buona: false, quanto: "", motivo: frase });
+      dosi.push({ dose, buona: false, quanto: "", avviso: "", motivo: frase });
       break;
     }
     // il gioco porta a zero la sete o la fame a fine turno («Ogni turno se la sete è meno di 0…»)
     const resta = Math.max(0, a.dopo[p.bisogno] ?? 0);
+    // il sole, il riverbero, il vento: nello stesso turno il luogo si riprende una parte del sorso
+    const risale = a.logorio?.[p.bisogno] ?? 0;
     dosi.push({
       dose, buona: true, motivo: "",
       quanto: `${p.bisogno} ${c[p.bisogno] ?? 0} → ${resta} · ${p.risorsa} ${c[p.risorsa] ?? 0} → ${a.dopo[p.risorsa] ?? 0}`,
+      avviso: risale > 0 ? `qui la ${p.bisogno} risale di ${risale}` : "",
     });
     if (resta <= 0) break;
   }

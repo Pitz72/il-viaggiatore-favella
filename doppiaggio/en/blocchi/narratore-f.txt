@@ -1,3 +1,4 @@
+The letter is over there among the stones: pick it up first. <long pause>
 It's all been said already. <long pause>
 You hold out the note. Cosimo recognises his own block capitals and looks away. <long pause>
 He doesn't step aside. <long pause>
@@ -39,7 +40,7 @@ When you turn round, Peppe is gone. On the riverbed, the stones kicked loose by 
 At the dry fountain Cosimo catches up with you. He stops a pace behind. <long pause>
 He says nothing more, and doesn't walk ahead of you. <long pause>
 At the dry fountain Cosimo catches up with you, and walks a pace behind you. He speaks without hurry, like a man picking up a conversation. <long pause>
-On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours, dated three days ago. The charcoal is still on the windowsill. <long pause>
+On the wall of the first house, in charcoal, someone has marked down the departures: names and dates, a column reaching to the ground. The last name is yours. The charcoal is still on the windowsill. <long pause>
 Behind you, the road. <long pause>
 Saverio took the food and didn't say thank you. <long pause>
 In the greenhouse the dog stayed down, among the crates. <long pause>

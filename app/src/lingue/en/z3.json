@@ -302,100 +302,100 @@
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:143",
+  "dove": "z3-invaso.fav:148",
   "it": "Tiri lo stantuffo e lasci colare l'acqua nel filtro, adagio. Senza pastiglie sa di ferro e di sale, ma passa. Iole non alza gli occhi.",
   "en": "You pull the plunger and let the water run through the filter, slowly. Without tablets it tastes of iron and salt, but it goes down. Iole doesn't look up."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:144",
+  "dove": "z3-invaso.fav:149",
   "it": "La tanica è ancora buona. Quest'acqua di ferro la tieni per quando servirà davvero.",
   "en": "The jerrycan still holds enough. You keep this iron water for when it's really needed."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:145",
+  "dove": "z3-invaso.fav:150",
   "it": "Senza filtro né trattamento, la pompa tira su solo veleno salato.",
   "en": "Without a filter or treatment, the pump brings up nothing but salt poison."
  },
  {
   "tipo": "descrizione",
-  "dove": "z3-invaso.fav:150",
+  "dove": "z3-invaso.fav:155",
   "it": "Un uomo cotto dal sole e dal sale, le labbra spaccate che parlano a fatica. Raccoglie cristalli come se fossero ancora soldi. Beve di nascosto dalle pozze, e si vede.",
   "en": "A man baked by sun and salt, his split lips barely able to talk. He gathers crystals as if they were still money. He drinks from the pools on the sly, and it shows."
  },
  {
   "tipo": "dialogo",
   "chi": "Rocco",
-  "dove": "z3-invaso.fav:153",
+  "dove": "z3-invaso.fav:158",
   "it": "«Acqua? Qui non si chiede acqua.» Ride, e le croste delle labbra si aprono. «C'è il sale. Quello sì. Quello non finisce mai.»",
   "en": "“Water? Nobody asks for water here.” He laughs, and the crusts on his lips split open. “There's salt. That, yes. That never runs out.”"
  },
  {
   "tipo": "opzione",
-  "dove": "z3-invaso.fav:154",
+  "dove": "z3-invaso.fav:159",
   "it": "Quella pozza in fondo sembra più chiara: si beve?",
   "en": "That pool at the far end looks clearer: can you drink it?"
  },
  {
   "tipo": "opzione",
-  "dove": "z3-invaso.fav:155",
+  "dove": "z3-invaso.fav:160",
   "it": "Stai bevendo dalle pozze, vero?",
   "en": "You've been drinking from the pools, haven't you?"
  },
  {
   "tipo": "opzione",
-  "dove": "z3-invaso.fav:156",
+  "dove": "z3-invaso.fav:161",
   "it": "Tieniti il sale.",
   "en": "Keep your salt."
  },
  {
   "tipo": "dialogo",
   "chi": "Rocco",
-  "dove": "z3-invaso.fav:158",
+  "dove": "z3-invaso.fav:163",
   "it": "«Quella? Quella è buona.» Ti guarda di sottecchi, troppo svelto. «Più in là è meno salata, fidati. Bevi e cammini meglio.»",
   "en": "“That one? That one's good.” He glances at you sideways, too quick. “Further out it's less salty, trust me. Drink and you'll walk better.”"
  },
  {
   "tipo": "dialogo",
   "chi": "Rocco",
-  "dove": "z3-invaso.fav:161",
+  "dove": "z3-invaso.fav:166",
   "it": "Si passa la lingua sulle croste. «Una volta che cominci, non smetti. La sete dopo è peggio. Ma intanto è acqua, no?» Non aspetta risposta.",
   "en": "He runs his tongue over the crusts. “Once you start, you don't stop. The thirst afterwards is worse. But for now it's water, isn't it?” He doesn't wait for an answer."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:166",
+  "dove": "z3-invaso.fav:171",
   "it": "Ti inginocchi e bevi a mani giunte dalla pozza. Per un attimo è sollievo. Poi il sale ti chiude la gola peggio di prima, e lo stomaco si torce in un crampo.",
   "en": "You kneel and drink from the pool with cupped hands. For a moment it's relief. Then the salt closes your throat worse than before, and your stomach twists into a cramp."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:167",
+  "dove": "z3-invaso.fav:172",
   "it": "Non c'è acqua salmastra qui a portata di mano.",
   "en": "There's no brackish water to hand here."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:170",
+  "dove": "z3-invaso.fav:175",
   "it": "Il riverbero del sale ti cuoce gli occhi; la gola si secca solo a stare qui.",
   "en": "The glare off the salt burns your eyes; your throat dries out just from standing here."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:173",
+  "dove": "z3-invaso.fav:178",
   "it": "La condotta scende verso la statale, ma di là c'è una traversata peggiore di quella alle spalle. Con la tanica com'è adesso, non arrivi a metà. Fa' prima funzionare la pompa.",
   "en": "The culvert runs down towards the main road, but beyond it lies a crossing worse than the one behind you. With the jerrycan as it is now, you won't make it halfway. Get the pump working first."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:174",
+  "dove": "z3-invaso.fav:179",
   "it": "Hai fatto funzionare la pompa, ma ti sei già bevuto mezza tanica. Riempila alla pompa (ATTINGI), prima di scendere.",
   "en": "You've got the pump working, but you've already drunk half the jerrycan. Fill it at the pump (DRAW WATER) before you go down."
  },
  {
   "tipo": "messaggio",
-  "dove": "z3-invaso.fav:180",
+  "dove": "z3-invaso.fav:185",
   "it": "Ti cali nella condotta con la tanica piena e pesante d'acqua vera. L'invaso morto resta dietro, bianco e fermo. Davanti, la statale, e chi la tiene.",
   "en": "You lower yourself into the culvert with the jerrycan full and heavy with real water. The dead reservoir stays behind, white and still. Ahead, the main road, and whoever holds it."
  }

@@ -1,12 +1,15 @@
 # Prossimi passi
 
 > **Lo stato vivo del progetto.** *Il Viaggiatore* è concluso come storia (definitiva dalla 1.12.0) e il lavoro riprende solo
-> su richiesta di Simone. Ultima versione rilasciata: **1.46.0**, 3 dicembre 2026 (i finali con la musica sotto, i respiri interi, la
+> su richiesta di Simone. Ultima versione rilasciata: **1.46.1**, 18 dicembre 2026 (quattro correzioni dopo la diretta di Pixel Debh); prima la 1.46.0, 3 dicembre 2026 (i finali con la musica sotto, i respiri interi, la
 > schermata della colonna sonora, i titoli di coda e le licenze aggiornati). Questo file tiene il conto di che cosa è aperto, di
 > che cosa si è chiuso e di che cosa, di proposito, non si fa; **si aggiorna a ogni sessione** (vedi [`CLAUDE.md`](../CLAUDE.md)).
 > (Com'era prima, fermo alla 1.7.0: nella storia di git.)
 
 ## Aperto
+
+- **Dopo la 1.46.1** (18 dicembre 2026), due cose per Simone: ascoltare la voce tagliata del muro di Acquamorta, in italiano e in inglese,
+  e sostituire a mano i pacchetti su itch.io. Diario «I bug della diretta con Pixel Debh e la 1.46.1».
 
 Ciò che resta aspetta Simone: sono tutte sue decisioni. I caricamenti sui siti non sono più da fare (vedi «Non si fa»).
 

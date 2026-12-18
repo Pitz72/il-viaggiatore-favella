@@ -302,6 +302,7 @@ const PAROLE_DEL_CORPO: Record<string, string> = { sete: "thirst", fame: "hunger
 export function contiInglese(s: string): string {
   return s
     .replace(/(\d+) d'acqua/g, "$1 water").replace(/(\d+) di cibo/g, "$1 food").replace(/(\d+) di vita/g, "$1 life")
+    .replace(/qui la (sete|fame) risale di (\d+)/g, (_t, w, n) => `here ${PAROLE_DEL_CORPO[w]} climbs back by ${n}`)
     .replace(/\(ne entrano (\d+)\)/g, "(only $1 fit)").replace(/\(non ne entra\)/g, "(none fits)")
     .replace(/\b(sete|fame|acqua|cibo|vita)\b/g, (w) => PAROLE_DEL_CORPO[w]);
 }

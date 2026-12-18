@@ -91,97 +91,97 @@
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:99",
+  "dove": "sistemi.fav:101",
   "it": "La lingua ti si incolla al palato.",
   "en": "Your tongue sticks to the roof of your mouth."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:100",
+  "dove": "sistemi.fav:102",
   "it": "Hai la lingua impastata. Devi bere.",
   "en": "Your tongue is furred. You need to drink."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:102",
+  "dove": "sistemi.fav:104",
   "it": "Le mani tremano, la vista si stringe ai bordi. (BEVI.)",
   "en": "Your hands shake, your vision narrows at the edges. (DRINK.)"
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:103",
+  "dove": "sistemi.fav:105",
   "it": "Le gambe cedono sul ciglio della strada. Da terra, i sassi scottano più dell'aria.",
   "en": "Your legs give way at the side of the road. From the ground, the stones are hotter than the air."
  },
  {
   "tipo": "finale",
-  "dove": "sistemi.fav:103",
+  "dove": "sistemi.fav:105",
   "it": "La sete ti ha avuto prima di casa.",
   "en": "Thirst got you before home did."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:105",
+  "dove": "sistemi.fav:107",
   "it": "Lo stomaco brontola. (MANGIA.)",
   "en": "Your stomach growls. (EAT.)"
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:106",
+  "dove": "sistemi.fav:108",
   "it": "Lo stomaco ti si è chiuso. (MANGIA, se hai di che.)",
   "en": "Your stomach has closed up. (EAT, if you have anything.)"
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:108",
+  "dove": "sistemi.fav:110",
   "it": "La debolezza ti rallenta i passi. (MANGIA.)",
   "en": "Weakness slows your steps. (EAT.)"
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:109",
+  "dove": "sistemi.fav:111",
   "it": "Non hai più la forza di rialzarti.",
   "en": "You no longer have the strength to get up."
  },
  {
   "tipo": "finale",
-  "dove": "sistemi.fav:109",
+  "dove": "sistemi.fav:111",
   "it": "La fame ti ha fermato lungo la strada.",
   "en": "Hunger stopped you on the road."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:116",
+  "dove": "sistemi.fav:118",
   "it": "Ti accasci, e non riparti più.",
   "en": "You sink down, and you don't set off again."
  },
  {
   "tipo": "finale",
-  "dove": "sistemi.fav:116",
+  "dove": "sistemi.fav:118",
   "it": "Il viaggio finisce qui.",
   "en": "The journey ends here."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:124",
+  "dove": "sistemi.fav:126",
   "it": "Il corpo, per una volta, non chiede niente. Ti senti un poco più in forze.",
   "en": "Your body, for once, asks for nothing. You feel a little stronger."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:127",
+  "dove": "sistemi.fav:129",
   "it": "Tanica e damigiana sono piene fino all'orlo: il resto lo lasci andare.",
   "en": "The jerrycan and the demijohn are full to the brim: you let the rest go."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:128",
+  "dove": "sistemi.fav:130",
   "it": "La tanica è piena fino all'orlo: il resto lo lasci andare.",
   "en": "The jerrycan is full to the brim: you let the rest go."
  },
  {
   "tipo": "messaggio",
-  "dove": "sistemi.fav:133",
+  "dove": "sistemi.fav:135",
   "it": "Vita [vita]/10 · Sete [sete] · Fame [fame] · Acqua [acqua] · Cibo [cibo]",
   "en": "Life [vita]/10 · Thirst [sete] · Hunger [fame] · Water [acqua] · Food [cibo]"
  }

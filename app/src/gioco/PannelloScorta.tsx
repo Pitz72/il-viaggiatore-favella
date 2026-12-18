@@ -45,10 +45,11 @@ export default function PannelloScorta({ tipo, mondo, anteprima, onScegli, onChi
       </div>
       {dosi.length > 0 ? (
         <div className="vg-dosi">
-          {dosi.map(({ dose, buona, quanto, motivo: perche }) => (
+          {dosi.map(({ dose, buona, quanto, avviso, motivo: perche }) => (
             <button key={dose.cmd} className="vg-dose" disabled={!buona} onClick={() => onScegli(dose.cmd)}>
               <span>{en ? etichettaInglese(dose.etichetta) : dose.etichetta}</span>
               <small>{en ? (buona ? contiInglese(quanto) : inInglese(perche)) : buona ? quanto : perche}</small>
+              {avviso && <small>{en ? contiInglese(avviso) : avviso}</small>}
             </button>
           ))}
         </div>

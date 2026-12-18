@@ -146,7 +146,7 @@ Una riga sola, la prima volta che si percorre la strada verso casa, prima della 
 |---|---|
 | Cosimo riconosciuto, col sangue | alla fontana secca Cosimo ti raggiunge: «Di come sei passato, si è saputo anche qui.» |
 | Cosimo riconosciuto, generosità ≥ 3 | Cosimo ti raggiunge e ti dice della rete della voce: «Lo so da tre giorni, che arrivavi.» |
-| altrimenti (anche Cosimo abbattuto) | sul muro della prima casa, a carbone, le partenze: l'ultimo nome è il tuo, di tre giorni fa |
+| altrimenti (anche Cosimo abbattuto) | sul muro della prima casa, a carbone, le partenze: l'ultimo nome è il tuo (fino alla 1.46.0 «con la data di tre giorni fa»: sembrava la data della partenza) |
 
 I sei finali sono rimasti com'erano: la memoria del viaggio arriva un passo prima della
 soglia, e lascia al finale il suo spazio.

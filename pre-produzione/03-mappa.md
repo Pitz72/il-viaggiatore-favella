@@ -87,7 +87,7 @@ Dalla piazzetta: a nord l'osteria, a sud il mercato, a ovest il vicolo, a est la
 ### Z6 · LE COLLINE — *l'ultima salita*
 `sentiero` ─ `pianoro` (centro) ─ `grotta` · `sorgente` · `valico` / `cappella`
 - **Cos'è:** pietra e ginestra, il vento che taglia. Casa è vicina e sempre più temuta.
-- **Tore**, al pianoro: formaggio in cambio d'acqua; parla del guado e di Onofrio.
+- **Tore**, al pianoro: formaggio in cambio d'acqua, una volta sola (dalla 1.46.1); parla del guado e di Onofrio.
 - **La sorgente:** la prima acqua buona che non devi a nessuno (+6).
 - **La cappella:** il santino, con un nome da bambino e il tuo cognome; la coperta.
 - **Onofrio**, nella grotta: non dà niente «a chi non so chi è». Il giocattolo o il santino gli aprono la bocca: la verità sulla famiglia, e il **lascito**, la lettera che Cosimo non spedì oppure il fucile.
